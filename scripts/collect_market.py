@@ -24,6 +24,10 @@ SOURCES = {
     "Mogo":"https://mogo-eg.com/ar/",
     "Souhoola - offers FAQ":"https://souhoola.com/faq",
     "Seven - Beltone":"https://www.beltoneholding.com/en/business-line/consumer-finance-seven",
+    "Lime":"https://www.lime.com.eg/ar/news",
+    "Ollin":"https://ollin.com.eg/",
+    "ADVA":"https://advaeg.com/",
+    "2B - Souhoola offer":"https://2b.com.eg/en/souhoola-2b-offer23",
 }
 OUT = Path("data/market.json")
 PATTERN = re.compile(r"offer|promotion|campaign|news|partnership|financ|installment|consumer|عرض|عروض|خصم|تقسيط|شراكة|أخبار", re.I)
@@ -59,7 +63,17 @@ def main():
                 previous=archive.get(link,{})
                 digest=hashlib.sha256(title.encode()).hexdigest()
                 archive[link]={"url":link,"title":title[:280],"desc":"مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.","source":name,"type":"سوق","tag":"مستجدات الشركات","first_seen":previous.get("first_seen",now),"last_changed":previous.get("last_changed",now) if previous.get("fingerprint")==digest else now,"fingerprint":digest}
+                if previous.get("date") and previous.get("date_basis"):
+                    archive[link].update({k:previous[k] for k in ("date","date_basis","article_title","source_excerpt","terms") if k in previous})
                 found+=1
+            if name=="2B - Souhoola offer":
+                main=soup.select_one("main, article, .page-main") or soup
+                body=" ".join(main.get_text(" ",strip=True).split())
+                if "Souhoola" in body and "Offer Period" in body:
+                    old_offer=archive.get(url,{})
+                    digest=hashlib.sha256(body.encode()).hexdigest()
+                    archive[url]={"url":url,"title":"عرض سهولة لدى 2B — شروط العرض المنشورة","source":"2B","company":"بي ام للتمويل الاستهلاكي سهوله","type":"سوق","tag":"عرض موثق","desc":"شروط العرض من الموقع الرسمي للتاجر؛ راجع مدة السريان قبل الاستخدام.","first_seen":old_offer.get("first_seen",now),"last_changed":old_offer.get("last_changed",now) if old_offer.get("fingerprint")==digest else now,"fingerprint":digest}
+                    found+=1
             # Monitor relevant visible headings and text, including offers with no article URL.
             blocks=[]
             for el in soup.select("h1,h2,h3,h4,h5,p,li,td"):

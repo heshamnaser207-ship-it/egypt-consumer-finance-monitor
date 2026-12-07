@@ -23,8 +23,9 @@ def scan(company):
     for choices in ALIASES.values():
         if any(normalize(a) in normalize(name) for a in choices if len(a)>4):
             aliases+=choices
+    # Include spelling variants and brand names found in the current legal name.
     aliases=list(dict.fromkeys(a for a in aliases if len(a)>3))[:5]
-    query="("+" OR ".join('"'+a+'"' for a in aliases)+") (تمويل OR تقسيط OR finance OR installments) when:30d"
+    query="("+" OR ".join('"'+a+'"' for a in aliases)+") (تمويل OR تقسيط OR عروض OR شراكة OR finance OR installments OR offer OR launch OR acquisition) when:30d"
     url="https://news.google.com/rss/search?"+urlencode({"q":query,"hl":"ar","gl":"EG","ceid":"EG:ar"})
     state={"name":name,"url":url,"ok":False,"count":0}
     result=[]
@@ -66,6 +67,10 @@ def main():
                 previous=archive.get(item["id"],{})
                 item["first_seen"]=previous.get("first_seen",now)
                 item["last_changed"]=previous.get("last_changed",now)
+                if previous.get("direct_url"):
+                    item["direct_url"]=previous["direct_url"]
+                if previous.get("date_basis")=="publisher" and previous.get("date"):
+                    item.update(date=previous["date"],date_basis="publisher")
                 archive[item["id"]]=item
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"checked_at":now,"sources":statuses,"items":sorted(archive.values(),key=lambda x:x.get("date") or x["first_seen"],reverse=True)},ensure_ascii=False,indent=2)+"\n",encoding="utf8")
