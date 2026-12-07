@@ -74,7 +74,7 @@ def terms(text):
     t=compact(text).translate(str.maketrans("٠١٢٣٤٥٦٧٨٩","0123456789"))
     out={}
     pats={
-      "مدة التقسيط":r"(?:(?:تقسيط|تمويل|سداد|اقساط|أقساط).{0,40}?(?:حتى|تصل إلى|لمدة)?\s*\d{1,3}\s*(?:شهرًا|شهراً|شهر|أشهر|اشهر|سنة|سنوات)|(?:up to\s*|over\s*)?\d{1,3}\s*(?:monthly installments|months?)(?=\b))",
+      "مدة التقسيط":r"(?:(?:تقسيط|تمويل|سداد|اقساط|أقساط)\s*(?:على|لمدة|لفترة|تصل مدته إلى)?\s*(?:حتى|تصل إلى|لمدة)?\s*\d{1,3}\s*(?:شهرًا|شهراً|شهر|أشهر|اشهر|سنة|سنوات)|(?:install(?:ments?)?|repay(?:ment)?|financing)\s+(?:over |up to |for )?\d{1,3}\s*months?\b|\d{1,3}\s*monthly installments\b)",
       "المقدم":r"(?:بدون مقدم|دون مقدم|0\s*%\s*(?:مقدم|down payment)|no down payment|\d{1,2}\s*%\s*(?:مقدم|down payment))",
       "الفائدة":r"(?:بدون فوائد|دون فوائد|0\s*%\s*(?:فوائد|interest)|zero interest|interest.free|(?:\d+(?:\.\d+)?)\s*%\s*(?:monthly interest|annual interest|فائدة|فوائد))",
       "الرسوم":r"(?:بدون مصاريف(?: إدارية)?|دون مصاريف(?: إدارية)?|0\s*%\s*(?:مصاريف(?: إدارية)?|(?:admin(?:istrative)?\s+)?fees)|no (?:administrative |admin )?fees)",
@@ -120,7 +120,11 @@ def enrich(item):
     tag=item.get("tag","")
     if tag in ("رصد أولي","تغيير صفحة") or item.get("offer_id"):return item
     title=item.get("title","")
-    item["terms"]={**item.get("terms",{}),**terms(title)}
+    saved_terms=item.get("terms",{}).copy()
+    duration=saved_terms.get("مدة التقسيط","")
+    if duration and "مدة التقسيط" not in terms(duration):
+        saved_terms.pop("مدة التقسيط")
+    item["terms"]={**saved_terms,**terms(title)}
     url=item.get("url","")
     is_press=tag=="رصد صحفي"
     if is_press and item.get("date") and not item.get("date_basis"):item["date_basis"]="rss"

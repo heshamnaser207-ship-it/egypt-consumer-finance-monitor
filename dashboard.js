@@ -106,11 +106,19 @@ function exportOffers(){downloadCSV("consumer-finance-offers.csv",[["الخبر"
 const labels={fra:"الرقابة المالية",market:"المواقع الرسمية والتجار",press:"البحث الصحفي المفهرس"};
 function coverage(){const names={news:"أخبار الهيئة",notices:"التعميمات والتنويهات",legislation:"التشريعات",licenses:"قرارات التراخيص"};
  const sums=["fra","market","press"].map(key=>{const a=statuses.filter(s=>s.group===key);return {key,a,ok:a.filter(s=>s.ok).length}});
+ const market=sums.find(x=>x.key==="market");
+ $("coverageCount").textContent=market.a.length?market.ok+" من "+market.a.length+" صفحة شركات وتجار رُصدت":"فحص صفحات الشركات غير متاح";
  $("summaryCoverage").innerHTML=sums.map(x=>'<div class="source-line"><b>'+labels[x.key]+'</b><br>'+x.ok+' / '+x.a.length+' ناجحة</div>').join("")+'<p class="muted">نجاح البحث لا يعني تغطية جميع المنشورات.</p>';
- $("sourceStatus").innerHTML=sums.map(x=>'<details class="source-group" '+(x.key==="fra"?"open":"")+'><summary>'+labels[x.key]+' — '+x.ok+' / '+x.a.length+'</summary>'+x.a.map(s=>'<div class="source-line"><a href="'+url(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.name||names[s.key]||s.key)+'</a><div class="'+(s.ok?"status-ok":"status-warn")+'">'+esc(s.ok?(s.count?("روابط مرصودة: "+s.count):"تم الفحص دون روابط جديدة/مطابقة"):"تعذر التحقق من المصدر")+'</div><span class="muted">آخر محاولة: '+esc(s.checked_at||"غير متاح")+'</span></div>').join("")+'</details>').join("")+(missingFiles.length?'<p class="notice danger-note">تعذر تحميل ملفات: '+esc(missingFiles.join(", "))+'</p>':"")
+ $("sourceStatus").innerHTML=sums.map(x=>'<details class="source-group" '+(x.key==="fra"?"open":"")+'><summary>'+labels[x.key]+' — '+x.ok+' / '+x.a.length+'</summary>'+x.a.map(s=>'<div class="source-line"><a href="'+url(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.name||names[s.key]||s.key)+'</a><div class="'+(s.ok?"status-ok":"status-warn")+'">'+esc(s.ok?(s.count?("روابط مرصودة: "+s.count):"تم الفحص دون روابط جديدة/مطابقة"):s.http_status?"تعذر الوصول · HTTP "+s.http_status:/timeout/i.test(s.error||"")?"انتهت مهلة الاتصال":s.page_monitored===false?"فُحصت الصفحة دون العثور على محتوى مطابق":"تعذر التحقق من المصدر")+'</div><span class="muted">آخر محاولة: '+esc(s.checked_at||"غير متاح")+'</span></div>').join("")+'</details>').join("")+(missingFiles.length?'<p class="notice danger-note">تعذر تحميل ملفات: '+esc(missingFiles.join(", "))+'</p>':"")
 }
 async function load(){
  const keys=["fra","market","press","companies"];const results=await Promise.allSettled(keys.map(async k=>{const r=await fetch("data/"+k+".json",{cache:"no-store"});if(!r.ok)throw Error(k);return r.json()}));let all=[],checks=[];
+ const selectedCompanies=["companyFilter","compareCompany"].map(id=>$(id).value);
+ if(groups.length && results.some(r=>r.status!=="fulfilled")){
+   $("monitorNotice").textContent="تعذر تحديث بعض البيانات. تُعرض نتائج آخر تحميل.";
+   return;
+ }
+ statuses=[];missingFiles=[];
  results.forEach((r,i)=>{const key=keys[i];if(r.status!=="fulfilled"){missingFiles.push(key);return}const d=r.value;if(key==="companies"){registry=d;companies=Array.isArray(d.companies)?d.companies:[];return}if(d.checked_at)checks.push(d.checked_at);all.push(...(Array.isArray(d.items)?d.items:[]));for(const [k,v] of Object.entries(d.sources||{}))statuses.push({key:k,group:key,checked_at:d.checked_at,...v})});
  groups=groupItems(all,companies);const check=checks.sort().pop(),stale=!check||Date.now()-Date.parse(check)>36*3600000,ok=statuses.filter(s=>s.ok).length;
  $("companyCount").textContent=companies.length||"—";$("registryStat").textContent=registry.ok?"آخر سجل متاح":"تعذر تأكيد تحديث السجل";$("registryStatus").textContent=registry.ok?"تم تحديث السجل: "+String(registry.checked_at||"").slice(0,10):"تعذر التحقق من تحديث السجل؛ القائمة قد تكون قديمة.";
@@ -119,7 +127,7 @@ async function load(){
  $("monitorState").textContent=stale?"بيانات غير حديثة":missingFiles.length||ok!==statuses.length?"تغطية جزئية":"نجح الفحص";$("monitorState").className=stale?"status-bad":missingFiles.length||ok!==statuses.length?"status-warn":"status-ok";$("coverageCount").textContent=ok+" / "+statuses.length+" مصادر ناجحة";
  $("monitorNotice").textContent="تظهر المستجدات المهمة المنشورة حديثاً أولاً، والأخبار القديمة في الأرشيف. تغطية المصادر جزئية ولا تعني حصر كل الأخبار."+(stale?" آخر بيانات متاحة قديمة أو لم تُحمّل.":"")+(missingFiles.length?" تعذر تحميل بعض البيانات.":"");
  $("undatedNotice").textContent=groups.filter(g=>!g.date).length+" حدث بلا تاريخ نشر مؤكد؛ متاح من فلتر «بدون تاريخ نشر»، بما فيه بعض القرارات الرقابية.";
- populateCompanyFilters();renderCompanies();updateFeed();updateReg();updateCompare();coverage();
+ populateCompanyFilters();["companyFilter","compareCompany"].forEach((id,i)=>{if(companies.some(c=>String(c.number)===selectedCompanies[i]))$(id).value=selectedCompanies[i]});renderCompanies();updateFeed();updateReg();updateCompare();coverage();
  renderList("alerts",sortGroups(groups.filter(g=>g.categories.includes(categories[0])&&pastDays(g.date,30))).slice(0,3),true);
  if(!missingFiles.length&&check)store("ecfm-last-visit",new Date().toISOString())
 }
@@ -134,7 +142,12 @@ function boot(){
  $("showCoverage").addEventListener("click",()=>switchTab("coverage"));$("addWatch").addEventListener("click",()=>{addWatch($("watchInput").value);$("watchInput").value=""});$("openWatchNews").addEventListener("click",()=>{$("watchOnly").value="watch";$("period").value="all";switchTab("feed");updateFeed()});
  $("companiesList").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const co=companies.find(c=>String(c.number)===(b.dataset.openCompany||b.dataset.watchCompany));if(!co)return;if(b.dataset.openCompany){$("companyFilter").value=String(co.number);$("period").value="all";$("kind").value="";$("search").value="";$("sourceFilter").value="";$("watchOnly").value="all";switchTab("feed");updateFeed()}else{addWatch(co.name);b.textContent="تمت المتابعة"}});
  $("watchList").addEventListener("click",e=>{const b=e.target.closest("button[data-remove-watch]");if(!b)return;const a=watchList();a.splice(Number(b.dataset.removeWatch),1);store("ecfm-watch",a);showWatch();updateFeed()});
- showWatch();load().catch(e=>{$("monitorNotice").textContent="تعذر تحميل البيانات. حاول تحديث الصفحة.";console.error(e)})
+ async function refresh(){
+   try { await load(); }
+   catch(e){$("monitorNotice").textContent="تعذر تحميل البيانات. ستتم إعادة المحاولة تلقائياً.";console.error(e)}
+   finally {setTimeout(refresh, 10*60*1000)}
+ }
+ showWatch();refresh()
 }
 if(typeof module!=="undefined"&&module.exports)module.exports={classify,groupItems,sortGroups,companyIds,published,csvCell,sourceHTML};
 if(typeof document!=="undefined")boot();

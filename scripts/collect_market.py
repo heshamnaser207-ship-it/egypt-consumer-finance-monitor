@@ -17,7 +17,7 @@ SOURCES = {
     "Aman":"https://aman.eg/",
     "Halan":"https://halan.com/personal-lending/",
     "One Finance":"https://onefinance.com.eg/",
-    "Fawry (group)":"https://www.fawry.com/ar/about-2/news/",
+    "Fawry (group)":"https://www.fawry.com/investor-relations/press-releases/",
     "Drive":"https://www.drive-finance.com/ar",
     "Seven":"https://seven.eg/",
     "Premium Card":"https://premiumcard.net/ar/",
@@ -158,7 +158,7 @@ def collect(browser):
                 snapshots[name]=fingerprint
             status[name]={"ok":bool(found or blocks),"count":found,"url":url,"name":name,"page_monitored":bool(blocks),"method":method}
         except (requests.RequestException,ValueError,BrowserError) as exc:
-            status[name]={"ok":False,"url":url,"name":name,"error":type(exc).__name__}
+            status[name]={"ok":False,"url":url,"name":name,"error":type(exc).__name__, "http_status":exc.response.status_code if isinstance(exc,requests.HTTPError) and exc.response is not None else None}
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"checked_at":now,"sources":status,"snapshots":snapshots,"items":sorted(archive.values(),key=lambda i:i["last_changed"],reverse=True)},ensure_ascii=False,indent=2)+"\n",encoding="utf8")
 if __name__=="__main__": main()

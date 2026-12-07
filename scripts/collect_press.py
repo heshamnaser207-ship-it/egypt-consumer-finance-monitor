@@ -15,6 +15,10 @@ ALIASES={1:["منزل للتمويل"],2:["كوربليس"],3:["ملاذ للت�
 def normalize(s):
     return re.sub(r"\s+"," ",s.translate(str.maketrans("أإآىة","ااايه")).casefold()).strip()
 
+def relevant_headline(title):
+    # Homonyms encountered in indexed business news.
+    return not re.search(r"\bOllin\s+Biosciences\b|(?:فاليو|ڤاليو)\s+[اآ]ند\b", title, re.I)
+
 def scan(company):
     name=company["name"]
     # Registry ordering may change; derive query from current legal name, not position.
@@ -38,8 +42,8 @@ def scan(company):
         for item in root.findall("./channel/item")[:35]:
             title=item.findtext("title","").strip()
             link=item.findtext("link","").strip()
-            if not title or urlsplit(link).scheme!="https": continue
-            if not any(normalize(a) in normalize(title) for a in aliases): continue
+            if not title or not relevant_headline(title) or urlsplit(link).scheme!="https": continue
+            if not any(re.search(r"(?<![a-z0-9])"+re.escape(normalize(a))+r"(?![a-z0-9])", normalize(title)) for a in aliases): continue
             publisher=item.findtext("source","").strip()
             source_node=item.find("source")
             publisher_url=source_node.get("url","") if source_node is not None else ""
@@ -58,7 +62,7 @@ def main():
     now=datetime.now(timezone.utc).isoformat(timespec="seconds")
     old=json.loads(OUT.read_text(encoding="utf8")) if OUT.exists() else {"items":[]}
     reg=json.loads(REG.read_text(encoding="utf8"))
-    archive={x["id"]:x for x in old["items"]}
+    archive={x["id"]:x for x in old["items"] if relevant_headline(x["title"])}
     statuses={}
     with ThreadPoolExecutor(max_workers=4) as pool:
         for company,(state,items) in zip(reg["companies"],pool.map(scan,reg["companies"])):
