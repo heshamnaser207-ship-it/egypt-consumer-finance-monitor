@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T14:29:50+00:00",
+  "checked_at": "2026-12-07T14:33:13+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -90,6 +90,27 @@
       "url": "https://www.klivvr.com/ar",
       "name": "Klivvr",
       "page_monitored": true
+    },
+    "Mogo": {
+      "ok": false,
+      "count": 0,
+      "url": "https://mogo-eg.com/ar/",
+      "name": "Mogo",
+      "page_monitored": false
+    },
+    "Souhoola - offers FAQ": {
+      "ok": false,
+      "count": 0,
+      "url": "https://souhoola.com/faq",
+      "name": "Souhoola - offers FAQ",
+      "page_monitored": false
+    },
+    "Seven - Beltone": {
+      "ok": true,
+      "count": 0,
+      "url": "https://www.beltoneholding.com/en/business-line/consumer-finance-seven",
+      "name": "Seven - Beltone",
+      "page_monitored": true
     }
   },
   "snapshots": {
@@ -98,7 +119,8 @@
     "Halan": "30920cd5d0fe8e121cb8a1bef6a3ecad22a46bf43f8c553c3198c33d14027865",
     "Fawry (group)": "d1058c15854548f4d42b50f532eb9115f06e1f4bfbc0d45777f66e729347bc89",
     "Drive": "89dc638f64cfd89acaab877b18605577823257882d0b3049aeaf00954e7410a7",
-    "Klivvr": "9a4e064950688af2549d860e848def813464fa6b5e0cbb2e53cc448b4f5ac97c"
+    "Klivvr": "9a4e064950688af2549d860e848def813464fa6b5e0cbb2e53cc448b4f5ac97c",
+    "Seven - Beltone": "33a3e42150a0b587bf76249569a628450d484007e9adb5cfbe8b810c7cc5740a"
   },
   "items": [
     {
@@ -109,7 +131,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:29:50+00:00",
+      "last_changed": "2026-12-07T14:33:13+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4"
     },
     {
@@ -120,7 +142,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:29:50+00:00",
+      "last_changed": "2026-12-07T14:33:13+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757"
     },
     {
@@ -131,7 +153,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:29:50+00:00",
+      "last_changed": "2026-12-07T14:33:13+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98"
     },
     {
@@ -142,7 +164,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:29:50+00:00",
+      "last_changed": "2026-12-07T14:33:13+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228"
     },
     {
@@ -153,8 +175,19 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:29:50+00:00",
+      "last_changed": "2026-12-07T14:33:13+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022"
+    },
+    {
+      "url": "https://www.beltoneholding.com/en/business-line/consumer-finance-seven",
+      "title": "Seven - Beltone — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Seven - Beltone",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T14:33:13+00:00",
+      "last_changed": "2026-12-07T14:33:13+00:00",
+      "fingerprint": "33a3e42150a0b587bf76249569a628450d484007e9adb5cfbe8b810c7cc5740a"
     },
     {
       "url": "https://contact.eg/en/media",
