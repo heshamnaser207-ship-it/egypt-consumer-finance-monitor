@@ -7,7 +7,21 @@ from bs4 import BeautifulSoup
 import re
 
 # Public company pages only; expand after checking official licensing register.
-SOURCES = {"Valu":"https://www.valugroup.com/", "Contact":"https://contact.eg/en/media", "Souhoola":"https://www.souhoola.com/", "Aman":"https://aman.eg/"}
+SOURCES = {
+    "Valu":"https://valugroup.com/investor-relations",
+    "Contact":"https://contact.eg/en/media",
+    "Souhoola":"https://www.souhoola.com/",
+    "Aman":"https://aman.eg/",
+    "Halan":"https://halan.com/personal-lending/",
+    "One Finance":"https://onefinance.com.eg/",
+    "Fawry (group)":"https://www.fawry.com/ar/about-2/news/",
+    "Drive":"https://www.drive-finance.com/ar",
+    "Seven":"https://seven.eg/",
+    "Premium Card":"https://premiumcard.net/ar/",
+    "Jameel Finance":"https://jameelfinance.com.eg/en/",
+    "Jameel Finance - offers":"https://jameelfinance.com.eg/en/offers/",
+    "Klivvr":"https://www.klivvr.com/ar",
+}
 OUT = Path("data/market.json")
 PATTERN = re.compile(r"offer|promotion|campaign|news|partnership|financ|installment|consumer|عرض|عروض|خصم|تقسيط|شراكة|أخبار", re.I)
 def main():
@@ -15,6 +29,7 @@ def main():
     old = json.loads(OUT.read_text(encoding="utf8")) if OUT.exists() else {"items":[]}
     archive = {i["url"]:i for i in old["items"]}
     status = {}
+    snapshots = dict(old.get("snapshots",{}))
     for name, url in SOURCES.items():
         try:
             r = requests.get(url,timeout=25,headers={"User-Agent":"ConsumerFinanceMonitor/1.0"})
@@ -36,15 +51,28 @@ def main():
                         parent=parent.parent
                 link=urljoin(r.url,a["href"]).split("#")[0]
                 p=urlsplit(link)
-                if p.scheme!="https" or p.hostname!=urlsplit(r.url).hostname or len(title)<18 or not PATTERN.search(title): continue
+                if p.scheme!="https" or (p.hostname or "").removeprefix("www.")!=(urlsplit(r.url).hostname or "").removeprefix("www.") or len(title)<18 or not PATTERN.search(title): continue
                 if link.rstrip("/")==r.url.rstrip("/"): continue
                 previous=archive.get(link,{})
                 digest=hashlib.sha256(title.encode()).hexdigest()
                 archive[link]={"url":link,"title":title[:280],"desc":"مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.","source":name,"type":"سوق","tag":"مستجدات الشركات","first_seen":previous.get("first_seen",now),"last_changed":previous.get("last_changed",now) if previous.get("fingerprint")==digest else now,"fingerprint":digest}
                 found+=1
-            status[name]={"ok":bool(found),"count":found,"url":url,"name":name}
+            # Monitor relevant visible headings and text, including offers with no article URL.
+            blocks=[]
+            for el in soup.select("h1,h2,h3,h4,h5,p,li,td"):
+                t=" ".join(el.get_text(" ",strip=True).split())
+                if 10<=len(t)<=450 and PATTERN.search(t): blocks.append(t)
+            blocks=sorted(set(blocks))
+            if blocks:
+                fingerprint=hashlib.sha256("\n".join(blocks).encode()).hexdigest()
+                previous=snapshots.get(name)
+                if not previous or previous!=fingerprint:
+                    key=url+"#monitor-"+fingerprint[:16]
+                    archive[key]={"url":url,"title":name+(" — رصد تغيير في محتوى التمويل والعروض" if previous else " — أول رصد لصفحة التمويل والعروض"),"desc":"تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.","source":name,"type":"سوق","tag":"تغيير صفحة" if previous else "رصد أولي","first_seen":now,"last_changed":now,"fingerprint":fingerprint}
+                snapshots[name]=fingerprint
+            status[name]={"ok":bool(found or blocks),"count":found,"url":url,"name":name,"page_monitored":bool(blocks)}
         except (requests.RequestException,ValueError) as exc:
             status[name]={"ok":False,"url":url,"name":name,"error":type(exc).__name__}
     OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text(json.dumps({"checked_at":now,"sources":status,"items":sorted(archive.values(),key=lambda i:i["last_changed"],reverse=True)},ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+    OUT.write_text(json.dumps({"checked_at":now,"sources":status,"snapshots":snapshots,"items":sorted(archive.values(),key=lambda i:i["last_changed"],reverse=True)},ensure_ascii=False,indent=2)+"\n",encoding="utf8")
 if __name__=="__main__": main()
