@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T14:55:23+00:00",
+  "checked_at": "2026-12-07T15:26:18+00:00",
   "sources": {
     "news": {
       "ok": true,
@@ -32,7 +32,9 @@
       "tag": "خبر الهيئة",
       "first_seen": "2026-12-07T14:18:14+00:00",
       "fingerprint": "775eb29830628be65295c719d074935e023231b54a3fa6262a7d1c31e01290ec",
-      "last_changed": "2026-12-07T14:18:14+00:00"
+      "last_changed": "2026-12-07T14:18:14+00:00",
+      "date": "2026-11-22",
+      "date_basis": "official_listing"
     },
     {
       "url": "https://fra.gov.eg/%d8%af%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%b9%d8%af-%d9%88%d8%a7%d9%84%d8%b6%d9%88%d8%a7%d8%a8%d8%b7-%d9%88%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%8a%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d9%86/",
@@ -43,7 +45,9 @@
       "tag": "تنويه",
       "first_seen": "2026-12-07T14:18:14+00:00",
       "fingerprint": "9ede3cd2bb4499ddd0dd37266c41ade95d5c5c19dd7b49fcd723dd6cd86f211a",
-      "last_changed": "2026-12-07T14:18:14+00:00"
+      "last_changed": "2026-12-07T14:18:14+00:00",
+      "date": "2026-09-05",
+      "date_basis": "official_listing"
     },
     {
       "url": "https://fra.gov.eg/%d8%a7%d9%84%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d8%a6%d9%8a%d8%a9-%d9%84%d8%a3%d8%b9%d8%b6%d8%a7%d8%a1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84/",
@@ -54,7 +58,9 @@
       "tag": "تنويه",
       "first_seen": "2026-12-07T14:18:14+00:00",
       "fingerprint": "140dbc3cfe464a7ef32b5248bc5035a201fd8b704b052243acdf4a681cf0a522",
-      "last_changed": "2026-12-07T14:18:14+00:00"
+      "last_changed": "2026-12-07T14:18:14+00:00",
+      "date": "2026-02-19",
+      "date_basis": "official_listing"
     },
     {
       "url": "https://fra.gov.eg/%d8%aa%d9%86%d8%a8%d9%8a%d9%87-%d8%a8%d8%ae%d8%b5%d9%88%d8%b5-%d9%85%d8%b2%d8%a7%d9%88%d9%84%d8%a9-%d9%86%d8%b4%d8%a7%d8%b7-%d8%a7%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa/",
@@ -65,7 +71,9 @@
       "tag": "تنويه",
       "first_seen": "2026-12-07T14:18:14+00:00",
       "fingerprint": "e899a49778f95e394a3e3ae52e5779922c3e71069c4000c2fabad4ad9a45e093",
-      "last_changed": "2026-12-07T14:18:14+00:00"
+      "last_changed": "2026-12-07T14:18:14+00:00",
+      "date": "2022-09-28",
+      "date_basis": "official_listing"
     },
     {
       "url": "https://fra.gov.eg/wp-content/uploads/2026/11/alamiria_2026_213.pdf",

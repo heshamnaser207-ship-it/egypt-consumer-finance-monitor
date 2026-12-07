@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T14:55:51+00:00",
+  "checked_at": "2026-12-07T15:26:46+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -72,15 +72,17 @@
     },
     "Jameel Finance": {
       "ok": false,
+      "count": 0,
       "url": "https://jameelfinance.com.eg/en/",
       "name": "Jameel Finance",
-      "error": "HTTPError"
+      "page_monitored": false
     },
     "Jameel Finance - offers": {
       "ok": false,
+      "count": 0,
       "url": "https://jameelfinance.com.eg/en/offers/",
       "name": "Jameel Finance - offers",
-      "error": "HTTPError"
+      "page_monitored": false
     },
     "Klivvr": {
       "ok": true,
@@ -129,7 +131,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:55:51+00:00",
+      "last_changed": "2026-12-07T15:26:46+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4"
     },
     {
@@ -140,7 +142,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:55:51+00:00",
+      "last_changed": "2026-12-07T15:26:46+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757"
     },
     {
@@ -151,7 +153,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:55:51+00:00",
+      "last_changed": "2026-12-07T15:26:46+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98"
     },
     {
@@ -162,7 +164,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:55:51+00:00",
+      "last_changed": "2026-12-07T15:26:46+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228"
     },
     {
@@ -173,7 +175,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:55:51+00:00",
+      "last_changed": "2026-12-07T15:26:46+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022"
     },
     {
@@ -229,7 +231,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "ee9577652bdaa95c64afd5e4774a5d33c814a3a2e62054fad7773c98c0324113"
+      "fingerprint": "ee9577652bdaa95c64afd5e4774a5d33c814a3a2e62054fad7773c98c0324113",
+      "date": "2026-12-06",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2026/10/01/fawry-signs-strategic-partnership-with-congineer-to-integrate-retail-pro-and-odoo-systems-with-digital-payment-solutions-in-egypt-2/",
@@ -240,7 +244,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "3808483ee58e3ddb8d3674dc46f250d0317865ccf4a28cb65656eb98246d5917"
+      "fingerprint": "3808483ee58e3ddb8d3674dc46f250d0317865ccf4a28cb65656eb98246d5917",
+      "date": "2026-10-01",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2026/07/21/%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d9%88%d9%82%d8%b9-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%85%d8%b9-%d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d8%a7%d9%84/",
@@ -251,7 +257,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "a1c23c7a8f1c92df64dd735e32cd746077aa05a4ecc34538c29714a2e192aec0"
+      "fingerprint": "a1c23c7a8f1c92df64dd735e32cd746077aa05a4ecc34538c29714a2e192aec0",
+      "date": "2026-07-21",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2026/06/29/%d9%86%d8%b1%d8%af-%d9%88%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d9%86-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%84%d9%84%d8%a7/",
@@ -262,7 +270,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "ef62568797600b3b2fd510b83340da3e46bdffb430ea0cf926a5ade02848d0c6"
+      "fingerprint": "ef62568797600b3b2fd510b83340da3e46bdffb430ea0cf926a5ade02848d0c6",
+      "date": "2026-06-29",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2026/05/31/%d9%81%d9%88%d8%b1%d9%8a-%d9%88%d8%af%d9%88%d9%85%d8%aa%d9%8a-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d9%86-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%84/",
@@ -273,7 +283,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "043c1a40c2fdd57100be173228b587e4fe1f1b2a14b408f6826852d709a885f3"
+      "fingerprint": "043c1a40c2fdd57100be173228b587e4fe1f1b2a14b408f6826852d709a885f3",
+      "date": "2026-05-31",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2026/05/12/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88%da%a4%d8%a7%d9%84%d9%8a%d9%88-%d9%84%d8%a5%d8%aa%d8%a7/",
@@ -284,7 +296,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "9e5e07b27db88e29f2d21d766a93575ad069f10c068cc0abd94968b7cad45251"
+      "fingerprint": "9e5e07b27db88e29f2d21d766a93575ad069f10c068cc0abd94968b7cad45251",
+      "date": "2026-05-12",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2025/11/30/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-%d8%a7%d9%88%d8%b1%d9%86%da%86/",
@@ -295,7 +309,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "283428a8638e5f9459489c9dcaadcdbfb968ec4246fc6aa12959dcb34dae9499"
+      "fingerprint": "283428a8638e5f9459489c9dcaadcdbfb968ec4246fc6aa12959dcb34dae9499",
+      "date": "2025-11-30",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2025/11/04/%d9%81%d9%88%d8%b1%d9%8a-%d9%88%d9%88%d8%a7%d8%af%d9%8a-%d8%af%d8%ac%d9%84%d8%a9-%d9%84%d9%84%d8%aa%d9%86%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d9%88%d9%82%d8%b9/",
@@ -306,7 +322,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "c44130a030acc885a371b00f78a2a2d74833397680248d5917f08a47d9fe85ba"
+      "fingerprint": "c44130a030acc885a371b00f78a2a2d74833397680248d5917f08a47d9fe85ba",
+      "date": "2025-11-04",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2025/08/10/%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%85%d8%b9-%d9%81%d8%b1%d8%b5%d8%a9/",
@@ -317,7 +335,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "30164c54ecd9471398de518e6ee097070fca8f21a2f16b5024950db9e0b78d84"
+      "fingerprint": "30164c54ecd9471398de518e6ee097070fca8f21a2f16b5024950db9e0b78d84",
+      "date": "2025-08-10",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2025/03/19/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88%d9%83%d9%88%d9%86%d8%aa%d9%83%d8%aa-%d9%84%d8%aa%d8%b9/",
@@ -328,7 +348,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "e4728b9678de17a9324ca73800088f3f24d1e67d48a0cda2d692a2d7de387f7a"
+      "fingerprint": "e4728b9678de17a9324ca73800088f3f24d1e67d48a0cda2d692a2d7de387f7a",
+      "date": "2025-03-19",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2024/10/24/zoho-records-33-revenue-growth-in-egypt-and-allocates-35-million-in-a-joint-partnership-with-fawry-to-digitally-empower-businesses-in-egypt/",
@@ -339,7 +361,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "6457b5a79637110338abda6fc382b8912480f9136f61f6877a46c82f7139ec9d"
+      "fingerprint": "6457b5a79637110338abda6fc382b8912480f9136f61f6877a46c82f7139ec9d",
+      "date": "2024-10-24",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2024/03/04/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d8%af%d9%87%d8%a8-%d9%88%d9%be%d8%a7%d9%8a-%d9%85%d9%8a-payme/",
@@ -350,7 +374,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "2e78e9a9d4acdabc65b718b639b331c15154c634888e258c28fd1d560aa25c5b"
+      "fingerprint": "2e78e9a9d4acdabc65b718b639b331c15154c634888e258c28fd1d560aa25c5b",
+      "date": "2024-03-04",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2024/02/25/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d8%b4%d8%b1%d9%83%d8%a9-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-%d8%a7%d9%84-%d8%a7%d9%8a/",
@@ -361,7 +387,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "efae4802a38113abfba4628c31f7c68d7af92f3e3900382b2916ed9bbbaf9344"
+      "fingerprint": "efae4802a38113abfba4628c31f7c68d7af92f3e3900382b2916ed9bbbaf9344",
+      "date": "2024-02-25",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2023/12/27/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-%d8%b3%d9%8a%d9%85%d8%a8%d9%84-%d8%aa%d8%a7%d8%aa/",
@@ -372,7 +400,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "5adc024e3fe317ba5ee38457f653a799878cf741f38604dc49eb5eb79a77a998"
+      "fingerprint": "5adc024e3fe317ba5ee38457f653a799878cf741f38604dc49eb5eb79a77a998",
+      "date": "2023-12-27",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2023/06/01/%d9%85%d9%86%d8%b5%d8%a9-%d9%85%d9%86%d8%ac%d9%85-%d9%84%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d8%ab%d9%85%d9%8a%d9%86%d8%a9-%d8%aa%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%85%d8%b9-%d9%81%d9%88-2/",
@@ -383,7 +413,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "fed69b4668314edaa7c803916f4f7565231278739e06c95d21733132c427e83b"
+      "fingerprint": "fed69b4668314edaa7c803916f4f7565231278739e06c95d21733132c427e83b",
+      "date": "2023-06-01",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2023/03/02/%d8%ae%d9%84%d8%a7%d9%84-%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa-%d9%85%d8%b9%d8%b1%d8%b6-%d9%83%d8%a7%d9%81%d9%8a%d9%83%d8%b3-cafex-%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d9%84%d9%86/",
@@ -394,7 +426,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "4d48dbd1177330635034a022e1661687a6f5f35ad1c26a061a7b2dcfb8b1d579"
+      "fingerprint": "4d48dbd1177330635034a022e1661687a6f5f35ad1c26a061a7b2dcfb8b1d579",
+      "date": "2023-03-02",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2023/02/06/%d8%a7%d9%88%d8%b1%d9%86%da%86-%d9%85%d8%b5%d8%b1-%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d9%85%d8%b9-%d9%81%d9%88%d8%b1%d9%8a/",
@@ -405,7 +439,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "79524f429766a8cbeac675294f094bafdc7cb51f0d3c568644dc0849ed107f0f"
+      "fingerprint": "79524f429766a8cbeac675294f094bafdc7cb51f0d3c568644dc0849ed107f0f",
+      "date": "2023-02-06",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2023/01/12/%d9%81%d9%8a-%d8%b3%d8%b9%d9%8a%d9%87%d8%a7-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%85%d8%b1-%d9%84%d9%84%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%d8%a1-%d8%a8%d9%85%d9%88%d9%82%d9%81%d9%87%d8%a7-%d8%a7%d9%84%d8%a3/",
@@ -416,7 +452,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "21aafe121892675153a45693aa6cba9f7ba40440765c274e972cfd48db23c064"
+      "fingerprint": "21aafe121892675153a45693aa6cba9f7ba40440765c274e972cfd48db23c064",
+      "date": "2023-01-12",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2022/12/07/%d9%81%d9%88%d8%b1%d9%8afmcg-%d8%aa%d8%b4%d8%a7%d8%b1%d9%83-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d8%b9%d8%a9-%d9%84%d9%85%d8%b9%d8%b1%d8%b6-%d9%81/",
@@ -427,7 +465,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "95286392ef3e2bb1090bf6d6f72c6bc8d6581c4b1faefdfdefe1ce73c0bb0b7b"
+      "fingerprint": "95286392ef3e2bb1090bf6d6f72c6bc8d6581c4b1faefdfdefe1ce73c0bb0b7b",
+      "date": "2022-12-07",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2022/08/21/strategic-partnership-between-fawry-and-egyptair-academy-2/",
@@ -438,7 +478,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "c9a6bd0c2de95c9b3c7759cd88fb504dc65127cad1420b579c26a3d5033799c9"
+      "fingerprint": "c9a6bd0c2de95c9b3c7759cd88fb504dc65127cad1420b579c26a3d5033799c9",
+      "date": "2022-08-21",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2022/07/26/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-zvendo-com-%d9%84%d8%aa%d8%b9%d8%b2/",
@@ -449,7 +491,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "d75baca6d697ee7cd1c543b447464ebbf22b1239b93e9d10ff7012e7ed5c8cb3"
+      "fingerprint": "d75baca6d697ee7cd1c543b447464ebbf22b1239b93e9d10ff7012e7ed5c8cb3",
+      "date": "2022-07-26",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2022/05/19/%d8%aa%d8%b9%d9%85%d9%8a%d9%82-%d8%a7%d9%84%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a8%d9%8a-%d8%aa%d9%83-%d9%88-%d9%81%d9%88%d8%b1%d9%8a-%d9%84%d8%aa%d9%82%d8%af%d9%8a%d9%85/",
@@ -460,7 +504,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "17942449d91bf5aa7afea53feae630242d28791bec2b1cf39328a914e74fb916"
+      "fingerprint": "17942449d91bf5aa7afea53feae630242d28791bec2b1cf39328a914e74fb916",
+      "date": "2022-05-19",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/2022/02/21/%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d9%84%d8%aa%d8%a3%d8%b3%d9%8a%d8%b3-%d9%85%d9%86%d8%b5%d8%a9/",
@@ -471,7 +517,9 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "ed65889d8df7daf86f7292927474002eb9d78fbd4e3decdbc91388665d05daa1"
+      "fingerprint": "ed65889d8df7daf86f7292927474002eb9d78fbd4e3decdbc91388665d05daa1",
+      "date": "2022-02-21",
+      "date_basis": "publisher"
     },
     {
       "url": "https://www.fawry.com/ar/about-2/news/",
