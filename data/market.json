@@ -1,30 +1,104 @@
 {
-  "checked_at": "2026-12-07T14:18:40+00:00",
+  "checked_at": "2026-12-07T14:21:30+00:00",
   "sources": {
     "Valu": {
       "ok": false,
       "count": 0,
-      "url": "https://www.valugroup.com/",
-      "name": "Valu"
+      "url": "https://valugroup.com/investor-relations",
+      "name": "Valu",
+      "page_monitored": false
     },
     "Contact": {
       "ok": true,
       "count": 13,
       "url": "https://contact.eg/en/media",
-      "name": "Contact"
+      "name": "Contact",
+      "page_monitored": true
     },
     "Souhoola": {
       "ok": false,
       "count": 0,
       "url": "https://www.souhoola.com/",
-      "name": "Souhoola"
+      "name": "Souhoola",
+      "page_monitored": false
     },
     "Aman": {
       "ok": true,
       "count": 2,
       "url": "https://aman.eg/",
-      "name": "Aman"
+      "name": "Aman",
+      "page_monitored": true
+    },
+    "Halan": {
+      "ok": true,
+      "count": 0,
+      "url": "https://halan.com/personal-lending/",
+      "name": "Halan",
+      "page_monitored": true
+    },
+    "One Finance": {
+      "ok": false,
+      "count": 0,
+      "url": "https://onefinance.com.eg/",
+      "name": "One Finance",
+      "page_monitored": false
+    },
+    "Fawry (group)": {
+      "ok": true,
+      "count": 29,
+      "url": "https://www.fawry.com/ar/about-2/news/",
+      "name": "Fawry (group)",
+      "page_monitored": true
+    },
+    "Drive": {
+      "ok": true,
+      "count": 0,
+      "url": "https://www.drive-finance.com/ar",
+      "name": "Drive",
+      "page_monitored": true
+    },
+    "Seven": {
+      "ok": false,
+      "url": "https://seven.eg/",
+      "name": "Seven",
+      "error": "ConnectTimeout"
+    },
+    "Premium Card": {
+      "ok": false,
+      "count": 0,
+      "url": "https://premiumcard.net/ar/",
+      "name": "Premium Card",
+      "page_monitored": false
+    },
+    "Jameel Finance": {
+      "ok": false,
+      "count": 0,
+      "url": "https://jameelfinance.com.eg/en/",
+      "name": "Jameel Finance",
+      "page_monitored": false
+    },
+    "Jameel Finance - offers": {
+      "ok": false,
+      "count": 0,
+      "url": "https://jameelfinance.com.eg/en/offers/",
+      "name": "Jameel Finance - offers",
+      "page_monitored": false
+    },
+    "Klivvr": {
+      "ok": true,
+      "count": 0,
+      "url": "https://www.klivvr.com/ar",
+      "name": "Klivvr",
+      "page_monitored": true
     }
+  },
+  "snapshots": {
+    "Contact": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
+    "Aman": "1a5ba58740f64e63194dac8b7776ef4951f45f22175877765703fd0e26cb4b28",
+    "Halan": "30920cd5d0fe8e121cb8a1bef6a3ecad22a46bf43f8c553c3198c33d14027865",
+    "Fawry (group)": "d1058c15854548f4d42b50f532eb9115f06e1f4bfbc0d45777f66e729347bc89",
+    "Drive": "89dc638f64cfd89acaab877b18605577823257882d0b3049aeaf00954e7410a7",
+    "Klivvr": "9a4e064950688af2549d860e848def813464fa6b5e0cbb2e53cc448b4f5ac97c"
   },
   "items": [
     {
@@ -35,7 +109,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4"
     },
     {
@@ -46,7 +120,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757"
     },
     {
@@ -57,7 +131,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98"
     },
     {
@@ -68,7 +142,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228"
     },
     {
@@ -79,8 +153,327 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022"
+    },
+    {
+      "url": "https://contact.eg/en/media",
+      "title": "Contact — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Contact",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4"
+    },
+    {
+      "url": "https://aman.eg/",
+      "title": "Aman — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Aman",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "1a5ba58740f64e63194dac8b7776ef4951f45f22175877765703fd0e26cb4b28"
+    },
+    {
+      "url": "https://halan.com/personal-lending/",
+      "title": "Halan — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Halan",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "30920cd5d0fe8e121cb8a1bef6a3ecad22a46bf43f8c553c3198c33d14027865"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2026/12/06/%d9%81%d9%88%d8%b1%d9%8a-%d9%88%d8%b3%d8%a8%d9%8a%d9%83%d8%a9-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d9%86-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%84/",
+      "title": "فوري وسبيكة توقعان شراكة استراتيجية لتقديم حلول دفع رقمية متكاملة تدعم الاستثمار في الذهب والفضة",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "ee9577652bdaa95c64afd5e4774a5d33c814a3a2e62054fad7773c98c0324113"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2026/10/01/fawry-signs-strategic-partnership-with-congineer-to-integrate-retail-pro-and-odoo-systems-with-digital-payment-solutions-in-egypt-2/",
+      "title": "فوري توقع شراكة استراتيجية مع كونچينير لربط أنظمة ريتيل برو (Pro Retail) و Odoo بحلول الدفع الرقمي في مصر",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "3808483ee58e3ddb8d3674dc46f250d0317865ccf4a28cb65656eb98246d5917"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2026/07/21/%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d9%88%d9%82%d8%b9-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%85%d8%b9-%d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d8%a7%d9%84/",
+      "title": "فوري توقع شراكة استراتيجية مع كريستال مايند لتقديم حلول دفع رقمية متكاملة عبر نظامي نقاط البيع الخاص بهم",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "a1c23c7a8f1c92df64dd735e32cd746077aa05a4ecc34538c29714a2e192aec0"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2026/06/29/%d9%86%d8%b1%d8%af-%d9%88%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d9%86-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%84%d9%84%d8%a7/",
+      "title": "نرد وفوري توقعان شراكة استراتيجية للارتقاء بمنظومة الدفع المتكاملة لنقاط البيع",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "ef62568797600b3b2fd510b83340da3e46bdffb430ea0cf926a5ade02848d0c6"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2026/05/31/%d9%81%d9%88%d8%b1%d9%8a-%d9%88%d8%af%d9%88%d9%85%d8%aa%d9%8a-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d9%86-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%84/",
+      "title": "فوري ودومتي توقعان شراكة استراتيجية لإطلاق أول برنامج ولاء رقمي متكامل لتجار الجملة والموزعين في مصر",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "043c1a40c2fdd57100be173228b587e4fe1f1b2a14b408f6826852d709a885f3"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2026/05/12/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88%da%a4%d8%a7%d9%84%d9%8a%d9%88-%d9%84%d8%a5%d8%aa%d8%a7/",
+      "title": "شراكة استراتيجية بين فوري وڤاليو لإتاحة حلول دفع وتمويل مرنة على تطبيق ماي فوري",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "9e5e07b27db88e29f2d21d766a93575ad069f10c068cc0abd94968b7cad45251"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2025/11/30/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-%d8%a7%d9%88%d8%b1%d9%86%da%86/",
+      "title": "شراكة استراتيجية بين “فوري” و” اورنچ مصر” لتقديم تجربة شراء آمنة ومتكاملة للعملاء من خلال “Fawry Cover”",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "283428a8638e5f9459489c9dcaadcdbfb968ec4246fc6aa12959dcb34dae9499"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2025/11/04/%d9%81%d9%88%d8%b1%d9%8a-%d9%88%d9%88%d8%a7%d8%af%d9%8a-%d8%af%d8%ac%d9%84%d8%a9-%d9%84%d9%84%d8%aa%d9%86%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d9%88%d9%82%d8%b9/",
+      "title": "فوري ووادي دجلة للتنمية العقارية توقعان شراكة استراتيجية لتعزيز التحول الرقمي في السوق العقاري المصري",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "c44130a030acc885a371b00f78a2a2d74833397680248d5917f08a47d9fe85ba"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2025/08/10/%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%85%d8%b9-%d9%81%d8%b1%d8%b5%d8%a9/",
+      "title": "فوري تعلن عن شراكة استراتيجية مع فرصة لإتاحة خدمات “الشراء الآن والدفع لاحقًا” عبر ماكينات البيع الخاصة بها",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "30164c54ecd9471398de518e6ee097070fca8f21a2f16b5024950db9e0b78d84"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2025/03/19/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88%d9%83%d9%88%d9%86%d8%aa%d9%83%d8%aa-%d9%84%d8%aa%d8%b9/",
+      "title": "شراكة استراتيجية بين فوري وكونتكت لتعزيز منظومة الدفع الإلكتروني في مصر",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "e4728b9678de17a9324ca73800088f3f24d1e67d48a0cda2d692a2d7de387f7a"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2024/10/24/zoho-records-33-revenue-growth-in-egypt-and-allocates-35-million-in-a-joint-partnership-with-fawry-to-digitally-empower-businesses-in-egypt/",
+      "title": "زوهو تسجل نمواً في الإيرادات بنسبة 33٪ في مصر، وتخصص 35 مليون دولار في شراكة مع فوري لتمكين الشركات في مصر رقمياً",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "6457b5a79637110338abda6fc382b8912480f9136f61f6877a46c82f7139ec9d"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2024/03/04/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d8%af%d9%87%d8%a8-%d9%88%d9%be%d8%a7%d9%8a-%d9%85%d9%8a-payme/",
+      "title": "شراكة استراتيجية بين فوري دهب وپاي مي- PayMe لإتاحة خدمات الدفع الإلكتروني للمصريين المغتربين بدول التعاون الخليجي وجميع دول العالم",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "2e78e9a9d4acdabc65b718b639b331c15154c634888e258c28fd1d560aa25c5b"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2024/02/25/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d8%b4%d8%b1%d9%83%d8%a9-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-%d8%a7%d9%84-%d8%a7%d9%8a/",
+      "title": "شراكة استراتيجية بين شركة “فوري” و ” ال ايه ماركت” بهدف تنمية أعمال العلامات التجارية في السوق المصري “فوري” تتعاون مع ” ال ايه ماركت ” لتمكين العلامات التجارية المحلية في مصر",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "efae4802a38113abfba4628c31f7c68d7af92f3e3900382b2916ed9bbbaf9344"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2023/12/27/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-%d8%b3%d9%8a%d9%85%d8%a8%d9%84-%d8%aa%d8%a7%d8%aa/",
+      "title": "شراكة استراتيجية بين ‘فوري’ و ‘سيمبل تاتش’ لدعم مستقبل التكنولوجيا المالية والمدفوعات الرقمية في صناعة المطاعم بالشرق الأوسط وشمال أفريقيا",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "5adc024e3fe317ba5ee38457f653a799878cf741f38604dc49eb5eb79a77a998"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2023/06/01/%d9%85%d9%86%d8%b5%d8%a9-%d9%85%d9%86%d8%ac%d9%85-%d9%84%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d8%ab%d9%85%d9%8a%d9%86%d8%a9-%d8%aa%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%85%d8%b9-%d9%81%d9%88-2/",
+      "title": "“فوري” تعقد شراكة استراتيجية مع “Infobip” لتعزيز خدمات الدفع الإلكتروني",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "fed69b4668314edaa7c803916f4f7565231278739e06c95d21733132c427e83b"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2023/03/02/%d8%ae%d9%84%d8%a7%d9%84-%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa-%d9%85%d8%b9%d8%b1%d8%b6-%d9%83%d8%a7%d9%81%d9%8a%d9%83%d8%b3-cafex-%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d9%84%d9%86/",
+      "title": "خلال فعاليات معرض كافيكس –Caféx .. “فوري” تعلن عن تعاونها مع “سيرڤ” لتقديم خدمات الحلول الشاملة لإدارة المطاعم والكافيهات في مصر",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "4d48dbd1177330635034a022e1661687a6f5f35ad1c26a061a7b2dcfb8b1d579"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2023/02/06/%d8%a7%d9%88%d8%b1%d9%86%da%86-%d9%85%d8%b5%d8%b1-%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d9%85%d8%b9-%d9%81%d9%88%d8%b1%d9%8a/",
+      "title": "“اورنچ مصر” توقع اتفاقية شراكة مع “فوري” لتعزيز خدمات الدفع الرقمي",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "79524f429766a8cbeac675294f094bafdc7cb51f0d3c568644dc0849ed107f0f"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2023/01/12/%d9%81%d9%8a-%d8%b3%d8%b9%d9%8a%d9%87%d8%a7-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%85%d8%b1-%d9%84%d9%84%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%d8%a1-%d8%a8%d9%85%d9%88%d9%82%d9%81%d9%87%d8%a7-%d8%a7%d9%84%d8%a3/",
+      "title": "فوري بلس وايجيبت تراست يوقعان بروتوكول شراكة لإتاحة خدمات الختم والتوقيع الإلكتروني للعملاء",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "21aafe121892675153a45693aa6cba9f7ba40440765c274e972cfd48db23c064"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2022/12/07/%d9%81%d9%88%d8%b1%d9%8afmcg-%d8%aa%d8%b4%d8%a7%d8%b1%d9%83-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d8%b9%d8%a9-%d9%84%d9%85%d8%b9%d8%b1%d8%b6-%d9%81/",
+      "title": "“فوريFMCG ” تشارك في الدورة السابعة لمعرض “فوود أفريكا”",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "95286392ef3e2bb1090bf6d6f72c6bc8d6581c4b1faefdfdefe1ce73c0bb0b7b"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2022/08/21/strategic-partnership-between-fawry-and-egyptair-academy-2/",
+      "title": "شراكة استراتيجية بين فوري وأكاديمية مصر للطيران",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "c9a6bd0c2de95c9b3c7759cd88fb504dc65127cad1420b579c26a3d5033799c9"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2022/07/26/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-zvendo-com-%d9%84%d8%aa%d8%b9%d8%b2/",
+      "title": "شراكة استراتيجية بين فوري و “zVendo.com” لتعزيز قبول الدفع في التجارة الإلكترونية",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "d75baca6d697ee7cd1c543b447464ebbf22b1239b93e9d10ff7012e7ed5c8cb3"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2022/05/19/%d8%aa%d8%b9%d9%85%d9%8a%d9%82-%d8%a7%d9%84%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a8%d9%8a-%d8%aa%d9%83-%d9%88-%d9%81%d9%88%d8%b1%d9%8a-%d9%84%d8%aa%d9%82%d8%af%d9%8a%d9%85/",
+      "title": "تعميق الشراكة بين “بي تك” و “فوري” لتقديم المزيد من الخدمات لعملائها",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "17942449d91bf5aa7afea53feae630242d28791bec2b1cf39328a914e74fb916"
+    },
+    {
+      "url": "https://www.fawry.com/ar/2022/02/21/%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d9%84%d8%aa%d8%a3%d8%b3%d9%8a%d8%b3-%d9%85%d9%86%d8%b5%d8%a9/",
+      "title": "«فوري» تعلن عن توقيع شراكة لتأسيس منصة «رودرز» الرقمية لربط التجارة الإلكترونية بمندوبي الشحن",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "ed65889d8df7daf86f7292927474002eb9d78fbd4e3decdbc91388665d05daa1"
+    },
+    {
+      "url": "https://www.fawry.com/ar/about-2/news/",
+      "title": "Fawry (group) — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "d1058c15854548f4d42b50f532eb9115f06e1f4bfbc0d45777f66e729347bc89"
+    },
+    {
+      "url": "https://www.drive-finance.com/ar",
+      "title": "Drive — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Drive",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "89dc638f64cfd89acaab877b18605577823257882d0b3049aeaf00954e7410a7"
+    },
+    {
+      "url": "https://www.klivvr.com/ar",
+      "title": "Klivvr — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Klivvr",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T14:21:30+00:00",
+      "last_changed": "2026-12-07T14:21:30+00:00",
+      "fingerprint": "9a4e064950688af2549d860e848def813464fa6b5e0cbb2e53cc448b4f5ac97c"
     },
     {
       "url": "https://contact.eg/en/media/14/%60a-first-of-its-kind-strategic-alliance-between-%E2%80%9Ccontact-financial-holding%E2%80%9D-and-%E2%80%9Ce&-money%E2%80%9D-to-redefine-thedigital-finance-with-ai-powered-innovation",
