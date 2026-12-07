@@ -17,6 +17,7 @@ def valid(y,m,d):
 def parse(text):
     t=str(text or "").lower().translate(str.maketrans("أإآ٠١٢٣٤٥٦٧٨٩","ااا0123456789"))
     t=re.sub(r"[\u064b-\u065f\u0670]", "", t)
+    t=t.replace("،", ",")
     m=re.match(r"^\s*(20\d{2})-(\d{2})-(\d{2})(?:T|\s|$)",t,re.I)
     if m:return valid(*m.groups())
     names={n:i+1 for i,n in enumerate(MONTHS)}
