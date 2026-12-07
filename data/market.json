@@ -1,0 +1,130 @@
+{
+  "checked_at": "2026-12-07T14:18:40+00:00",
+  "sources": {
+    "Valu": {
+      "ok": false,
+      "count": 0,
+      "url": "https://www.valugroup.com/",
+      "name": "Valu"
+    },
+    "Contact": {
+      "ok": true,
+      "count": 13,
+      "url": "https://contact.eg/en/media",
+      "name": "Contact"
+    },
+    "Souhoola": {
+      "ok": false,
+      "count": 0,
+      "url": "https://www.souhoola.com/",
+      "name": "Souhoola"
+    },
+    "Aman": {
+      "ok": true,
+      "count": 2,
+      "url": "https://aman.eg/",
+      "name": "Aman"
+    }
+  },
+  "items": [
+    {
+      "url": "https://contact.eg/en/media/25/contact-financial-holding-appoints-dr.-manal-hussein-abdel-razek-as-chairperson-of-the-board",
+      "title": "News that matters to you about Contact",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Contact",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:18:40+00:00",
+      "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4"
+    },
+    {
+      "url": "https://contact.eg/en/media/26/sherif-bakir-joins-egyptian-federation-for-consumer-finance-board-at-contact",
+      "title": "In line with its continued leadership in Egypt’s non-banking financial services sector, and its active role in advancing the consumer finance industry, Contact Financial Holding, t...",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Contact",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:18:40+00:00",
+      "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757"
+    },
+    {
+      "url": "https://contact.eg/en/media/23/contact-and-safe-egypt-partner-to-empower-women-and-advance-financial-inclusion",
+      "title": "In line with its strategic vision to strengthen CSR and deliver sustainable developmental impact that supports economic and social empowerment while promoting responsible financing...",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Contact",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:18:40+00:00",
+      "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98"
+    },
+    {
+      "url": "https://contact.eg/en/media/22/contact-now-enters-egypt%E2%80%99s-sports-sector-with-digital-financing-solutions",
+      "title": "As part of its ongoing commitment to developing innovative financing models that align with the aspirations of Egyptians and support the sustainability of high-impact sectors, Cont...",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Contact",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:18:40+00:00",
+      "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228"
+    },
+    {
+      "url": "https://contact.eg/en/media/45/contact-financial-holding-and-al-safy-group-sign-mou-for-strategic-partnership",
+      "title": "Drawing on the combined expertise of two industry leaders, Contact Financial Holding, a leading non-...",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Contact",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:18:40+00:00",
+      "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022"
+    },
+    {
+      "url": "https://contact.eg/en/media/14/%60a-first-of-its-kind-strategic-alliance-between-%E2%80%9Ccontact-financial-holding%E2%80%9D-and-%E2%80%9Ce&-money%E2%80%9D-to-redefine-thedigital-finance-with-ai-powered-innovation",
+      "title": "This partnership was officially announced on the sidelines of the 45th GITEX Dubai, the world’s lead...",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Contact",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:18:40+00:00",
+      "fingerprint": "d1d26e7aced48751fdd30582be0e1120b137481d27c3f3b57d42d3a60012f2ac"
+    },
+    {
+      "url": "https://contact.eg/en/media/28/contact-financial-holding-appoints-john-saad-as-ceo,-building-on-the-solid-foundation-laid-by-said-zater-with-strong-fy24-figures:-total-portfolio-surpasses-egp-21bn,-almost-egp-75bn-in-total-lending,-and-gwp-close-to-egp-7bn",
+      "title": "In a strategic move, Contact Financial Holding reaffirmed its ongoing commitment to growth, innovati...",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Contact",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:18:40+00:00",
+      "fingerprint": "26a17e2fb558bcaa6166c34cb9ee46986e555606796122718426fb60d730f09a"
+    },
+    {
+      "url": "https://aman.eg/ar/newsroom/%d8%a3%d9%85%d8%a7%d9%86-%d8%aa%d8%b7%d9%84%d9%82-%d8%ae%d8%b7%d8%b7-%d8%aa%d9%85%d9%88%d9%8a%d9%84%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%af%d8%b9%d9%85-%d8%a3%d8%b5%d8%ad%d8%a7%d8%a8/",
+      "title": "إعلان شراكة مميزة مع كرتونة 📢 اقرأ أكثر الخميس، 14 ديسمبر، 2023",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Aman",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:18:40+00:00",
+      "fingerprint": "5aa1b4151e7bcd9849caa8e9bc4131f514d018df8c4d1c5bd0956f283d693e1e"
+    },
+    {
+      "url": "https://aman.eg/ar/newsroom/%d9%86%d8%ad%d9%86-%d9%86%d8%b9%d9%85%d9%84-%d9%84%d8%af%d9%89-%d8%a3%d8%ad%d8%af-%d8%a3%d9%81%d8%b6%d9%84-%d8%a3%d8%b5%d8%ad%d8%a7%d8%a8-%d8%a7%d9%84%d8%b9%d9%85%d9%84/",
+      "title": "أمان تعقد شراكة مع “ذهب مصر” لإتاحة تقسيط شراء الذهب اقرأ أكثر الخميس، 14 ديسمبر، 2023",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Aman",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T14:18:40+00:00",
+      "last_changed": "2026-12-07T14:18:40+00:00",
+      "fingerprint": "4b17bda414ca00fbc87865908217c07e76d7f72d48f4f75e540a935bbfdedcea"
+    }
+  ]
+}
