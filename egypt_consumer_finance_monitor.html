@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Egypt Consumer Finance Monitor</title>
+<style>
+:root{--bg:#f4f6fa;--panel:#fff;--ink:#172033;--muted:#687386;--line:#e5e9f0;--navy:#13243a;--blue:#2563eb;--teal:#0f766e;--amber:#b45309;--red:#b91c1c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif}
+header{background:linear-gradient(120deg,#10243b,#1d4260);color:#fff;padding:24px max(22px,calc((100% - 1250px)/2));}
+.top{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.brand{font-size:22px;font-weight:800}.sub{color:#c5d5e5;font-size:12px;margin-top:7px}
+.pill{border:1px solid #66819b;border-radius:20px;padding:8px 12px;font-size:12px;color:#e7f0f8}
+main{max-width:1250px;margin:24px auto;padding:0 18px}.notice{background:#fff7e6;border:1px solid #f3d49a;color:#744210;padding:13px 15px;border-radius:12px;font-size:13px;line-height:1.8;margin-bottom:18px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:18px}.stat,.panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:15px}.stat{padding:17px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:25px;margin-top:9px}.stat span{font-size:11px;color:var(--muted)}
+.tabs{display:flex;gap:8px;overflow:auto;margin:18px 0}.tab{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 15px;white-space:nowrap;cursor:pointer;color:#344054}.tab.active{background:var(--navy);color:white;border-color:var(--navy)}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}.toolbar input,.toolbar select{border:1px solid var(--line);background:white;border-radius:10px;padding:11px 12px;font:inherit;min-width:160px}.toolbar input{flex:1;min-width:220px}
+.layout{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}.panel{padding:18px}.panel h2{font-size:17px;margin:0 0 14px}.item{padding:14px 0;border-top:1px solid var(--line)}.item:first-of-type{border-top:0}.meta{display:flex;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin-bottom:8px}.tag{border-radius:6px;padding:4px 7px;font-size:11px;background:#eaf1ff;color:#214c9a}.tag.reg{background:#fff1df;color:#96500a}.tag.offer{background:#e5f7ef;color:#116149}.item h3{font-size:14px;margin:0 0 7px;line-height:1.7}.item p{font-size:12px;line-height:1.8;color:#566174;margin:0}.item a{display:inline-block;margin-top:9px;color:var(--blue);font-size:12px;text-decoration:none}
+.company-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.company{border:1px solid var(--line);border-radius:10px;padding:11px;font-size:12px;line-height:1.6}.company small{display:block;color:var(--muted);margin-top:4px}
+.footer{font-size:11px;color:var(--muted);margin:18px 2px;line-height:1.8}.hidden{display:none!important}.empty{color:var(--muted);padding:25px;text-align:center}
+button{font-family:inherit}.action{background:var(--blue);border:0;color:white;padding:10px 14px;border-radius:9px;cursor:pointer}.ghost{background:white;border:1px solid var(--line);color:#344054;padding:10px 14px;border-radius:9px;cursor:pointer}
+@media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.company-list{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><div class="top"><div><div class="brand">Egypt Consumer Finance Monitor</div><div class="sub">منصة رصد سوق التمويل الاستهلاكي في مصر · Regulatory & Market Intelligence</div></div><div class="pill">نسخة تجريبية محلية · بيانات مرجعية أولية</div></div></header>
+<main>
+<div class="notice"><b>تنويه مهم:</b> هذه نسخة أولية تفاعلية تعمل داخل المتصفح. الأخبار المعروضة أمثلة موثقة بروابطها الرسمية، وقائمة الشركات مقتطف أولي من سجل الهيئة وليست حصرًا نهائيًا. الفحص التلقائي اليومي والإشعارات يحتاجان إلى تشغيل خدمة خلفية واستضافة وربط مصادر البيانات.</div>
+<section class="stats">
+<div class="stat"><small>شركات ظاهرة في السجل الأولي</small><strong id="companyCount">20</strong><span>من صفحة السجل المتاحة حاليًا</span></div>
+<div class="stat"><small>مستجدات رقابية مرجعية</small><strong>5</strong><span>قرارات وأخبار منشورة في 2026</span></div>
+<div class="stat"><small>آخر مراجعة للمصادر</small><strong style="font-size:19px">07 ديسمبر 2026</strong><span>تاريخ إعداد النسخة الأولية</span></div>
+<div class="stat"><small>تحديث آلي</small><strong style="font-size:19px;color:var(--amber)">غير مفعّل</strong><span>بانتظار إعداد الخادم والجدولة</span></div>
+</section>
+<div class="tabs">
+<button class="tab active" data-tab="feed">آخر المستجدات</button><button class="tab" data-tab="reg">الرقابة المالية</button><button class="tab" data-tab="companies">دليل الشركات</button><button class="tab" data-tab="watch">قائمة المتابعة</button>
+</div>
+<section id="feed">
+<div class="toolbar"><input id="search" placeholder="ابحث في الأخبار أو الشركات أو الكلمات المفتاحية..."><select id="kind"><option value="">كل التصنيفات</option><option value="تنظيمي">قرارات وتعليمات رقابية</option><option value="سوق">أخبار السوق والشركات</option><option value="تقني">تكنولوجيا وتشغيل</option></select><select id="sort"><option value="new">الأحدث أولاً</option><option value="old">الأقدم أولاً</option></select></div>
+<div class="layout"><div class="panel"><h2>موجز المستجدات</h2><div id="items"></div></div><aside class="panel"><h2>أهم ما يستحق المتابعة</h2>
+<div class="item"><div class="meta"><span class="tag reg">قرار رقابي</span><span>12 نوفمبر 2026</span></div><h3>تمديد وقف طلبات تأسيس وترخيص شركات جديدة لمدة عام</h3><p>وفق إعلان الهيئة، يمتد الوقف حتى 11 أكتوبر 2027 للطلبات التقليدية، مع وقف منفصل لتراخيص شركات التمويل الاستهلاكي الرقمية حتى 25 فبراير 2027.</p><a href="https://fra.gov.eg/en/fra_news/" target="_blank" rel="noopener">مصدر الهيئة ←</a></div>
+<div class="item"><div class="meta"><span class="tag reg">قرار رقابي</span><span>24 سبتمبر 2026</span></div><h3>الربط الإلكتروني لقواعد بيانات الشركات مع الهيئة</h3><p>متطلبات الجاهزية لربط بيانات العملاء والعمليات وتصنيف السلع والخدمات وانتظام السداد.</p><a href="https://fra.gov.eg/" target="_blank" rel="noopener">الموقع الرسمي للهيئة ←</a></div>
+</aside></div></section>
+<section id="reg" class="hidden"><div class="panel"><h2>القرارات والتعليمات الرقابية</h2><div id="regItems"></div></div></section>
+<section id="companies" class="hidden"><div class="panel"><h2>شركات التمويل الاستهلاكي — سجل أولي</h2><div class="toolbar"><input id="companySearch" placeholder="ابحث باسم الشركة..."></div><div class="company-list" id="companiesList"></div><p class="footer">الأسماء وتواريخ الترخيص من سجل شركات التمويل المنشور على موقع الهيئة. يرجى مراجعة السجل الرسمي للتحقق من الحالة الحالية وأي صفحات لاحقة.</p><a href="https://fra.gov.eg/سجلات-لشركات-التمويل/?filtered_type=consumer-finance&taxonomy_filter=financing_operating_companies" target="_blank" rel="noopener">فتح سجل الهيئة الرسمي ←</a></div></section>
+<section id="watch" class="hidden"><div class="panel"><h2>قائمة متابعة شخصية</h2><p class="footer">أضف أسماء الشركات أو الكلمات المفتاحية التي تريد إبرازها أثناء البحث. تُحفظ القائمة على هذا المتصفح فقط.</p><div class="toolbar"><input id="watchInput" placeholder="مثال: أمان، BNPL، OTP، I-Score"><button class="action" id="addWatch">إضافة</button></div><div id="watchList"></div></div></section>
+<div class="footer">المصادر الأساسية: الهيئة العامة للرقابة المالية (FRA). لا تمثل الملخصات تفسيرًا قانونيًا أو تأكيدًا على سريان الالتزام على حالة بعينها؛ ارجع دائمًا إلى نص القرار المنشور والوقائع المصرية.</div>
+</main>
+<script>
+const companies=[
+["منزل للتمويل الاستهلاكي والتمويل العقاري","2026-09-02"],["ملاذ للتمويل الاستهلاكي","2026-05-19"],["تيلدا للتمويل الاستهلاكي","2026-03-16"],["الجو للتمويل الاستهلاكي (أورايون سابقًا)","2026-01-18"],["أدفا للتمويل الاستهلاكي ADVA","2026-01-15"],["كليفر KLIVVR","2025-04-30"],["برافو فاينانس BRAVO FINANCE","2025-04-13"],["لايم LIMA CONSUMER FINANCE","2025-03-12"],["باي آند جو BUY AND GO","2025-01-19"],["جلوبال كونتكت GLOBAL CONTACT FINANCE","2024-08-06"],["بي تك فاينانس BTECH FINANCE","2024-05-19"],["معاك للتمويل الاستهلاكي","2024-04-15"],["أوتو للتمويل الاستهلاكي","2023-11-30"],["أمان للتمويل الاستهلاكي","2023-02-05"],["أور للتمويل الاستهلاكي","2022-10-23"],["الكان فاينانس ALKAN FINANCE","2022-09-15"],["خزنة للتمويل الاستهلاكي","2022-09-15"],["شهري للتمويل الاستهلاكي","2022-08-04"],["وان فاينانس ONE FINANCE","2022-04-28"],["كوربليس للتأجير التمويلي مصر","2026-08-24"]
+];
+const news=[
+{date:"2026-11-12",type:"تنظيمي",tag:"قرار رقابي",title:"الهيئة تمدد وقف طلبات تأسيس وترخيص شركات التمويل الاستهلاكي لمدة عام",desc:"يمتد وقف الطلبات التقليدية حتى 11 أكتوبر 2027 وفق قرار مجلس إدارة الهيئة رقم 213 لسنة 2026. ويظل الوقف الخاص بشركات التكنولوجيا المالية قائمًا حتى 25 فبراير 2027 وفق القرار رقم 43 لسنة 2026.",url:"https://fra.gov.eg/en/fra_news/",source:"FRA"},
+{date:"2026-09-24",type:"تنظيمي",tag:"قرار رقابي",title:"إلزام شركات التمويل الاستهلاكي بالجاهزية لربط قواعد بياناتها مع الهيئة",desc:"القرار رقم 2684 لسنة 2026 يشمل بيانات العملاء والعمليات الممولة وتصنيف السلع والخدمات وانتظام السداد، وبدأ العمل به في 24 سبتمبر 2026.",url:"https://fra.gov.eg/",source:"FRA"},
+{date:"2026-09-14",type:"تقني",tag:"امتثال وتشغيل",title:"تفعيل التحقق باستخدام OTP عند تنفيذ واستخدام عقود التمويل",desc:"أعلنت الهيئة إلزام الجهات المعنية باستكمال التكاملات الفنية والتشغيلية خلال شهرين لتنفيذ القرار رقم 133 لسنة 2026، مع الاحتفاظ بسجلات رموز التحقق.",url:"https://fra.gov.eg/en/fra_news/",source:"FRA"},
+{date:"2026-09-12",type:"تقني",tag:"ربط ائتماني",title:"الربط اللحظي مع شركة الاستعلام الائتماني I-Score",desc:"قرار مجلس إدارة الهيئة رقم 174 لسنة 2026 يلزم شركات التمويل الاستهلاكي بالإبلاغ في مراحل التمويل والسداد وإنهاء التمويل والإجراءات القانونية.",url:"https://fra.gov.eg/",source:"FRA"},
+{date:"2026-09-05",type:"تنظيمي",tag:"دليل تنظيمي",title:"إصدار أول دليل شامل لقواعد وضوابط نشاط التمويل الاستهلاكي",desc:"الدليل يجمع المتطلبات التنظيمية والرقابية، ومنها الحوكمة والملاءة المالية والجدارة الائتمانية وحماية العملاء والإفصاح عن التكلفة والرسوم.",url:"https://fra.gov.eg/fra_news/",source:"FRA"},
+{date:"2026-10-29",type:"سوق",tag:"مؤشرات سوق",title:"الهيئة تشير إلى وجود 50 مقدم خدمة في سوق التمويل الاستهلاكي",desc:"بحسب تصريحات منشورة صحفيًا، يضم السوق 37 شركة و13 مقدم خدمة من منتجي السلع أو موزعيها الذين يقدمون التمويل بالتقسيط.",url:"https://www.shorouknews.com/news/view.aspx?cdate=29102026&id=5e622f8b-0f9b-433b-ace8-d70a9381c58b",source:"الشروق"}
+];
+const $=id=>document.getElementById(id);
+function renderNews(list,target){$(target).innerHTML=list.length?list.map(n=>`<article class="item"><div class="meta"><span class="tag ${n.type==='تنظيمي'?'reg':n.type==='سوق'?'offer':''}">${n.tag}</span><span>${n.date}</span><span>${n.source}</span></div><h3>${n.title}</h3><p>${n.desc}</p><a href="${n.url}" target="_blank" rel="noopener">عرض المصدر الأصلي ←</a></article>`).join(""):'<div class="empty">لا توجد نتائج مطابقة.</div>'}
+function updateFeed(){let q=$("search").value.trim().toLowerCase(),k=$("kind").value,arr=news.filter(n=>(!k||n.type===k)&&(!q||[n.title,n.desc,n.source,n.tag].join(" ").toLowerCase().includes(q)));if($("sort").value==="old")arr.reverse();renderNews(arr,"items")}
+function renderCompanies(){let q=$("companySearch").value.trim().toLowerCase();$("companiesList").innerHTML=companies.filter(c=>c[0].toLowerCase().includes(q)).map(c=>`<div class="company">${c[0]}<small>تاريخ الترخيص المسجل: ${c[1]}</small></div>`).join("")||'<div class="empty">لا توجد نتائج.</div>'}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));["feed","reg","companies","watch"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab));}));
+["search","kind","sort"].forEach(id=>$(id).addEventListener("input",updateFeed));$("companySearch").addEventListener("input",renderCompanies);
+renderNews(news,"items");renderNews(news.filter(n=>n.type==="تنظيمي"||n.type==="تقني"),"regItems");renderCompanies();
+function getWatch(){try{return JSON.parse(localStorage.getItem("ecfm-watch")||"[]")}catch(e){return []}}
+function showWatch(){let a=getWatch();$("watchList").innerHTML=a.length?a.map((x,i)=>`<div class="item">${x} <button class="ghost" onclick="removeWatch(${i})">حذف</button></div>`).join(""):'<div class="empty">لم تضف كلمات بعد.</div>'}
+function removeWatch(i){let a=getWatch();a.splice(i,1);localStorage.setItem("ecfm-watch",JSON.stringify(a));showWatch()}
+$("addWatch").addEventListener("click",()=>{let v=$("watchInput").value.trim();if(!v)return;let a=getWatch();if(!a.includes(v))a.push(v);localStorage.setItem("ecfm-watch",JSON.stringify(a));$("watchInput").value="";showWatch()});showWatch();
+</script></body></html>
