@@ -1,12 +1,11 @@
 {
-  "checked_at": "2026-12-07T14:38:07+00:00",
+  "checked_at": "2026-12-07T14:42:10+00:00",
   "sources": {
     "Valu": {
       "ok": false,
-      "count": 0,
       "url": "https://valugroup.com/investor-relations",
       "name": "Valu",
-      "page_monitored": false
+      "error": "ConnectTimeout"
     },
     "Contact": {
       "ok": true,
@@ -72,17 +71,15 @@
     },
     "Jameel Finance": {
       "ok": false,
-      "count": 0,
       "url": "https://jameelfinance.com.eg/en/",
       "name": "Jameel Finance",
-      "page_monitored": false
+      "error": "HTTPError"
     },
     "Jameel Finance - offers": {
       "ok": false,
-      "count": 0,
       "url": "https://jameelfinance.com.eg/en/offers/",
       "name": "Jameel Finance - offers",
-      "page_monitored": false
+      "error": "HTTPError"
     },
     "Klivvr": {
       "ok": true,
@@ -131,7 +128,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:38:07+00:00",
+      "last_changed": "2026-12-07T14:42:10+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4"
     },
     {
@@ -142,7 +139,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:38:07+00:00",
+      "last_changed": "2026-12-07T14:42:10+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757"
     },
     {
@@ -153,7 +150,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:38:07+00:00",
+      "last_changed": "2026-12-07T14:42:10+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98"
     },
     {
@@ -164,7 +161,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:38:07+00:00",
+      "last_changed": "2026-12-07T14:42:10+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228"
     },
     {
@@ -175,7 +172,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T14:38:07+00:00",
+      "last_changed": "2026-12-07T14:42:10+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022"
     },
     {
