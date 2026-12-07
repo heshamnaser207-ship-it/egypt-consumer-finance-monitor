@@ -57,7 +57,7 @@ const $=id=>document.getElementById(id);
 const escapeHTML=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function safeURL(v){try{const u=new URL(v);return u.protocol==="https:"?escapeHTML(u.href):"#"}catch{return "#"}}
 function renderNews(list,target){$(target).innerHTML=list.length?list.map(n=>'<article class="item"><div class="meta"><span class="tag '+(n.type==="تنظيمي"?"reg":n.type==="سوق"?"offer":"")+'">'+escapeHTML(n.tag)+'</span><span>'+escapeHTML(n.date?"تاريخ النشر: "+n.date:"رُصد: "+(n.first_seen||"").slice(0,10))+'</span><span>'+escapeHTML(n.source)+'</span></div><h3>'+escapeHTML(n.title)+'</h3><p>'+escapeHTML(n.desc)+'</p><a href="'+safeURL(n.url)+'" target="_blank" rel="noopener noreferrer">عرض المصدر الأصلي ←</a></article>').join(""):'<div class="empty">لا توجد نتائج مطابقة.</div>'}
-function updateFeed(){let q=$("search").value.trim().toLowerCase(),k=$("kind").value,arr=news.filter(n=>(!k||n.type===k)&&(!q||[n.title,n.desc,n.source,n.tag].join(" ").toLowerCase().includes(q)));arr.sort((a,b)=>String(b.date||b.last_changed||b.first_seen||"").localeCompare(String(a.date||a.last_changed||a.first_seen||"")));if($("sort").value==="old")arr.reverse();renderNews(arr,"items")}
+function updateFeed(){let q=$("search").value.trim().toLowerCase(),k=$("kind").value,arr=news.filter(n=>(!k||n.type===k)&&(!q||[n.title,n.desc,n.source,n.tag,n.company].join(" ").toLowerCase().includes(q)));arr.sort((a,b)=>String(b.date||b.last_changed||b.first_seen||"").localeCompare(String(a.date||a.last_changed||a.first_seen||"")));if($("sort").value==="old")arr.reverse();renderNews(arr,"items")}
 function renderCompanies(){let q=$("companySearch").value.trim().toLowerCase();$("companiesList").innerHTML=companies.filter(c=>c[0].toLowerCase().includes(q)).map(c=>`<div class="company">${escapeHTML(c[0])}<small>تاريخ الترخيص المسجل: ${escapeHTML(c[1])}</small></div>`).join("")||'<div class="empty">لا توجد نتائج.</div>'}
 document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));["feed","reg","companies","watch"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab));}));
 ["search","kind","sort"].forEach(id=>$(id).addEventListener("input",updateFeed));$("companySearch").addEventListener("input",renderCompanies);
@@ -68,7 +68,7 @@ function removeWatch(i){let a=getWatch();a.splice(i,1);localStorage.setItem("ecf
 $("addWatch").addEventListener("click",()=>{let v=$("watchInput").value.trim();if(!v)return;let a=getWatch();if(!a.includes(v))a.push(v);localStorage.setItem("ecfm-watch",JSON.stringify(a));$("watchInput").value="";showWatch()});showWatch();
 
 async function loadMonitor(){
- const results=await Promise.allSettled(["data/fra.json","data/market.json"].map(async path=>{const r=await fetch(path,{cache:"no-store"});if(!r.ok)throw Error(path);return r.json()}));
+ const results=await Promise.allSettled(["data/fra.json","data/market.json","data/press.json"].map(async path=>{const r=await fetch(path,{cache:"no-store"});if(!r.ok)throw Error(path);return r.json()}));
  let statuses=[],all=[],checks=[];
  for(const result of results){if(result.status!=="fulfilled")continue;const d=result.value;checks.push(d.checked_at||"");all.push(...(Array.isArray(d.items)?d.items:[]));for(const [key,v] of Object.entries(d.sources||{}))statuses.push({key,...v});}
  news=Array.from(new Map(all.filter(n=>n&&n.url&&n.title).map(n=>[n.url,n])).values());
@@ -76,7 +76,7 @@ async function loadMonitor(){
  $("regCount").textContent=news.filter(n=>n.type==="تنظيمي").length;
  const ok=statuses.filter(x=>x.ok).length;
  $("monitorState").textContent=!statuses.length?"بانتظار الفحص":ok===statuses.length?"ناجح":ok?"نجاح جزئي":"تعذر الاتصال";
- $("monitorNotice").textContent="المواد أدناه من الرصد الآلي فقط. تاريخ الرصد ليس بالضرورة تاريخ النشر. التغطية تقتصر على المصادر المتاحة، ولا تمثل حصراً لكل السوق. المصادر الناجحة: "+ok+" / "+statuses.length+".";
+ $("monitorNotice").textContent="المواد أدناه من الرصد الآلي فقط، وتشمل المصادر الرسمية والرصد الصحفي المفهرس. تاريخ الرصد ليس بالضرورة تاريخ النشر. التغطية تقتصر على المصادر المتاحة، ولا تمثل حصراً لكل السوق. المصادر الناجحة: "+ok+" / "+statuses.length+".";
  $("sourceStatus").innerHTML=statuses.length?statuses.map(x=>'<div class="item"><a href="'+safeURL(x.url)+'" target="_blank" rel="noopener">'+escapeHTML(x.name||x.key)+'</a><p>'+escapeHTML(x.ok?"تم الفحص — "+(x.count??0)+" مواد":"تعذر الفحص")+'</p></div>').join(""):"لم تصل نتائج الفحص بعد.";
  updateFeed();renderNews(news.filter(n=>n.type==="تنظيمي"||n.type==="تقني"),"regItems");
  renderNews(news.filter(n=>n.type==="تنظيمي").sort((a,b)=>String(b.last_changed||b.first_seen).localeCompare(String(a.last_changed||a.first_seen))).slice(0,3),"alerts");
