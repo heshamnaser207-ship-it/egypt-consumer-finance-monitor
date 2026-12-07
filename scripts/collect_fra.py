@@ -10,6 +10,7 @@ SOURCES = {
     "news": "https://fra.gov.eg/news/",
     "notices": "https://fra.gov.eg/تعميمات-ومنشورات/",
     "legislation": "https://fra.gov.eg/تشريعات-أنشطة-التمويل-غير-المصرفي-2/",
+    "licenses": "https://fra.gov.eg/قرارات-سجلات-التمويل/",
 }
 OUT = Path("data/fra.json")
 KEY = re.compile(r"تمويل\s+(?:ال)?ا[ل]?ستهلاك[يى]|تمويل\s+غير\s+المصرف[يى]|تمويل\s+غير\s+مصرف[يى]|consumer finance|أنشطة التمويل غير المصرف", re.I)
@@ -35,8 +36,8 @@ def extract(html, url, kind, now):
         title = clean(a.get_text(" ", strip=True))
         if not title or len(title) < 12:
             continue
-        if kind == "legislation":
-            if not (".pdf" in urlsplit(link).path.lower() or re.search(r"قرار|كتاب دوري|تعميم|قانون", title)):
+        if kind in {"legislation", "licenses"}:
+            if not ((".pdf" in urlsplit(link).path.lower() or "/regulations/" in urlsplit(link).path or "/financing/" in urlsplit(link).path) or re.search(r"قرار|كتاب دوري|تعميم|قانون", title)):
                 continue
             if not re.search(r"قرار|كتاب دوري|تعميم|قانون", title):
                 continue
@@ -55,13 +56,17 @@ def extract(html, url, kind, now):
                 continue
             candidates += 1
             context = title
+        if kind in {"legislation", "licenses"}:
+            for sib in [a.find_next_sibling(), a.parent.find_next_sibling()]:
+                if sib and len(clean(sib.get_text(" ", strip=True))) < 750:
+                    context += " " + clean(sib.get_text(" ", strip=True))
         if not KEY.search(context.replace("أ", "ا").replace("إ", "ا")) and not KEY.search(context):
             continue
         # Never infer publication date from discovery or the year of a decision.
         key = canonical(link)
         digest = hashlib.sha256(context.encode()).hexdigest()
-        items[key] = dict(url=link, title=title[:280], desc=(context[:350] if context != title else "راجع المصدر الرسمي للتفاصيل."), source="FRA", type="تنظيمي", tag={"news":"خبر الهيئة","notices":"تنويه","legislation":"تشريع"}[kind], first_seen=now, fingerprint=digest)
-    if not candidates or not items:
+        items[key] = dict(url=link, title=title[:280], desc=(context[:350] if context != title else "راجع المصدر الرسمي للتفاصيل."), source="FRA", type="تنظيمي", tag={"news":"خبر الهيئة","notices":"تنويه","legislation":"تشريع","licenses":"ترخيص"}[kind], first_seen=now, fingerprint=digest)
+    if not candidates:
         raise ValueError("No matching entries; listing may have changed or access failed")
     return items
 
