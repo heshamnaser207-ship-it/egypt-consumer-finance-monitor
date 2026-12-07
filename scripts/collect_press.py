@@ -40,12 +40,14 @@ def scan(company):
             if not title or urlsplit(link).scheme!="https": continue
             if not any(normalize(a) in normalize(title) for a in aliases): continue
             publisher=item.findtext("source","").strip()
+            source_node=item.find("source")
+            publisher_url=source_node.get("url","") if source_node is not None else ""
             guid=item.findtext("guid",link)
             key=hashlib.sha256(guid.encode()).hexdigest()
             date=""
             try: date=parsedate_to_datetime(item.findtext("pubDate","")).date().isoformat()
             except (ValueError,TypeError): pass
-            result.append({"id":key,"url":link,"title":title[:350],"date":date,"source":publisher or "Google News","company":name,"desc":"خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.","type":"سوق","tag":"رصد صحفي","fingerprint":key})
+            result.append({"id":key,"url":link,"title":title[:350],"date":date,"date_basis":"rss" if date else "","publisher_url":publisher_url,"source":publisher or "Google News","company":name,"desc":"خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.","type":"سوق","tag":"رصد صحفي","fingerprint":key})
         state.update(ok=True,count=len(result))
     except (requests.RequestException,ValueError,ET.ParseError) as exc:
         state["error"]=type(exc).__name__
