@@ -22,6 +22,38 @@ def official(url):
 def canonical(url):
     p = urlsplit(url)
     return urlunsplit(("https", "fra.gov.eg", p.path.rstrip("/"), p.query, ""))
+DECISION = re.compile(r"(?:قرار\s+(?:(?:مجلس\s+إدارة|رئيس)\s+الهيئة\s+)?(?:رقم\s*)?|كتاب\s+دوري\s+رقم\s*)\(?\s*[\d٠-٩]+\s*\)?\s*لسن[هة]\s*[\d٠-٩]+", re.I)
+def own_context(title, text):
+    # A listing must never borrow another decision's subject.
+    matches=list(DECISION.finditer(text))
+    if len(matches)>1:
+        first=matches[0].group()
+        for m in matches[1:]:
+            if m.group()!=first:
+                text=text[:m.start()]
+                break
+    if title in text:
+        text=text[text.index(title):]
+    parts=text.split(title)
+    if len(parts)>2:
+        text=title+parts[1]
+    return clean(text)
+def decision_context(a,title):
+    best=title
+    for parent in list(a.parents)[:4]:
+        if len(parent.select("a[href]"))!=1: break
+        t=clean(parent.get_text(" ",strip=True))
+        if len(t)<=850 and len(t)>len(best):
+            best=t
+        if parent.name=="li": break
+    if len(best)<=len(title)+4:
+        for sib in (a.find_next_sibling(),a.parent.find_next_sibling()):
+            if sib is None or sib.select_one("a[href]") or sib.name=="a":continue
+            t=clean(sib.get_text(" ",strip=True))
+            if t and len(t)<=700 and not DECISION.search(t) and re.match(r"^(?:بشأن|بشان|الموافقة|تجديد|منح|قيد|مد|إلغاء|الغاء|وقف|ضوابط|تعديل|الزام|إلزام|الترخيص)",t):
+                best=title+" "+t
+                break
+    return own_context(title,best)
 def extract(html, url, kind, now):
     soup = BeautifulSoup(html, "html.parser")
     if "request rejected" in soup.get_text(" ", strip=True).lower() or "not authorized to access" in soup.get_text(" ", strip=True).lower():
@@ -42,13 +74,7 @@ def extract(html, url, kind, now):
             if not re.search(r"قرار|كتاب دوري|تعميم|قانون", title):
                 continue
             candidates += 1
-            context = title
-            for parent in list(a.parents)[:4]:
-                t = clean(parent.get_text(" ", strip=True))
-                if len(t) <= 750 and len(t) > len(context) and len(parent.select("a[href]")) <= 2:
-                    context = t
-                if parent.name == "li":
-                    break
+            context = decision_context(a,title)
         else:
             if kind == "news" and "/fra_news/" not in urlsplit(link).path:
                 continue
@@ -56,10 +82,6 @@ def extract(html, url, kind, now):
                 continue
             candidates += 1
             context = title
-        if kind in {"legislation", "licenses"}:
-            for sib in [a.find_next_sibling(), a.parent.find_next_sibling()]:
-                if sib and len(clean(sib.get_text(" ", strip=True))) < 750:
-                    context += " " + clean(sib.get_text(" ", strip=True))
         if not KEY.search(context.replace("أ", "ا").replace("إ", "ا")) and not KEY.search(context):
             continue
         # Never infer publication date from discovery or the year of a decision.
@@ -73,7 +95,13 @@ def extract(html, url, kind, now):
 def main():
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"items": []}
-    archive = {canonical(x["url"]): x for x in old["items"]}
+    archive = {}
+    for x in old["items"]:
+        if x.get("tag") in {"تشريع","ترخيص"}:
+            x["desc"]=own_context(x["title"],x.get("desc",""))
+            if not KEY.search(x["desc"]) and x.get("tag")=="ترخيص":
+                continue
+        archive[canonical(x["url"])]=x
     status = {}
     for kind, url in SOURCES.items():
         try:
@@ -86,6 +114,8 @@ def main():
                 previous = archive.get(key, {})
                 item["first_seen"] = previous.get("first_seen", now)
                 item["last_changed"] = previous.get("last_changed", now) if previous.get("fingerprint") == item["fingerprint"] else now
+                if previous.get("date") and previous.get("date_basis") in {"publisher","official_listing","official_gazette"}:
+                    item.update({k:previous[k] for k in ("date","date_basis") if k in previous})
                 archive[key] = item
             status[kind] = {"ok": True, "count":len(entries), "url":url}
         except (requests.RequestException, ValueError) as exc:
