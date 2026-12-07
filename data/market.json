@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T17:15:08+00:00",
+  "checked_at": "2026-12-07T18:20:53+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -21,7 +21,7 @@
       "ok": false,
       "url": "https://www.souhoola.com/",
       "name": "Souhoola",
-      "error": "HTTPError"
+      "error": "ValueError"
     },
     "Aman": {
       "ok": true,
@@ -51,7 +51,7 @@
       "ok": false,
       "url": "https://www.fawry.com/ar/about-2/news/",
       "name": "Fawry (group)",
-      "error": "HTTPError"
+      "error": "ValueError"
     },
     "Drive": {
       "ok": true,
@@ -111,7 +111,7 @@
       "ok": false,
       "url": "https://souhoola.com/faq",
       "name": "Souhoola - offers FAQ",
-      "error": "HTTPError"
+      "error": "ValueError"
     },
     "Seven - Beltone": {
       "ok": true,
@@ -144,10 +144,12 @@
       "error": "Error"
     },
     "2B - Souhoola offer": {
-      "ok": false,
+      "ok": true,
+      "count": 1,
       "url": "https://2b.com.eg/en/souhoola-2b-offer23",
       "name": "2B - Souhoola offer",
-      "error": "HTTPError"
+      "page_monitored": true,
+      "method": "html"
     },
     "One Finance - news": {
       "ok": false,
@@ -166,12 +168,10 @@
       "method": "html"
     },
     "Forsa - offers": {
-      "ok": true,
-      "count": 16,
+      "ok": false,
       "url": "https://forsaegypt.com/en/offers",
       "name": "Forsa - offers",
-      "page_monitored": true,
-      "method": "browser"
+      "error": "Error"
     },
     "Valu - EFG announcements": {
       "ok": true,
@@ -207,7 +207,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T17:15:08+00:00",
+      "last_changed": "2026-12-07T18:20:53+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -222,7 +222,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T17:15:08+00:00",
+      "last_changed": "2026-12-07T18:20:53+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -237,7 +237,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T17:15:08+00:00",
+      "last_changed": "2026-12-07T18:20:53+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -252,7 +252,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T17:15:08+00:00",
+      "last_changed": "2026-12-07T18:20:53+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -267,7 +267,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T17:15:08+00:00",
+      "last_changed": "2026-12-07T18:20:53+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -282,7 +282,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-07T17:15:08+00:00",
+      "last_changed": "2026-12-07T18:20:53+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
       "date": "2026-09-07",
       "date_basis": "publisher",
@@ -292,6 +292,26 @@
         "مدة التقسيط": "سداد تتراوح بين 6 و12 شهرًا"
       },
       "enriched_fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9"
+    },
+    {
+      "url": "https://2b.com.eg/en/souhoola-2b-offer23",
+      "title": "عرض سهولة لدى 2B — شروط العرض المنشورة",
+      "source": "2B",
+      "company": "بي ام للتمويل الاستهلاكي سهوله",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "شروط العرض من الموقع الرسمي للتاجر؛ راجع مدة السريان قبل الاستخدام.",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T18:20:53+00:00",
+      "fingerprint": "0d57a3066f9e7c6fcabe8762bddd4e9935caef7c9491dadb6cdd4b71134fc66c",
+      "terms": {
+        "مدة التقسيط": "36 monthly installments",
+        "المقدم": "no down payment",
+        "الخصم / الكاش باك": "75% discount",
+        "valid_until": "2026-11-23"
+      },
+      "article_title": "Souhoola Offer with 2B – Terms and Conditions",
+      "enriched_fingerprint": "0d57a3066f9e7c6fcabe8762bddd4e9935caef7c9491dadb6cdd4b71134fc66c"
     },
     {
       "url": "https://contact.eg/en/media/15/sarwa-insurance-launches-the-first-title-insurance-policy-in-egypt",
@@ -914,17 +934,6 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "c72367c2366d8c91b9e0f41c43bb993dd100b023e4494915be0413d74071ed1a"
-    },
-    {
-      "url": "https://2b.com.eg/en/souhoola-2b-offer23",
-      "title": "2B - Souhoola offer — أول رصد لصفحة التمويل والعروض",
-      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
-      "source": "2B - Souhoola offer",
-      "type": "سوق",
-      "tag": "رصد أولي",
-      "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-07T15:45:16+00:00",
-      "fingerprint": "8e929269165bdb093967a0450f7fe6ce33082573b2f3c23a9deafd72118c67b2"
     },
     {
       "url": "https://www.beltoneholding.com/en/business-line/consumer-finance-seven",
