@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T20:54:41+00:00",
+  "checked_at": "2026-12-07T21:57:14+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -172,11 +172,12 @@
       "method": "html"
     },
     "Forsa - offers": {
-      "ok": false,
+      "ok": true,
+      "count": 16,
       "url": "https://forsaegypt.com/en/offers",
       "name": "Forsa - offers",
-      "error": "Error",
-      "http_status": null
+      "page_monitored": true,
+      "method": "browser"
     },
     "Valu - EFG announcements": {
       "ok": true,
@@ -212,7 +213,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T20:54:41+00:00",
+      "last_changed": "2026-12-07T21:57:14+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -227,7 +228,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T20:54:41+00:00",
+      "last_changed": "2026-12-07T21:57:14+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -242,7 +243,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T20:54:41+00:00",
+      "last_changed": "2026-12-07T21:57:14+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -257,7 +258,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T20:54:41+00:00",
+      "last_changed": "2026-12-07T21:57:14+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -272,7 +273,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T20:54:41+00:00",
+      "last_changed": "2026-12-07T21:57:14+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -287,7 +288,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-07T20:54:41+00:00",
+      "last_changed": "2026-12-07T21:57:14+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
       "date": "2026-09-07",
       "date_basis": "publisher",
@@ -595,7 +596,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 36 months",
+        "مدة التقسيط": "Install up to 36 months",
         "الرسوم": "0% admin fees",
         "valid_until": "2026-12-31"
       },
@@ -614,7 +615,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 12 months",
+        "مدة التقسيط": "Install up to 12 months",
         "الرسوم": "0% admin fees",
         "valid_until": "2026-12-31"
       },
@@ -633,7 +634,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 24 months",
+        "مدة التقسيط": "Install up to 24 months",
         "الرسوم": "0% admin fees",
         "valid_until": "2026-12-31"
       },
@@ -652,7 +653,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 36 months",
+        "مدة التقسيط": "Install up to 36 months",
         "الرسوم": "0% admin fees",
         "valid_until": "2026-12-31"
       },
@@ -671,7 +672,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "over 3 Months",
+        "مدة التقسيط": "Install over 3 Months",
         "valid_until": "2026-12-31",
         "المقدم": "Triple zero — راجع شروط العرض"
       },
@@ -690,7 +691,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 24 Months",
+        "مدة التقسيط": "Install up to 24 Months",
         "الفائدة": "0% Interest",
         "valid_until": "2026-12-31"
       },
@@ -709,7 +710,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 6 Months",
+        "مدة التقسيط": "Install up to 6 Months",
         "valid_until": "2026-12-31",
         "المقدم": "Triple zero — راجع شروط العرض"
       },
@@ -728,7 +729,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 24 Months",
+        "مدة التقسيط": "Install up to 24 Months",
         "الفائدة": "0% Interest",
         "valid_until": "2026-12-31"
       },
@@ -747,7 +748,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 15 Months",
+        "مدة التقسيط": "Install up to 15 Months",
         "الفائدة": "0% Interest",
         "valid_until": "2026-12-31"
       },
@@ -766,7 +767,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 6 Months",
+        "مدة التقسيط": "Install up to 6 Months",
         "valid_until": "2026-12-31",
         "المقدم": "Triple zero — راجع شروط العرض"
       },
@@ -785,7 +786,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 12 Months",
+        "مدة التقسيط": "Install up to 12 Months",
         "valid_until": "2026-12-31",
         "المقدم": "Triple zero — راجع شروط العرض"
       },
@@ -804,7 +805,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 24 months",
+        "مدة التقسيط": "Install up to 24 months",
         "الرسوم": "0% admin fees",
         "valid_until": "2026-12-31"
       },
@@ -823,7 +824,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "over 3 Months",
+        "مدة التقسيط": "Install over 3 Months",
         "valid_until": "2026-12-31",
         "المقدم": "Triple zero — راجع شروط العرض"
       },
@@ -842,7 +843,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 24 months",
+        "مدة التقسيط": "Install up to 24 months",
         "الرسوم": "0% admin fees",
         "valid_until": "2026-12-31"
       },
@@ -861,7 +862,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "up to 12 Months",
+        "مدة التقسيط": "Install up to 12 Months",
         "valid_until": "2026-12-31",
         "المقدم": "Triple zero — راجع شروط العرض"
       },
@@ -880,7 +881,7 @@
       "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
       "date": "",
       "terms": {
-        "مدة التقسيط": "over 3 Months",
+        "مدة التقسيط": "Install over 3 Months",
         "valid_until": "2026-12-31",
         "المقدم": "Triple zero — راجع شروط العرض"
       },
