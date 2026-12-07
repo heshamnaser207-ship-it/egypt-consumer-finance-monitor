@@ -1,156 +1,200 @@
 {
-  "checked_at": "2026-12-07T15:45:16+00:00",
+  "checked_at": "2026-12-07T16:07:54+00:00",
   "sources": {
     "Valu": {
       "ok": false,
       "count": 0,
       "url": "https://valugroup.com/investor-relations",
       "name": "Valu",
-      "page_monitored": false
+      "page_monitored": false,
+      "method": "html"
     },
     "Contact": {
       "ok": true,
-      "count": 13,
+      "count": 14,
       "url": "https://contact.eg/en/media",
       "name": "Contact",
-      "page_monitored": true
+      "page_monitored": true,
+      "method": "html"
     },
     "Souhoola": {
       "ok": false,
-      "count": 0,
       "url": "https://www.souhoola.com/",
       "name": "Souhoola",
-      "page_monitored": false
+      "error": "HTTPError"
     },
     "Aman": {
       "ok": true,
-      "count": 2,
+      "count": 4,
       "url": "https://aman.eg/",
       "name": "Aman",
-      "page_monitored": true
+      "page_monitored": true,
+      "method": "html"
     },
     "Halan": {
       "ok": true,
       "count": 0,
       "url": "https://halan.com/personal-lending/",
       "name": "Halan",
-      "page_monitored": true
+      "page_monitored": true,
+      "method": "html"
     },
     "One Finance": {
       "ok": false,
       "count": 0,
       "url": "https://onefinance.com.eg/",
       "name": "One Finance",
-      "page_monitored": false
+      "page_monitored": false,
+      "method": "html"
     },
     "Fawry (group)": {
-      "ok": true,
-      "count": 29,
+      "ok": false,
       "url": "https://www.fawry.com/ar/about-2/news/",
       "name": "Fawry (group)",
-      "page_monitored": true
+      "error": "HTTPError"
     },
     "Drive": {
       "ok": true,
       "count": 0,
       "url": "https://www.drive-finance.com/ar",
       "name": "Drive",
-      "page_monitored": true
+      "page_monitored": true,
+      "method": "html"
     },
     "Seven": {
       "ok": false,
       "url": "https://seven.eg/",
       "name": "Seven",
-      "error": "ConnectTimeout"
+      "error": "TimeoutError"
     },
     "Premium Card": {
-      "ok": false,
+      "ok": true,
       "count": 0,
       "url": "https://premiumcard.net/ar/",
       "name": "Premium Card",
-      "page_monitored": false
+      "page_monitored": true,
+      "method": "browser"
     },
     "Jameel Finance": {
       "ok": false,
       "count": 0,
       "url": "https://jameelfinance.com.eg/en/",
       "name": "Jameel Finance",
-      "page_monitored": false
+      "page_monitored": false,
+      "method": "html"
     },
     "Jameel Finance - offers": {
       "ok": false,
       "count": 0,
       "url": "https://jameelfinance.com.eg/en/offers/",
       "name": "Jameel Finance - offers",
-      "page_monitored": false
+      "page_monitored": false,
+      "method": "html"
     },
     "Klivvr": {
       "ok": true,
       "count": 0,
       "url": "https://www.klivvr.com/ar",
       "name": "Klivvr",
-      "page_monitored": true
+      "page_monitored": true,
+      "method": "html"
     },
     "Mogo": {
-      "ok": false,
+      "ok": true,
       "count": 0,
       "url": "https://mogo-eg.com/ar/",
       "name": "Mogo",
-      "page_monitored": false
+      "page_monitored": true,
+      "method": "browser"
     },
     "Souhoola - offers FAQ": {
       "ok": false,
-      "count": 0,
       "url": "https://souhoola.com/faq",
       "name": "Souhoola - offers FAQ",
-      "page_monitored": false
+      "error": "HTTPError"
     },
     "Seven - Beltone": {
-      "ok": true,
-      "count": 0,
+      "ok": false,
       "url": "https://www.beltoneholding.com/en/business-line/consumer-finance-seven",
       "name": "Seven - Beltone",
-      "page_monitored": true
+      "error": "TimeoutError"
     },
     "Lime": {
       "ok": true,
-      "count": 11,
+      "count": 13,
       "url": "https://www.lime.com.eg/ar/news",
       "name": "Lime",
-      "page_monitored": true
+      "page_monitored": true,
+      "method": "html"
     },
     "Ollin": {
       "ok": true,
       "count": 0,
       "url": "https://ollin.com.eg/",
       "name": "Ollin",
-      "page_monitored": true
+      "page_monitored": true,
+      "method": "html"
     },
     "ADVA": {
       "ok": false,
       "url": "https://advaeg.com/",
       "name": "ADVA",
-      "error": "SSLError"
+      "error": "Error"
     },
     "2B - Souhoola offer": {
-      "ok": true,
-      "count": 1,
+      "ok": false,
       "url": "https://2b.com.eg/en/souhoola-2b-offer23",
       "name": "2B - Souhoola offer",
-      "page_monitored": true
+      "error": "HTTPError"
+    },
+    "One Finance - news": {
+      "ok": false,
+      "count": 0,
+      "url": "https://onefinance.com.eg/about-us/news",
+      "name": "One Finance - news",
+      "page_monitored": false,
+      "method": "html"
+    },
+    "Jameel Finance - news": {
+      "ok": false,
+      "count": 0,
+      "url": "https://jameelfinance.com.eg/en/posts/",
+      "name": "Jameel Finance - news",
+      "page_monitored": false,
+      "method": "html"
+    },
+    "Forsa - offers": {
+      "ok": true,
+      "count": 16,
+      "url": "https://forsaegypt.com/en/offers",
+      "name": "Forsa - offers",
+      "page_monitored": true,
+      "method": "browser"
+    },
+    "Valu - EFG announcements": {
+      "ok": true,
+      "count": 2,
+      "url": "https://www.efgholding.com/en/media/news",
+      "name": "Valu - EFG announcements",
+      "page_monitored": true,
+      "method": "html"
     }
   },
   "snapshots": {
     "Contact": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
-    "Aman": "1a5ba58740f64e63194dac8b7776ef4951f45f22175877765703fd0e26cb4b28",
+    "Aman": "98d18ad0ee4e1d8c6332d068758f9123663c71d50d8eb3e32da1b1daa19ff19f",
     "Halan": "30920cd5d0fe8e121cb8a1bef6a3ecad22a46bf43f8c553c3198c33d14027865",
     "Fawry (group)": "d1058c15854548f4d42b50f532eb9115f06e1f4bfbc0d45777f66e729347bc89",
-    "Drive": "89dc638f64cfd89acaab877b18605577823257882d0b3049aeaf00954e7410a7",
+    "Drive": "8c685bcdec5773f86d09ad6f193367b5ffecb66ab3346b7ac913d42b13fbe044",
     "Klivvr": "9a4e064950688af2549d860e848def813464fa6b5e0cbb2e53cc448b4f5ac97c",
     "Seven - Beltone": "33a3e42150a0b587bf76249569a628450d484007e9adb5cfbe8b810c7cc5740a",
-    "Lime": "64cf0ce9700f680df54f5cc7f0465d327d025b251e60020f40aa763b6dd9ae3f",
+    "Lime": "8c6a7262848a9834526d35c2d91d2c52f3490ee11533fed8c7bf7ed624558ef4",
     "Ollin": "c72367c2366d8c91b9e0f41c43bb993dd100b023e4494915be0413d74071ed1a",
-    "2B - Souhoola offer": "8e929269165bdb093967a0450f7fe6ce33082573b2f3c23a9deafd72118c67b2"
+    "2B - Souhoola offer": "8e929269165bdb093967a0450f7fe6ce33082573b2f3c23a9deafd72118c67b2",
+    "Premium Card": "daa4df6d4379e868a5d7d911cba56b8fd6ffbd28ad151609f8d56643be9647fa",
+    "Mogo": "76a285520f295da7a25ab8f4cc27d8d77706dc486562f26d74d15caae46b6e5b",
+    "Forsa - offers": "02382966c18b01149c3075e2f143a91be18e26ed1a4f5165e4fb553f7ec4fc22",
+    "Valu - EFG announcements": "7c6631469d5eab332c3f3d53ff449cc2aaa11e75a22b8c64e063fe9e3169b589"
   },
   "items": [
     {
@@ -161,7 +205,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -176,7 +220,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -191,7 +235,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -206,7 +250,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -221,7 +265,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -236,16 +280,504 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
-      "terms": {
-        "مدة التقسيط": "سداد تتراوح بين 6 و12 شهرًا"
-      },
       "date": "2026-09-07",
       "date_basis": "publisher",
       "article_title": "تمويل وتقسيط مصاريف المدارس في مصر",
       "source_excerpt": "تُسدَّد مصاريف المدارس عادةً في مواعيد محددة، وقد يصعب على بعض الأسر دفع قيمتها كاملةً في وقت واحد. لذلك يتيح تمويل وتقسيط مصاريف المدارس في مصر توزيع التكلفة على أقساط شهرية، وفق ",
+      "terms": {
+        "مدة التقسيط": "سداد تتراوح بين 6 و12 شهرًا"
+      },
       "enriched_fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9"
+    },
+    {
+      "url": "https://contact.eg/en/media/15/sarwa-insurance-launches-the-first-title-insurance-policy-in-egypt",
+      "title": "Sarwa Insurance Launches the First Title Insurance Policy in Egypt",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Contact",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "76cdbba2b403bba4177ad3359d059573b017157dd647a82c8e886ae39d9ec1d8",
+      "terms": {},
+      "article_title": "Sarwa Insurance Launches the First Title Insurance Policy in Egypt",
+      "source_excerpt": "Sarwa Insurance launches Egypt’s first Title Insurance policy to mitigate real estate risks, protect property ownership and strengthen investor confidence.",
+      "enriched_fingerprint": "76cdbba2b403bba4177ad3359d059573b017157dd647a82c8e886ae39d9ec1d8"
+    },
+    {
+      "url": "https://aman.eg/ar/newsroom/%d8%b4%d8%b1%d9%83%d8%a9-%d8%a3%d9%85%d8%a7%d9%86-%d8%aa%d8%aa%d9%81%d8%a7%d9%88%d8%b6-%d8%b9%d9%84%d9%89-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a8%d9%82%d9%8a%d9%85%d8%a9-200-%d9%85%d9%84%d9%8a%d9%88/",
+      "title": "شركة أمان تتفاوض على تمويل بقيمة 200 مليون جنيه من جهاز تنمية المشروعات اقرأ أكثر الإثنين، 14 أغسطس، 2023",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Aman",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "e0ac0de3d59cbf1e4dd0f45711e508c9a0b75f369b39fd8a2ff6afeb06382a22",
+      "terms": {},
+      "date": "2023-08-14",
+      "date_basis": "official_listing",
+      "article_title": "شركة أمان تتفاوض على تمويل بقيمة 200 مليون جنيه من جهاز تنمية المشروعات",
+      "enriched_fingerprint": "e0ac0de3d59cbf1e4dd0f45711e508c9a0b75f369b39fd8a2ff6afeb06382a22"
+    },
+    {
+      "url": "https://aman.eg/ar/newsroom/%d8%a3%d9%85%d8%a7%d9%86-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%87%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d8%ae/",
+      "title": "أمان تخطط لإطلاق خدماتها في السعودية خلال 2024 اقرأ أكثر الخميس، 14 ديسمبر، 2023",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Aman",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "6dc6fe53472311ca5a2fe9fa85c3ec88d79ffeadbd92cd2bd1185cbac5135736",
+      "terms": {},
+      "date": "2023-12-14",
+      "date_basis": "official_listing",
+      "article_title": "أمان تخطط لإطلاق خدماتها في السعودية خلال 2024",
+      "enriched_fingerprint": "6dc6fe53472311ca5a2fe9fa85c3ec88d79ffeadbd92cd2bd1185cbac5135736"
+    },
+    {
+      "url": "https://aman.eg/",
+      "title": "Aman — رصد تغيير في محتوى التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Aman",
+      "type": "سوق",
+      "tag": "تغيير صفحة",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "98d18ad0ee4e1d8c6332d068758f9123663c71d50d8eb3e32da1b1daa19ff19f"
+    },
+    {
+      "url": "https://www.drive-finance.com/ar",
+      "title": "Drive — رصد تغيير في محتوى التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Drive",
+      "type": "سوق",
+      "tag": "تغيير صفحة",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "8c685bcdec5773f86d09ad6f193367b5ffecb66ab3346b7ac913d42b13fbe044"
+    },
+    {
+      "url": "https://premiumcard.net/ar/",
+      "title": "Premium Card — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Premium Card",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "daa4df6d4379e868a5d7d911cba56b8fd6ffbd28ad151609f8d56643be9647fa"
+    },
+    {
+      "url": "https://mogo-eg.com/ar/",
+      "title": "Mogo — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Mogo",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "76a285520f295da7a25ab8f4cc27d8d77706dc486562f26d74d15caae46b6e5b"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/enterprise-moneymatters",
+      "title": "اخبار 4 min لماذا أصبحت مصروفات التعليم قصة تمويل استهلاكي؟ جلسة نقاش مفتوحة يونيو 04, 2026",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "dd90785ef65a3659626246bcbc0c026a3d352eb078271142ee4324f1381e02e9",
+      "terms": {},
+      "date": "2026-06-04",
+      "date_basis": "publisher",
+      "article_title": "لماذا أصبحت مصروفات التعليم قصة تمويل استهلاكي؟",
+      "enriched_fingerprint": "dd90785ef65a3659626246bcbc0c026a3d352eb078271142ee4324f1381e02e9"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/lime-consumer-finance-joins-egypts-fintech-ecosystem-with-a-seamless-education-centric-app",
+      "title": "اخبار 4 min لايم للتمويل الاستهلاكي تنضم إلى منظومة التكنولوجيا المالية في مصر عبر منصة رقمية تركز على التعليم إطلاق منصة لايم يوليو 20, 2025",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "d834c91d94dd89db342c018e3438c8face3d8c09b4d3c3744af059ac0802b577",
+      "terms": {},
+      "date": "2025-07-20",
+      "date_basis": "publisher",
+      "article_title": "لايم للتمويل الاستهلاكي تنضم إلى منظومة التكنولوجيا المالية في مصر عبر منصة رقمية تركز على التعليم",
+      "enriched_fingerprint": "d834c91d94dd89db342c018e3438c8face3d8c09b4d3c3744af059ac0802b577"
+    },
+    {
+      "url": "https://www.lime.com.eg/ar/news",
+      "title": "Lime — رصد تغيير في محتوى التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "تغيير صفحة",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "8c6a7262848a9834526d35c2d91d2c52f3490ee11533fed8c7bf7ed624558ef4"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "3950ba225f4e770cb64ad6cce72aeb230886aa0ded0b314b1f0da913522823eb",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-3950ba225f4e770c",
+      "title": "عرض فرصة لدى Jumia — Install up to 36 months 0% admin fees & 50% discou...",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 36 months",
+        "الرسوم": "0% admin fees",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "3950ba225f4e770cb64ad6cce72aeb230886aa0ded0b314b1f0da913522823eb"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "278b34c5c491bda98b81f9868e5c73a09957c259084778302b71ff57f281ab3d",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-278b34c5c491bda9",
+      "title": "عرض فرصة لدى Rabbit — Install up to 12 months 0% admin fees & 2% interes...",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 12 months",
+        "الرسوم": "0% admin fees",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "278b34c5c491bda98b81f9868e5c73a09957c259084778302b71ff57f281ab3d"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "7eba1f8e92e2e2f6837854366cc624a30040d45b0a6c4fed3204e270e68ef4ec",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-7eba1f8e92e2e2f6",
+      "title": "عرض فرصة لدى Carrefour — Install up to 24 months 0% admin fees & 2% interes...",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 24 months",
+        "الرسوم": "0% admin fees",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "7eba1f8e92e2e2f6837854366cc624a30040d45b0a6c4fed3204e270e68ef4ec"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "26b0fda8a7205dac5e123addcbea911c7b20262b2cc68b2988858708da7ca91b",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-26b0fda8a7205dac",
+      "title": "عرض فرصة لدى Dubai Phone — Install up to 36 months 0% admin fees & 50% discou...",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 36 months",
+        "الرسوم": "0% admin fees",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "26b0fda8a7205dac5e123addcbea911c7b20262b2cc68b2988858708da7ca91b"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "9595608eda007ede6f59acbd5e2a9a922cd50ab4fde6c6cb7faabb622a98c2be",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-9595608eda007ede",
+      "title": "عرض فرصة لدى Dubai Phone — Install over 3 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "over 3 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "9595608eda007ede6f59acbd5e2a9a922cd50ab4fde6c6cb7faabb622a98c2be"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "32210cfa22086515cc0ec4e4f447f9a7ecc7323341675ef0824ae3a34f5aea2b",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-32210cfa22086515",
+      "title": "عرض فرصة لدى Dubai Phone — Install up to 24 Months with 0% Interest",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 24 Months",
+        "الفائدة": "0% Interest",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "32210cfa22086515cc0ec4e4f447f9a7ecc7323341675ef0824ae3a34f5aea2b"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "1881c3d50c6a304f37ca0de0c815c5acd825695cb7f9f44a7c52978d8d6689de",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-1881c3d50c6a304f",
+      "title": "عرض فرصة لدى Dream2000 — Install up to 6 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 6 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "1881c3d50c6a304f37ca0de0c815c5acd825695cb7f9f44a7c52978d8d6689de"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "48150f47c1129d13e34435d90d365785e99f135fed142e707e57ec515f628c8f",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-48150f47c1129d13",
+      "title": "عرض فرصة لدى Dream2000 — Install up to 24 Months with 0% Interest",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 24 Months",
+        "الفائدة": "0% Interest",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "48150f47c1129d13e34435d90d365785e99f135fed142e707e57ec515f628c8f"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "f27aae65565963942be9f6c5d1b3a74afcc7584557102d6f3c9bae2657ed9f2c",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-f27aae6556596394",
+      "title": "عرض فرصة لدى ElHamd Stores — Install up to 15 Months with 0% Interest",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 15 Months",
+        "الفائدة": "0% Interest",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "f27aae65565963942be9f6c5d1b3a74afcc7584557102d6f3c9bae2657ed9f2c"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "89a47fd03c4d142dc79070f4a13abd585539ac4d31569bee75a32499593f9d5f",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-89a47fd03c4d142d",
+      "title": "عرض فرصة لدى EL-Fayrouz — Install up to 6 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 6 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "89a47fd03c4d142dc79070f4a13abd585539ac4d31569bee75a32499593f9d5f"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "b7a7de6610dee6340fda074f3becce76f39f94dd680db959cda126db7882b993",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-b7a7de6610dee634",
+      "title": "عرض فرصة لدى Etisal — Install up to 12 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 12 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "b7a7de6610dee6340fda074f3becce76f39f94dd680db959cda126db7882b993"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "cc96b411ffdf872ac8a26537ec70a635a21b6eed8ed135608ee1a1d6eed3e42f",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-cc96b411ffdf872a",
+      "title": "عرض فرصة لدى La Tienda Egypt — Install up to 24 months 0% admin fees & 2% interest per month",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 24 months",
+        "الرسوم": "0% admin fees",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "cc96b411ffdf872ac8a26537ec70a635a21b6eed8ed135608ee1a1d6eed3e42f"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "ae1c28f9ba68edb85b21eeb9455a4712545017e789d098e1791a3135afb18991",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-ae1c28f9ba68edb8",
+      "title": "عرض فرصة لدى La Tienda Egypt — Install over 3 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "over 3 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "ae1c28f9ba68edb85b21eeb9455a4712545017e789d098e1791a3135afb18991"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "159d1db19050074a87994b59dac11793e9cf91a98273951cc5bcb79252f4e0ec",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-159d1db19050074a",
+      "title": "عرض فرصة لدى Boot Store — Install up to 24 months 0% admin fees & 1.75% interest per month",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 24 months",
+        "الرسوم": "0% admin fees",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "159d1db19050074a87994b59dac11793e9cf91a98273951cc5bcb79252f4e0ec"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "6a4b9506c10062cf5cd348d9eda7c226afd2aa84e153b6af3be018eb863d9fd3",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-6a4b9506c10062cf",
+      "title": "عرض فرصة لدى Al Matbakh — Install up to 12 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "up to 12 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "6a4b9506c10062cf5cd348d9eda7c226afd2aa84e153b6af3be018eb863d9fd3"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "c87a50951b53d56c4a4d9355f93ea45d0a6a09d57b1569f0c1be72025a861092",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-c87a50951b53d56c",
+      "title": "عرض فرصة لدى Palladium Egypt — Install over 3 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "over 3 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "c87a50951b53d56c4a4d9355f93ea45d0a6a09d57b1569f0c1be72025a861092"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "title": "Forsa - offers — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "02382966c18b01149c3075e2f143a91be18e26ed1a4f5165e4fb553f7ec4fc22"
+    },
+    {
+      "url": "https://www.efgholding.com/en/media/news/NissanxValu",
+      "title": "Nissan Egypt and Valu Launch a Strategic Partnership Through the New Valu Shift Platform, Offering an Integrated Digital Experience and Flexible Financing Solutions for Car Ownership",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Valu - EFG announcements",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "971fa0b40936afff11b69e2d7615fa19d74ea5a8370f498210accb371970fa5b",
+      "terms": {},
+      "source_excerpt": "Nissan Egypt, the leading passenger car brand in the Egyptian market, and Valu, the leading universal financial technology company in the Middle East and North Africa (MENA), annou",
+      "enriched_fingerprint": "971fa0b40936afff11b69e2d7615fa19d74ea5a8370f498210accb371970fa5b"
+    },
+    {
+      "url": "https://www.efgholding.com/en/media/news/valufelix",
+      "title": "Valu and Felix Maritime Partner to Offer Flexible Financing Solutions that Enhance Accessibility to Egypt’s Maritime Sector",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Valu - EFG announcements",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "e8206a18007af3f750337f44fd134a10a321d139ef95a276b1044e94a349f418",
+      "terms": {},
+      "source_excerpt": "Valu, the leading universal financial technology powerhouse in the Middle East and North Africa (MENA), has partnered with Felix Maritime, a leading company in the yachting and mar",
+      "enriched_fingerprint": "e8206a18007af3f750337f44fd134a10a321d139ef95a276b1044e94a349f418"
+    },
+    {
+      "url": "https://www.efgholding.com/en/media/news",
+      "title": "Valu - EFG announcements — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Valu - EFG announcements",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "7c6631469d5eab332c3f3d53ff449cc2aaa11e75a22b8c64e063fe9e3169b589"
     },
     {
       "url": "https://lime.com.eg/ar/news/lime-signs-strategic-partnership-with-vertex-learning-solutions-to-expand-access-to-education-and-professional-development",
@@ -257,11 +789,11 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "ee567261780bb52fbff785c6572fd00a862c2a3d0a31f475f2941bd8ffaaffec",
-      "terms": {},
       "date": "2026-08-18",
       "date_basis": "publisher",
       "article_title": "لايم توقع شراكة استراتيجية مع Vertex Learning Solutions لتوسيع الوصول إلى التعليم والتطوير المهني",
       "source_excerpt": "لقاهرة، 17 أغسطس 2026 – كجزء من التزامها بتوسيع نطاق الوصول إلى فرص التعليم، وقعت \"لايم للتمويل الاستهلاكي\"، أكبر منصة لتمويل التعليم في مصر، شراكة استراتيجية مع \"فيرتكس للحلول الت",
+      "terms": {},
       "enriched_fingerprint": "ee567261780bb52fbff785c6572fd00a862c2a3d0a31f475f2941bd8ffaaffec"
     },
     {
@@ -274,10 +806,10 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "a19867a257da9101e7b9c7c5ffd4529a9af0e003399ac0b2561bf2db07531fc4",
-      "terms": {},
       "date": "2026-04-08",
       "date_basis": "publisher",
       "article_title": "لتمكين الأجيال القادمة: لايم وWellSpring في شراكة لتعزيز المهارات والقيادة",
+      "terms": {},
       "enriched_fingerprint": "a19867a257da9101e7b9c7c5ffd4529a9af0e003399ac0b2561bf2db07531fc4"
     },
     {
@@ -290,10 +822,10 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "8f466284ff58ec8788bb0018e941934bf86499be4282e35b47e5ee75c9b1582a",
-      "terms": {},
       "date": "2026-03-29",
       "date_basis": "publisher",
       "article_title": "لايم تتعاون مع CIPPO مصر لتوسيع فرص الوصول إلى تعليم شامل وعالي الجودة",
+      "terms": {},
       "enriched_fingerprint": "8f466284ff58ec8788bb0018e941934bf86499be4282e35b47e5ee75c9b1582a"
     },
     {
@@ -306,10 +838,10 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "89593a56a6c4b3a9704af9f6c4ee14064ab4bbd4e3cfe1b2a2275d03c030f1a0",
-      "terms": {},
       "date": "2025-12-14",
       "date_basis": "publisher",
       "article_title": "لايم تُطلق \"SWING\" لاسترداد المصاريف الدراسية المدفوعة مُسبقًا بخيارات سداد مرنة",
+      "terms": {},
       "enriched_fingerprint": "89593a56a6c4b3a9704af9f6c4ee14064ab4bbd4e3cfe1b2a2275d03c030f1a0"
     },
     {
@@ -322,10 +854,10 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "0f3ffa073417997d4f2943f1b5ce0fcbcd9b9834fe165e4650edf03444a1f4dd",
-      "terms": {},
       "date": "2025-12-03",
       "date_basis": "publisher",
       "article_title": "ماجد الفطيم تتعاون مع لايم للتمويل الاستهلاكي لتعزيز تجربة العملاء فى أهم مراكز التسوّق في مصر",
+      "terms": {},
       "enriched_fingerprint": "0f3ffa073417997d4f2943f1b5ce0fcbcd9b9834fe165e4650edf03444a1f4dd"
     },
     {
@@ -338,10 +870,10 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "56fafc822008c4909879e270865d1dcfa04a45b38b89f536bc0d1dc442005d35",
-      "terms": {},
       "date": "2025-09-07",
       "date_basis": "publisher",
       "article_title": "لايم تتعاون مع جامعة إسلسكا لتمكين الطلاب ودعم حلول التمويل التعليمي المرن",
+      "terms": {},
       "enriched_fingerprint": "56fafc822008c4909879e270865d1dcfa04a45b38b89f536bc0d1dc442005d35"
     },
     {
@@ -354,10 +886,10 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "dc50536171a4c403c364b25772ec2e5c00b9f821cda1c2933f5231edc41bc2a7",
-      "terms": {},
       "date": "2025-08-24",
       "date_basis": "publisher",
       "article_title": "لايم تتعاون مع إيديوهايف واينوفت لتقديم حلول تمويلية للمصروفات الدراسية",
+      "terms": {},
       "enriched_fingerprint": "dc50536171a4c403c364b25772ec2e5c00b9f821cda1c2933f5231edc41bc2a7"
     },
     {
@@ -370,10 +902,10 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "7388619788b2a83276467c39d2083b75e838477cca97d376c2b56609f704dc26",
-      "terms": {},
       "date": "2025-08-11",
       "date_basis": "publisher",
       "article_title": "شركة لايم للتمويل الاستهلاكي توقع مذكرة تفاهم مع مؤسسة جلوبال أكاديمي بهدف تسهيل سداد المصروفات الدراسية للطلاب",
+      "terms": {},
       "enriched_fingerprint": "7388619788b2a83276467c39d2083b75e838477cca97d376c2b56609f704dc26"
     },
     {
@@ -386,10 +918,10 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "70e62629c0fe81caf464b76ebc224166c648f89f14d8a8565728e3936f714eda",
-      "terms": {},
       "date": "2025-08-05",
       "date_basis": "publisher",
       "article_title": "لايم للتمويل الاستهلاكي توقّع شراكة استراتيجية مع جامعة المستقبل بمصر خلال فعاليات معرض EduGate",
+      "terms": {},
       "enriched_fingerprint": "70e62629c0fe81caf464b76ebc224166c648f89f14d8a8565728e3936f714eda"
     },
     {
@@ -413,26 +945,6 @@
       "first_seen": "2026-12-07T15:45:16+00:00",
       "last_changed": "2026-12-07T15:45:16+00:00",
       "fingerprint": "c72367c2366d8c91b9e0f41c43bb993dd100b023e4494915be0413d74071ed1a"
-    },
-    {
-      "url": "https://2b.com.eg/en/souhoola-2b-offer23",
-      "title": "عرض سهولة لدى 2B — شروط العرض المنشورة",
-      "source": "2B",
-      "company": "بي ام للتمويل الاستهلاكي سهوله",
-      "type": "سوق",
-      "tag": "عرض موثق",
-      "desc": "شروط العرض من الموقع الرسمي للتاجر؛ راجع مدة السريان قبل الاستخدام.",
-      "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-07T15:45:16+00:00",
-      "fingerprint": "0d57a3066f9e7c6fcabe8762bddd4e9935caef7c9491dadb6cdd4b71134fc66c",
-      "terms": {
-        "مدة التقسيط": "36 monthly installments",
-        "المقدم": "no down payment",
-        "الخصم / الكاش باك": "75% discount",
-        "valid_until": "2026-11-23"
-      },
-      "article_title": "Souhoola Offer with 2B – Terms and Conditions",
-      "enriched_fingerprint": "0d57a3066f9e7c6fcabe8762bddd4e9935caef7c9491dadb6cdd4b71134fc66c"
     },
     {
       "url": "https://2b.com.eg/en/souhoola-2b-offer23",
@@ -955,8 +1467,8 @@
       "fingerprint": "5aa1b4151e7bcd9849caa8e9bc4131f514d018df8c4d1c5bd0956f283d693e1e",
       "date": "2023-12-14",
       "date_basis": "official_listing",
-      "terms": {},
       "article_title": "إعلان شراكة مميزة مع كرتونة 📢",
+      "terms": {},
       "enriched_fingerprint": "5aa1b4151e7bcd9849caa8e9bc4131f514d018df8c4d1c5bd0956f283d693e1e"
     },
     {
@@ -971,8 +1483,8 @@
       "fingerprint": "4b17bda414ca00fbc87865908217c07e76d7f72d48f4f75e540a935bbfdedcea",
       "date": "2023-12-14",
       "date_basis": "official_listing",
-      "terms": {},
       "article_title": "أمان تعقد شراكة مع “ذهب مصر” لإتاحة تقسيط شراء الذهب",
+      "terms": {},
       "enriched_fingerprint": "4b17bda414ca00fbc87865908217c07e76d7f72d48f4f75e540a935bbfdedcea"
     }
   ]
