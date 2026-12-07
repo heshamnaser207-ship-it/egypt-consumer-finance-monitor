@@ -87,7 +87,8 @@ function renderList(target,list,compact=false){$(target).innerHTML=list.length?l
 function updateFeed(){
  const query=norm($("search").value),kind=$("kind").value,co=$("companyFilter").value,period=$("period").value,type=$("sourceFilter").value,only=$("watchOnly").value;
  document.querySelectorAll("#quickFilters button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.category===kind)));
- shown=sortGroups(groups.filter(g=>(!query||searchable(g).includes(query))&&(!kind||g.categories.includes(kind))&&(!co||g.companyIds.includes(co))&&(!type||g.items.some(n=>sourceType(n)===type))&&(only!=="watch"||matchesWatch(g))&&(period==="all"||(period==="undated"?!g.date:period==="since"?!!previousVisit&&g.lastSeen>previousVisit:period==="today"?g.date===localDate():pastDays(g.date,Number(period)))),$("sort").value==="old");
+ const inPeriod=g=>period==="all"|| (period==="undated"?!g.date:period==="since"?!!previousVisit&&g.lastSeen>previousVisit:period==="today"?g.date===localDate():pastDays(g.date,Number(period)));
+ shown=sortGroups(groups.filter(g=>(!query||searchable(g).includes(query))&&(!kind||g.categories.includes(kind))&&(!co||g.companyIds.includes(co))&&(!type||g.items.some(n=>sourceType(n)===type))&&(only!=="watch"||matchesWatch(g))&&inPeriod(g)),$("sort").value==="old");
  $("filterStats").textContent="يعرض "+shown.length+" حدثاً من "+groups.length+" حدث مهم في الأرشيف بعد تجميع المصادر."+(period==="since"&&!previousVisit?" لا توجد زيارة سابقة مسجلة على هذا الجهاز.":"");
  renderList("items",shown)
 }
