@@ -69,15 +69,16 @@ function classify(n) {
  }
  if(n.tag==="رصد أولي"||n.tag==="تغيير صفحة") return null;
  const group=/fawry \(group\)/i.test(n.source||"");
- if(group && !consumer.test(t)) return null;
+ if(group && !consumer.test(t) && !/تمويل مرن|تمويل مرنه|حلول.{0,25}تمويل|valu|فاليو|فرصه.{0,25}تمويل/.test(t)) return null;
  if(/تهنئ|عيد سعيد|كل عام|ذكرى|ذكري|يوم عالمي|تكريم|جائزه|جوائز|award|congratulat|csr|مسووليه مجتمعيه|مسؤوليه مجتمعيه|مبادره خيريه|charity|news that matters|ماذا حدث لاسهم|موجه الهبوط|اسهم.{0,35}(البورصه|ارتفاع|تراجع)|stock (price|market performance)|تعزز تحولها الرقمي|رفع كفاءه العمليات|تجربه العملاء ورفع/.test(t)) return null;
  if(/اندماج|استحواذ|تستحوذ|استحوذت|دمج|تدمج|توحيد|توحد.{0,30}(?:خدمات|نشاط|عمليات)|merger|acquisition|acquires?|consolidat/.test(t)) return "اندماج واستحواذ";
  if(/سندات|توريق|زياده راس المال|رفع راس المال|جوله تمويل|استثمار بقيمه|securiti[sz]|bond issuance|issues? .{0,50}bonds|capital increase|funding round|raises? .{0,30}(?:million|billion)/.test(t)) return "تمويل واستثمار";
  if(/(?:خصم|كاش باك|cashback|بدون فوائد|دون فوائد|بدون مقدم|دون مقدم|بدون مصاريف|دون مصاريف|0\s*%|zero interest|interest.free|discount|limited.time offer|عرض جديد|عروض جديده|عرض حصري|عروض حصريه|عرض لفتره|عروض لفتره|تمويل يصل|تقسيط يصل|تقسيط حتي|خطط تمويل تصل)/.test(t)) return "عروض وتقسيط";
+ if(/^(this partnership|in line with|drawing on|in a strategic move)/.test(t) && /\.{3}|…/.test(t)) return null;
  if(/شراكه|تعاون.{0,30}(?:لتقديم|لاتاحه|لاطلاق)|اتفاقيه|بروتوكول|partnership|partners with|partnering with|signs? .{0,30}agreement/.test(t)) return "شراكات";
  if(/تطلق|يطلق|اطلاق|طرح|تطرح|تدشن|تتيح|تستحدث|منتج جديد|خدمه جديده|ميزه جديده|برنامج جديد|منصه جديده|launch(?:es|ed|ing)?|introduc(?:es|ed|ing)|new (?:product|service|feature|platform|card)|rolls out|unveils/.test(t)) return "منتجات وخدمات جديدة";
  if(/افتتاح.{0,30}فرع|تفتتح.{0,30}فرع|دخول سوق|دخول السوق|توسع جغرافي|فرع جديد|new branch|enters .{0,25}market|expands? into|ترخيص جديد|تحصل علي ترخيص/.test(t)) return "توسع وتراخيص";
- if(/صافي ارباح|نتائج ماليه|ارباح.{0,20}(?:مليون|مليار|%|بالمئه)|ايرادات.{0,25}(?:مليون|مليار|%)|net profit|financial results|quarterly results|revenue.{0,20}(?:million|billion|%)/.test(t)) return "نتائج مالية مهمة";
+ if(/صافي ارباح|نتائج ماليه|التمويل يرتفع الي|ارباح.{0,20}(?:مليون|مليار|%|بالمئه)|ايرادات.{0,25}(?:مليون|مليار|%)|net profit|financial results|quarterly results|revenue.{0,20}(?:million|billion|%)/.test(t)) return "نتائج مالية مهمة";
  return null;
 }
 function updateFeed(){let q=$("search").value.trim().toLowerCase(),k=$("kind").value,arr=news.filter(n=>(!k||n.category===k)&&(!q||[n.title,n.desc,n.source,n.tag,n.company].join(" ").toLowerCase().includes(q)));arr.sort((a,b)=>String(b.date||b.last_changed||b.first_seen||"").localeCompare(String(a.date||a.last_changed||a.first_seen||"")));if($("sort").value==="old")arr.reverse();renderNews(arr,"items")}
