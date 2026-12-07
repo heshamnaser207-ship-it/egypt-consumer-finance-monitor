@@ -1,6 +1,10 @@
 name: Daily consumer finance monitor
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/**'
   schedule:
     - cron: '23 4 * * *'
   pull_request:
@@ -15,6 +19,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
+    outputs:
+      publish: ${{ steps.publish.outputs.enabled }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -28,6 +34,7 @@ jobs:
       - run: python -m compileall -q scripts
       - run: python scripts/collect_fra.py
       - run: python scripts/collect_market.py
+      - run: python scripts/collect_registry.py
       - name: Validate generated data
         run: |
           python - <<'PY'
@@ -48,6 +55,18 @@ jobs:
             git commit -m "Update monitored sources"
             git push
           fi
+      - name: Prepare static website
+        id: publish
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p _site/data
+          cp index.html _site/
+          cp data/*.json _site/data/
+          echo enabled=true >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.publish.outputs.enabled == 'true'
+        with:
+          path: _site
       - name: Report incomplete coverage
         run: |
           python - <<'PY'
@@ -58,3 +77,17 @@ jobs:
           if not any(s['ok'] for s in statuses): raise SystemExit('All sources unavailable')
           if not all(s['ok'] for s in statuses): print('::warning::Some sources unavailable; see dashboard')
           PY
+  deploy:
+    if: needs.collect.outputs.publish == 'true'
+    needs: collect
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
