@@ -39,6 +39,7 @@ jobs:
       - run: python scripts/collect_market.py
       - run: python scripts/collect_registry.py
       - run: python scripts/collect_press.py
+      - run: python scripts/enrich_dates.py
       - name: Validate generated data
         run: |
           python - <<'PY'
@@ -73,6 +74,8 @@ jobs:
               SubElement(e,q('title')).text=item['title']
               SubElement(e,q('link'),{'href':item['url']})
               SubElement(e,q('updated')).text=item.get('last_changed',item['first_seen'])
+              if item.get('date'):
+                  SubElement(e,q('published')).text=item['date']+'T00:00:00Z'
               SubElement(e,q('summary')).text=item.get('desc','')
           ElementTree(root).write('data/regulatory.xml',encoding='utf-8',xml_declaration=True)
           PY
