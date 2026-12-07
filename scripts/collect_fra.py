@@ -9,7 +9,7 @@ import requests
 SOURCES = {
     "news": "https://fra.gov.eg/news/",
     "notices": "https://fra.gov.eg/تعميمات-ومنشورات/",
-    "legislation": "https://fra.gov.eg/تشريعات-أنشطة-التمويل-غير-المصرفي-2/",
+    "legislation": "https://fra.gov.eg/تشريعات-أنشطة-التمويلي-غير-المصرفي-2/?description_search=&filtered_type=all&filtered_year=all&taxonomy_filter=%25d8%25aa%25d8%25b4%25d8%25b1%25d9%258a%25d8%25b9%25d8%25a7%25d8%25aa-%25d8%25a7%25d9%2584%25d8%25aa%25d9%2585%25d9%2588%25d9%258a%25d9%2584-%25d8%25a7%25d9%2584%25d8%25a7%25d8%25b3%25d8%25aa%25d9%2587%25d9%2584%25d8%25a7%25d9%2583%25d9%258a",
     "licenses": "https://fra.gov.eg/قرارات-سجلات-التمويل/",
 }
 OUT = Path("data/fra.json")
