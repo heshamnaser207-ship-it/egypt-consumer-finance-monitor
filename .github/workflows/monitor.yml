@@ -29,6 +29,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -76,7 +77,7 @@ jobs:
           ElementTree(root).write('data/regulatory.xml',encoding='utf-8',xml_declaration=True)
           PY
       - name: Save archive and status
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -84,13 +85,19 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Update monitored sources"
             git fetch origin main
+            if ! git diff --quiet HEAD^ origin/main -- data/; then
+              echo "::notice::A newer archive was published during collection; skipping this stale run."
+              exit 0
+            fi
             git rebase origin/main
-            git push
+            git push origin HEAD:main
           fi
       - name: Prepare static website
         id: publish
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
+          git fetch origin main
+          git checkout origin/main -- index.html data/
           mkdir -p _site/data
           cp index.html _site/
           cp data/*.json data/*.xml _site/data/
