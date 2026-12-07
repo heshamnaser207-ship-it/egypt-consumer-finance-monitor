@@ -21,6 +21,9 @@ SOURCES = {
     "Jameel Finance":"https://jameelfinance.com.eg/en/",
     "Jameel Finance - offers":"https://jameelfinance.com.eg/en/offers/",
     "Klivvr":"https://www.klivvr.com/ar",
+    "Mogo":"https://mogo-eg.com/ar/",
+    "Souhoola - offers FAQ":"https://souhoola.com/faq",
+    "Seven - Beltone":"https://www.beltoneholding.com/en/business-line/consumer-finance-seven",
 }
 OUT = Path("data/market.json")
 PATTERN = re.compile(r"offer|promotion|campaign|news|partnership|financ|installment|consumer|عرض|عروض|خصم|تقسيط|شراكة|أخبار", re.I)
@@ -61,7 +64,7 @@ def main():
             blocks=[]
             for el in soup.select("h1,h2,h3,h4,h5,p,li,td"):
                 t=" ".join(el.get_text(" ",strip=True).split())
-                if 10<=len(t)<=450 and PATTERN.search(t): blocks.append(t)
+                if 10<=len(t)<=450 and (PATTERN.search(t) or ("offers" in url and re.search(r"\d",t))): blocks.append(t)
             blocks=sorted(set(blocks))
             if blocks:
                 fingerprint=hashlib.sha256("\n".join(blocks).encode()).hexdigest()
