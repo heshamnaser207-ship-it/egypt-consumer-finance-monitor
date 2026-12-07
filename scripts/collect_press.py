@@ -65,6 +65,7 @@ def main():
                 item["first_seen"]=previous.get("first_seen",now)
                 item["last_changed"]=previous.get("last_changed",now)
                 archive[item["id"]]=item
+    OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"checked_at":now,"sources":statuses,"items":sorted(archive.values(),key=lambda x:x.get("date") or x["first_seen"],reverse=True)},ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     print("Press coverage",sum(x["ok"] for x in statuses.values()),"/",len(statuses),"items",len(archive))
 if __name__=="__main__":main()
