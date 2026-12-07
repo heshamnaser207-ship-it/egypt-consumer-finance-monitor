@@ -27,6 +27,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -46,6 +48,33 @@ jobs:
               assert all(x['url'].startswith('https://') for x in d['items'])
               print(path, len(d['items']), d['sources'])
           PY
+      - name: Build regulatory Atom feed
+        run: |
+          python - <<'PY'
+          import json, hashlib
+          from xml.etree.ElementTree import Element, SubElement, ElementTree, register_namespace
+          from datetime import datetime, timezone
+          ns='http://www.w3.org/2005/Atom'
+          register_namespace('', ns)
+          q=lambda name:'{'+ns+'}'+name
+          site='https://heshamnaser207-ship-it.github.io/egypt-consumer-finance-monitor/'
+          data=json.load(open('data/fra.json',encoding='utf8'))
+          root=Element(q('feed'))
+          SubElement(root,q('title')).text='Egypt Consumer Finance Monitor - FRA'
+          SubElement(root,q('id')).text=site+'data/regulatory.xml'
+          SubElement(root,q('link'),{'href':site+'data/regulatory.xml','rel':'self'})
+          SubElement(root,q('link'),{'href':site})
+          SubElement(root,q('updated')).text=data['checked_at']
+          SubElement(SubElement(root,q('author')),q('name')).text='Consumer Finance Monitor'
+          for item in data['items'][:200]:
+              e=SubElement(root,q('entry'))
+              SubElement(e,q('id')).text='urn:sha256:'+hashlib.sha256(item['url'].encode()).hexdigest()
+              SubElement(e,q('title')).text=item['title']
+              SubElement(e,q('link'),{'href':item['url']})
+              SubElement(e,q('updated')).text=item.get('last_changed',item['first_seen'])
+              SubElement(e,q('summary')).text=item.get('desc','')
+          ElementTree(root).write('data/regulatory.xml',encoding='utf-8',xml_declaration=True)
+          PY
       - name: Save archive and status
         if: github.event_name != 'pull_request'
         run: |
@@ -54,6 +83,8 @@ jobs:
           git add data/
           if ! git diff --cached --quiet; then
             git commit -m "Update monitored sources"
+            git fetch origin main
+            git rebase origin/main
             git push
           fi
       - name: Prepare static website
@@ -62,7 +93,7 @@ jobs:
         run: |
           mkdir -p _site/data
           cp index.html _site/
-          cp data/*.json _site/data/
+          cp data/*.json data/*.xml _site/data/
           echo enabled=true >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         if: steps.publish.outputs.enabled == 'true'
