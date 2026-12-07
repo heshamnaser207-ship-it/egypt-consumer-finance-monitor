@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T15:29:05+00:00",
+  "checked_at": "2026-12-07T15:45:16+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -111,6 +111,33 @@
       "url": "https://www.beltoneholding.com/en/business-line/consumer-finance-seven",
       "name": "Seven - Beltone",
       "page_monitored": true
+    },
+    "Lime": {
+      "ok": true,
+      "count": 11,
+      "url": "https://www.lime.com.eg/ar/news",
+      "name": "Lime",
+      "page_monitored": true
+    },
+    "Ollin": {
+      "ok": true,
+      "count": 0,
+      "url": "https://ollin.com.eg/",
+      "name": "Ollin",
+      "page_monitored": true
+    },
+    "ADVA": {
+      "ok": false,
+      "url": "https://advaeg.com/",
+      "name": "ADVA",
+      "error": "SSLError"
+    },
+    "2B - Souhoola offer": {
+      "ok": true,
+      "count": 1,
+      "url": "https://2b.com.eg/en/souhoola-2b-offer23",
+      "name": "2B - Souhoola offer",
+      "page_monitored": true
     }
   },
   "snapshots": {
@@ -120,7 +147,10 @@
     "Fawry (group)": "d1058c15854548f4d42b50f532eb9115f06e1f4bfbc0d45777f66e729347bc89",
     "Drive": "89dc638f64cfd89acaab877b18605577823257882d0b3049aeaf00954e7410a7",
     "Klivvr": "9a4e064950688af2549d860e848def813464fa6b5e0cbb2e53cc448b4f5ac97c",
-    "Seven - Beltone": "33a3e42150a0b587bf76249569a628450d484007e9adb5cfbe8b810c7cc5740a"
+    "Seven - Beltone": "33a3e42150a0b587bf76249569a628450d484007e9adb5cfbe8b810c7cc5740a",
+    "Lime": "64cf0ce9700f680df54f5cc7f0465d327d025b251e60020f40aa763b6dd9ae3f",
+    "Ollin": "c72367c2366d8c91b9e0f41c43bb993dd100b023e4494915be0413d74071ed1a",
+    "2B - Souhoola offer": "8e929269165bdb093967a0450f7fe6ce33082573b2f3c23a9deafd72118c67b2"
   },
   "items": [
     {
@@ -131,8 +161,12 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T15:29:05+00:00",
-      "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4"
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
+      "terms": {},
+      "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
+      "source_excerpt": "Contact Financial Holding appoints Dr. Manal Hussein Abdel Razek as Board Chairperson, supporting its next phase of growth and digital transformation.",
+      "enriched_fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4"
     },
     {
       "url": "https://contact.eg/en/media/26/sherif-bakir-joins-egyptian-federation-for-consumer-finance-board-at-contact",
@@ -142,8 +176,12 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T15:29:05+00:00",
-      "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757"
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
+      "terms": {},
+      "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
+      "source_excerpt": "Contact Reinforces Its Institutional Leadership with the Election of its Chief Commercial Operations Officer, Sherif Bakir, to the Board of the Egyptian Federation for Consumer Fin",
+      "enriched_fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757"
     },
     {
       "url": "https://contact.eg/en/media/23/contact-and-safe-egypt-partner-to-empower-women-and-advance-financial-inclusion",
@@ -153,8 +191,12 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T15:29:05+00:00",
-      "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98"
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
+      "terms": {},
+      "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
+      "source_excerpt": "Contact Financial Holding partners with Safe Egypt to empower women through financial literacy, digital transformation and responsible financing in Egypt.",
+      "enriched_fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98"
     },
     {
       "url": "https://contact.eg/en/media/22/contact-now-enters-egypt%E2%80%99s-sports-sector-with-digital-financing-solutions",
@@ -164,8 +206,12 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T15:29:05+00:00",
-      "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228"
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
+      "terms": {},
+      "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
+      "source_excerpt": "Contact Now enters Egypt’s sports sector with flexible digital financing solutions, supporting Egyptian fans and their journey to the 2026 World Cup.",
+      "enriched_fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228"
     },
     {
       "url": "https://contact.eg/en/media/45/contact-financial-holding-and-al-safy-group-sign-mou-for-strategic-partnership",
@@ -175,8 +221,229 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T15:29:05+00:00",
-      "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022"
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
+      "terms": {},
+      "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
+      "source_excerpt": "Contact Financial Holding and Al Safy Group sign an MoU to deliver innovative financing solutions, enhance customer experience and advance financial inclusion in Egypt.",
+      "enriched_fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/school-fees-installments-in-egypt",
+      "title": "اخبار 1 min تمويل وتقسيط مصاريف المدارس في مصر تُسدَّد مصاريف المدارس عادةً في مواعيد محددة، وقد يصعب على بعض الأسر دفع قيمتها كاملةً في وقت واحد. لذلك يتيح تمويل وتقسيط مصاريف المدارس في مصر توزيع التكلفة على أقساط شهرية، وفق خطة توضح قيمة التمويل ومدة السداد وتكلفته الإجمالية. ",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
+      "terms": {
+        "مدة التقسيط": "سداد تتراوح بين 6 و12 شهرًا"
+      },
+      "date": "2026-09-07",
+      "date_basis": "publisher",
+      "article_title": "تمويل وتقسيط مصاريف المدارس في مصر",
+      "source_excerpt": "تُسدَّد مصاريف المدارس عادةً في مواعيد محددة، وقد يصعب على بعض الأسر دفع قيمتها كاملةً في وقت واحد. لذلك يتيح تمويل وتقسيط مصاريف المدارس في مصر توزيع التكلفة على أقساط شهرية، وفق ",
+      "enriched_fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/lime-signs-strategic-partnership-with-vertex-learning-solutions-to-expand-access-to-education-and-professional-development",
+      "title": "شراكة 1 min لايم توقع شراكة استراتيجية مع Vertex Learning Solutions لتوسيع الوصول إلى التعليم والتطوير المهني لقاهرة، 17 أغسطس 2026 – كجزء من التزامها بتوسيع نطاق الوصول إلى فرص التعليم، وقعت \"لايم للتمويل الاستهلاكي\"، أكبر منصة لتمويل التعليم في مصر، شراكة استراتيجية مع \"فيرتكس ",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "ee567261780bb52fbff785c6572fd00a862c2a3d0a31f475f2941bd8ffaaffec",
+      "terms": {},
+      "date": "2026-08-18",
+      "date_basis": "publisher",
+      "article_title": "لايم توقع شراكة استراتيجية مع Vertex Learning Solutions لتوسيع الوصول إلى التعليم والتطوير المهني",
+      "source_excerpt": "لقاهرة، 17 أغسطس 2026 – كجزء من التزامها بتوسيع نطاق الوصول إلى فرص التعليم، وقعت \"لايم للتمويل الاستهلاكي\"، أكبر منصة لتمويل التعليم في مصر، شراكة استراتيجية مع \"فيرتكس للحلول الت",
+      "enriched_fingerprint": "ee567261780bb52fbff785c6572fd00a862c2a3d0a31f475f2941bd8ffaaffec"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/lime-and-wellspring-join-forces-to-build-future-leaders-and-key-skills",
+      "title": "اخبار 2 min لتمكين الأجيال القادمة: لايم وWellSpring في شراكة لتعزيز المهارات والقيادة شراكة أبريل 08, 2026",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "a19867a257da9101e7b9c7c5ffd4529a9af0e003399ac0b2561bf2db07531fc4",
+      "terms": {},
+      "date": "2026-04-08",
+      "date_basis": "publisher",
+      "article_title": "لتمكين الأجيال القادمة: لايم وWellSpring في شراكة لتعزيز المهارات والقيادة",
+      "enriched_fingerprint": "a19867a257da9101e7b9c7c5ffd4529a9af0e003399ac0b2561bf2db07531fc4"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/lime-partners-with-cippo-egypt-to-expand-access-to-inclusive-high-quality-education",
+      "title": "اخبار 4 min لايم تتعاون مع CIPPO مصر لتوسيع فرص الوصول إلى تعليم شامل وعالي الجودة شراكة مارس 29, 2026",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "8f466284ff58ec8788bb0018e941934bf86499be4282e35b47e5ee75c9b1582a",
+      "terms": {},
+      "date": "2026-03-29",
+      "date_basis": "publisher",
+      "article_title": "لايم تتعاون مع CIPPO مصر لتوسيع فرص الوصول إلى تعليم شامل وعالي الجودة",
+      "enriched_fingerprint": "8f466284ff58ec8788bb0018e941934bf86499be4282e35b47e5ee75c9b1582a"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/lime-launches-swing-for-flexible-repayments-for-postpaid-tuition-fees",
+      "title": "اخبار 2 min لايم تُطلق \"SWING\" لاسترداد المصاريف الدراسية المدفوعة مُسبقًا بخيارات سداد مرنة شراكة ديسمبر 14, 2025",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "89593a56a6c4b3a9704af9f6c4ee14064ab4bbd4e3cfe1b2a2275d03c030f1a0",
+      "terms": {},
+      "date": "2025-12-14",
+      "date_basis": "publisher",
+      "article_title": "لايم تُطلق \"SWING\" لاسترداد المصاريف الدراسية المدفوعة مُسبقًا بخيارات سداد مرنة",
+      "enriched_fingerprint": "89593a56a6c4b3a9704af9f6c4ee14064ab4bbd4e3cfe1b2a2275d03c030f1a0"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/majid-al-futtaim-partners-with-lime-consumer-finance-to-enhance-customer-experience-across-egypts-leading-retail-destinations",
+      "title": "اخبار 5 min ماجد الفطيم تتعاون مع لايم للتمويل الاستهلاكي لتعزيز تجربة العملاء فى أهم مراكز التسوّق في مصر شراكة ديسمبر 03, 2025",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "0f3ffa073417997d4f2943f1b5ce0fcbcd9b9834fe165e4650edf03444a1f4dd",
+      "terms": {},
+      "date": "2025-12-03",
+      "date_basis": "publisher",
+      "article_title": "ماجد الفطيم تتعاون مع لايم للتمويل الاستهلاكي لتعزيز تجربة العملاء فى أهم مراكز التسوّق في مصر",
+      "enriched_fingerprint": "0f3ffa073417997d4f2943f1b5ce0fcbcd9b9834fe165e4650edf03444a1f4dd"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/lime-partners-with-eslsca-university-to-empower-students-and-support-flexible-education-financing-solutions",
+      "title": "اخبار 4 min لايم تتعاون مع جامعة إسلسكا لتمكين الطلاب ودعم حلول التمويل التعليمي المرن شراكة سبتمبر 07, 2025",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "56fafc822008c4909879e270865d1dcfa04a45b38b89f536bc0d1dc442005d35",
+      "terms": {},
+      "date": "2025-09-07",
+      "date_basis": "publisher",
+      "article_title": "لايم تتعاون مع جامعة إسلسكا لتمكين الطلاب ودعم حلول التمويل التعليمي المرن",
+      "enriched_fingerprint": "56fafc822008c4909879e270865d1dcfa04a45b38b89f536bc0d1dc442005d35"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/lime-expands-k-12-partnerships-with-eduhive-and-innovvette-to-offer-flexible-tuition-financing",
+      "title": "اخبار 5 min لايم تتعاون مع إيديوهايف واينوفت لتقديم حلول تمويلية للمصروفات الدراسية شراكة أغسطس 24, 2025",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "dc50536171a4c403c364b25772ec2e5c00b9f821cda1c2933f5231edc41bc2a7",
+      "terms": {},
+      "date": "2025-08-24",
+      "date_basis": "publisher",
+      "article_title": "لايم تتعاون مع إيديوهايف واينوفت لتقديم حلول تمويلية للمصروفات الدراسية",
+      "enriched_fingerprint": "dc50536171a4c403c364b25772ec2e5c00b9f821cda1c2933f5231edc41bc2a7"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/lime-consumer-finance-signs-mou-with-global-academic-foundation-to-facilitate-seamless-tuition-payment-for-students",
+      "title": "اخبار 3 min شركة لايم للتمويل الاستهلاكي توقع مذكرة تفاهم مع مؤسسة جلوبال أكاديمي بهدف تسهيل سداد المصروفات الدراسية للطلاب شراكة أغسطس 11, 2025",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "7388619788b2a83276467c39d2083b75e838477cca97d376c2b56609f704dc26",
+      "terms": {},
+      "date": "2025-08-11",
+      "date_basis": "publisher",
+      "article_title": "شركة لايم للتمويل الاستهلاكي توقع مذكرة تفاهم مع مؤسسة جلوبال أكاديمي بهدف تسهيل سداد المصروفات الدراسية للطلاب",
+      "enriched_fingerprint": "7388619788b2a83276467c39d2083b75e838477cca97d376c2b56609f704dc26"
+    },
+    {
+      "url": "https://lime.com.eg/ar/news/lime-consumer-finance-signs-strategic-partnership-with-future-university-in-egypt-at-edugate",
+      "title": "اخبار 4 min لايم للتمويل الاستهلاكي توقّع شراكة استراتيجية مع جامعة المستقبل بمصر خلال فعاليات معرض EduGate شراكة أغسطس 05, 2025",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "70e62629c0fe81caf464b76ebc224166c648f89f14d8a8565728e3936f714eda",
+      "terms": {},
+      "date": "2025-08-05",
+      "date_basis": "publisher",
+      "article_title": "لايم للتمويل الاستهلاكي توقّع شراكة استراتيجية مع جامعة المستقبل بمصر خلال فعاليات معرض EduGate",
+      "enriched_fingerprint": "70e62629c0fe81caf464b76ebc224166c648f89f14d8a8565728e3936f714eda"
+    },
+    {
+      "url": "https://www.lime.com.eg/ar/news",
+      "title": "Lime — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Lime",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "64cf0ce9700f680df54f5cc7f0465d327d025b251e60020f40aa763b6dd9ae3f"
+    },
+    {
+      "url": "https://ollin.com.eg/",
+      "title": "Ollin — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Ollin",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "c72367c2366d8c91b9e0f41c43bb993dd100b023e4494915be0413d74071ed1a"
+    },
+    {
+      "url": "https://2b.com.eg/en/souhoola-2b-offer23",
+      "title": "عرض سهولة لدى 2B — شروط العرض المنشورة",
+      "source": "2B",
+      "company": "بي ام للتمويل الاستهلاكي سهوله",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "شروط العرض من الموقع الرسمي للتاجر؛ راجع مدة السريان قبل الاستخدام.",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "0d57a3066f9e7c6fcabe8762bddd4e9935caef7c9491dadb6cdd4b71134fc66c",
+      "terms": {
+        "مدة التقسيط": "36 monthly installments",
+        "المقدم": "no down payment",
+        "الخصم / الكاش باك": "75% discount",
+        "valid_until": "2026-11-23"
+      },
+      "article_title": "Souhoola Offer with 2B – Terms and Conditions",
+      "enriched_fingerprint": "0d57a3066f9e7c6fcabe8762bddd4e9935caef7c9491dadb6cdd4b71134fc66c"
+    },
+    {
+      "url": "https://2b.com.eg/en/souhoola-2b-offer23",
+      "title": "2B - Souhoola offer — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "2B - Souhoola offer",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T15:45:16+00:00",
+      "last_changed": "2026-12-07T15:45:16+00:00",
+      "fingerprint": "8e929269165bdb093967a0450f7fe6ce33082573b2f3c23a9deafd72118c67b2"
     },
     {
       "url": "https://www.beltoneholding.com/en/business-line/consumer-finance-seven",
@@ -233,7 +500,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "ee9577652bdaa95c64afd5e4774a5d33c814a3a2e62054fad7773c98c0324113",
       "date": "2026-12-06",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "فوري وسبيكة توقعان شراكة استراتيجية لتقديم حلول دفع رقمية متكاملة تدعم الاستثمار في الذهب والفضة",
+      "source_excerpt": "Cairo, Egypt, November 2025: Fawry, Egypt’s leading fintech Company, has announced a strategic partnership with Orange Egypt to offer Fawry Cover, provided through Fawry Insurance ",
+      "enriched_fingerprint": "ee9577652bdaa95c64afd5e4774a5d33c814a3a2e62054fad7773c98c0324113"
     },
     {
       "url": "https://www.fawry.com/ar/2026/10/01/fawry-signs-strategic-partnership-with-congineer-to-integrate-retail-pro-and-odoo-systems-with-digital-payment-solutions-in-egypt-2/",
@@ -244,7 +515,13 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "3808483ee58e3ddb8d3674dc46f250d0317865ccf4a28cb65656eb98246d5917"
+      "fingerprint": "3808483ee58e3ddb8d3674dc46f250d0317865ccf4a28cb65656eb98246d5917",
+      "terms": {},
+      "date": "2026-10-01",
+      "date_basis": "publisher",
+      "article_title": "فوري توقع شراكة استراتيجية مع كونچينير لربط أنظمة ريتيل برو (Pro Retail) و Odoo بحلول الدفع الرقمي في مصر",
+      "source_excerpt": "Cairo, Egypt, November 2025: Fawry, Egypt’s leading fintech Company, has announced a strategic partnership with Orange Egypt to offer Fawry Cover, provided through Fawry Insurance ",
+      "enriched_fingerprint": "3808483ee58e3ddb8d3674dc46f250d0317865ccf4a28cb65656eb98246d5917"
     },
     {
       "url": "https://www.fawry.com/ar/2026/07/21/%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d9%88%d9%82%d8%b9-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%85%d8%b9-%d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d8%a7%d9%84/",
@@ -257,7 +534,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "a1c23c7a8f1c92df64dd735e32cd746077aa05a4ecc34538c29714a2e192aec0",
       "date": "2026-07-21",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "فوري توقع شراكة استراتيجية مع كريستال مايند لتقديم حلول دفع رقمية متكاملة عبر نظامي نقاط البيع الخاص بهم",
+      "source_excerpt": "أعلنت شركة فوري الرائدة في التكنولوجيا المالية في مصر، عن شراكة استراتيجية مع شركة اورنچ مصر، لتوفير خدمات Fawry Coverالمقدم من خلال شركة فوري للوساطة التأمينية، لجميع عملاء اورنچ ",
+      "enriched_fingerprint": "a1c23c7a8f1c92df64dd735e32cd746077aa05a4ecc34538c29714a2e192aec0"
     },
     {
       "url": "https://www.fawry.com/ar/2026/06/29/%d9%86%d8%b1%d8%af-%d9%88%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d9%86-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%84%d9%84%d8%a7/",
@@ -270,7 +551,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "ef62568797600b3b2fd510b83340da3e46bdffb430ea0cf926a5ade02848d0c6",
       "date": "2026-06-29",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "نرد وفوري توقعان شراكة استراتيجية للارتقاء بمنظومة الدفع المتكاملة لنقاط البيع",
+      "source_excerpt": "أعلنت شركة فوري الرائدة في التكنولوجيا المالية في مصر، عن شراكة استراتيجية مع شركة اورنچ مصر، لتوفير خدمات Fawry Coverالمقدم من خلال شركة فوري للوساطة التأمينية، لجميع عملاء اورنچ ",
+      "enriched_fingerprint": "ef62568797600b3b2fd510b83340da3e46bdffb430ea0cf926a5ade02848d0c6"
     },
     {
       "url": "https://www.fawry.com/ar/2026/05/31/%d9%81%d9%88%d8%b1%d9%8a-%d9%88%d8%af%d9%88%d9%85%d8%aa%d9%8a-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d9%86-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%84/",
@@ -281,7 +566,13 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:21:30+00:00",
       "last_changed": "2026-12-07T14:21:30+00:00",
-      "fingerprint": "043c1a40c2fdd57100be173228b587e4fe1f1b2a14b408f6826852d709a885f3"
+      "fingerprint": "043c1a40c2fdd57100be173228b587e4fe1f1b2a14b408f6826852d709a885f3",
+      "terms": {},
+      "date": "2026-05-31",
+      "date_basis": "publisher",
+      "article_title": "فوري ودومتي توقعان شراكة استراتيجية لإطلاق أول برنامج ولاء رقمي متكامل لتجار الجملة والموزعين في مصر",
+      "source_excerpt": "Cairo, Egypt, November 2025: Fawry, Egypt’s leading fintech Company, has announced a strategic partnership with Orange Egypt to offer Fawry Cover, provided through Fawry Insurance ",
+      "enriched_fingerprint": "043c1a40c2fdd57100be173228b587e4fe1f1b2a14b408f6826852d709a885f3"
     },
     {
       "url": "https://www.fawry.com/ar/2026/05/12/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88%da%a4%d8%a7%d9%84%d9%8a%d9%88-%d9%84%d8%a5%d8%aa%d8%a7/",
@@ -294,7 +585,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "9e5e07b27db88e29f2d21d766a93575ad069f10c068cc0abd94968b7cad45251",
       "date": "2026-05-12",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "شراكة استراتيجية بين فوري وڤاليو لإتاحة حلول دفع وتمويل مرنة على تطبيق ماي فوري",
+      "source_excerpt": "أعلنت شركة فوري الرائدة في التكنولوجيا المالية في مصر، عن شراكة استراتيجية مع شركة اورنچ مصر، لتوفير خدمات Fawry Coverالمقدم من خلال شركة فوري للوساطة التأمينية، لجميع عملاء اورنچ ",
+      "enriched_fingerprint": "9e5e07b27db88e29f2d21d766a93575ad069f10c068cc0abd94968b7cad45251"
     },
     {
       "url": "https://www.fawry.com/ar/2025/11/30/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-%d8%a7%d9%88%d8%b1%d9%86%da%86/",
@@ -307,7 +602,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "283428a8638e5f9459489c9dcaadcdbfb968ec4246fc6aa12959dcb34dae9499",
       "date": "2025-11-30",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "شراكة استراتيجية بين “فوري” و” اورنچ مصر” لتقديم تجربة شراء آمنة ومتكاملة للعملاء من خلال \"Fawry Cover\"",
+      "source_excerpt": "أعلنت شركة فوري الرائدة في التكنولوجيا المالية في مصر، عن شراكة استراتيجية مع شركة اورنچ مصر، لتوفير خدمات Fawry Coverالمقدم من خلال شركة فوري للوساطة التأمينية، لجميع عملاء اورنچ ",
+      "enriched_fingerprint": "283428a8638e5f9459489c9dcaadcdbfb968ec4246fc6aa12959dcb34dae9499"
     },
     {
       "url": "https://www.fawry.com/ar/2025/11/04/%d9%81%d9%88%d8%b1%d9%8a-%d9%88%d9%88%d8%a7%d8%af%d9%8a-%d8%af%d8%ac%d9%84%d8%a9-%d9%84%d9%84%d8%aa%d9%86%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d9%88%d9%82%d8%b9/",
@@ -320,7 +619,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "c44130a030acc885a371b00f78a2a2d74833397680248d5917f08a47d9fe85ba",
       "date": "2025-11-04",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "فوري ووادي دجلة للتنمية العقارية توقعان شراكة استراتيجية لتعزيز التحول الرقمي في السوق العقاري المصري",
+      "source_excerpt": "فوري، الشركة الرائدة في مجال التكنولوجيا المالية في مصر، تٌقدم لعملائها اليوم خدمة Apple Pay بالتعاون مع بنك مصر ، وسيلة دفع أكثر أمانًا، خصوصية، وسهولة. تُمكّن الخدمة العملاء من ت",
+      "enriched_fingerprint": "c44130a030acc885a371b00f78a2a2d74833397680248d5917f08a47d9fe85ba"
     },
     {
       "url": "https://www.fawry.com/ar/2025/08/10/%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d9%85%d8%b9-%d9%81%d8%b1%d8%b5%d8%a9/",
@@ -333,7 +636,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "30164c54ecd9471398de518e6ee097070fca8f21a2f16b5024950db9e0b78d84",
       "date": "2025-08-10",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "فوري تعلن عن شراكة استراتيجية مع فرصة لإتاحة خدمات \"الشراء الآن والدفع لاحقًا\" عبر ماكينات البيع الخاصة بها",
+      "source_excerpt": "أعلنت شركة فوري، الرائدة في مجال التكنولوجيا المالية في مصر، عن شراكة استراتيجية جديدة مع شركة فرصة ، التابعة لشركة درايف للتمويل، وهي إحدى الشركات التابعة لمجموعة جيبي كابيتال ، ا",
+      "enriched_fingerprint": "30164c54ecd9471398de518e6ee097070fca8f21a2f16b5024950db9e0b78d84"
     },
     {
       "url": "https://www.fawry.com/ar/2025/03/19/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88%d9%83%d9%88%d9%86%d8%aa%d9%83%d8%aa-%d9%84%d8%aa%d8%b9/",
@@ -346,7 +653,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "e4728b9678de17a9324ca73800088f3f24d1e67d48a0cda2d692a2d7de387f7a",
       "date": "2025-03-19",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "شراكة استراتيجية بين فوري وكونتكت لتعزيز منظومة الدفع الإلكتروني في مصر",
+      "source_excerpt": "2025أعلنت شركة فور عن توسيع شراكتها الاستراتيجية مع كونتكت المالية القابض لتعزيز التعاون بين الشركتين عبر إتاحة خدمة \"الشراء الآن والدفع لاحقًا\" (BNPL)",
+      "enriched_fingerprint": "e4728b9678de17a9324ca73800088f3f24d1e67d48a0cda2d692a2d7de387f7a"
     },
     {
       "url": "https://www.fawry.com/ar/2024/10/24/zoho-records-33-revenue-growth-in-egypt-and-allocates-35-million-in-a-joint-partnership-with-fawry-to-digitally-empower-businesses-in-egypt/",
@@ -359,7 +670,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "6457b5a79637110338abda6fc382b8912480f9136f61f6877a46c82f7139ec9d",
       "date": "2024-10-24",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "زوهو تسجل نمواً في الإيرادات بنسبة 33٪ في مصر، وتخصص 35 مليون دولار في شراكة مع فوري لتمكين الشركات في مصر رقمياً",
+      "source_excerpt": "أعلنت شركة زوهو كورب، الشركة العالمية الرائدة في مجال التكنولوجيا، عن نمو في عملياتها في مصر، حيث حققت زيادة ملحوظة في الإيرادات وصلت لنسبة 33٪",
+      "enriched_fingerprint": "6457b5a79637110338abda6fc382b8912480f9136f61f6877a46c82f7139ec9d"
     },
     {
       "url": "https://www.fawry.com/ar/2024/03/04/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d8%af%d9%87%d8%a8-%d9%88%d9%be%d8%a7%d9%8a-%d9%85%d9%8a-payme/",
@@ -372,7 +687,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "2e78e9a9d4acdabc65b718b639b331c15154c634888e258c28fd1d560aa25c5b",
       "date": "2024-03-04",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "شراكة استراتيجية بين فوري دهب وپاي مي- PayMe لإتاحة خدمات الدفع الإلكتروني للمصريين المغتربين بدول التعاون الخليجي وجميع دول العالم",
+      "source_excerpt": "أعلنت شركة \"فوري\" الرائدة في تقديم خدمات تكنولوجيا البنوك والمدفوعات الإلكترونية بمصر توقيعها اتفاقيه مع شركة پاي مي- PayMe للمدفوعات الرقمية؛",
+      "enriched_fingerprint": "2e78e9a9d4acdabc65b718b639b331c15154c634888e258c28fd1d560aa25c5b"
     },
     {
       "url": "https://www.fawry.com/ar/2024/02/25/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d8%b4%d8%b1%d9%83%d8%a9-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-%d8%a7%d9%84-%d8%a7%d9%8a/",
@@ -385,7 +704,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "efae4802a38113abfba4628c31f7c68d7af92f3e3900382b2916ed9bbbaf9344",
       "date": "2024-02-25",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "شراكة استراتيجية بين شركة \"فوري\" و \" ال ايه ماركت\" بهدف تنمية أعمال العلامات التجارية في السوق المصري \"فوري\" تتعاون مع \" ال ايه ماركت \" لتمكين العلامات التجارية المحلية في مصر",
+      "source_excerpt": "شراكة استراتيجية بين شركة \"فوري\" و \" ال ايه ماركت\" بهدف تنمية أعمال العلامات التجارية في السوق المصري\"فوري\" تتعاون مع \" ال ايه ماركت \" لتمكين العلامات التجارية المحلية في مصر",
+      "enriched_fingerprint": "efae4802a38113abfba4628c31f7c68d7af92f3e3900382b2916ed9bbbaf9344"
     },
     {
       "url": "https://www.fawry.com/ar/2023/12/27/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-%d8%b3%d9%8a%d9%85%d8%a8%d9%84-%d8%aa%d8%a7%d8%aa/",
@@ -398,7 +721,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "5adc024e3fe317ba5ee38457f653a799878cf741f38604dc49eb5eb79a77a998",
       "date": "2023-12-27",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "شراكة استراتيجية بين 'فوري' و 'سيمبل تاتش' لدعم مستقبل التكنولوجيا المالية والمدفوعات الرقمية في صناعة المطاعم بالشرق الأوسط وشمال أفريقيا",
+      "source_excerpt": "شراكة استراتيجية بين ‘فوري’ و ‘سيمبل تاتش’ لدعم مستقبل التكنولوجيا المالية والمدفوعات الرقمية في صناعة المطاعم بالشرق الأوسط وشمال أفريقيا أعلنت “فوري”، الشركة الرائدة في مجال تكنو",
+      "enriched_fingerprint": "5adc024e3fe317ba5ee38457f653a799878cf741f38604dc49eb5eb79a77a998"
     },
     {
       "url": "https://www.fawry.com/ar/2023/06/01/%d9%85%d9%86%d8%b5%d8%a9-%d9%85%d9%86%d8%ac%d9%85-%d9%84%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d8%ab%d9%85%d9%8a%d9%86%d8%a9-%d8%aa%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%85%d8%b9-%d9%81%d9%88-2/",
@@ -411,7 +738,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "fed69b4668314edaa7c803916f4f7565231278739e06c95d21733132c427e83b",
       "date": "2023-06-01",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "\"فوري\" تعقد شراكة استراتيجية مع \"Infobip\" لتعزيز خدمات الدفع الإلكتروني",
+      "source_excerpt": "“فوري” تعقد شراكة استراتيجية مع “Infobip” لتعزيز خدمات الدفع الإلكتروني تهدف الشراكة لتمكين أصحاب الأعمال والمشروعات الصغيرة من إضافة قنوات بيع جديدة والوصول إلى شرائح عملاء جديدة ",
+      "enriched_fingerprint": "fed69b4668314edaa7c803916f4f7565231278739e06c95d21733132c427e83b"
     },
     {
       "url": "https://www.fawry.com/ar/2023/03/02/%d8%ae%d9%84%d8%a7%d9%84-%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa-%d9%85%d8%b9%d8%b1%d8%b6-%d9%83%d8%a7%d9%81%d9%8a%d9%83%d8%b3-cafex-%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d9%84%d9%86/",
@@ -424,7 +755,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "4d48dbd1177330635034a022e1661687a6f5f35ad1c26a061a7b2dcfb8b1d579",
       "date": "2023-03-02",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "خلال فعاليات معرض كافيكس –Caféx .. \"فوري\" تعلن عن تعاونها مع \"سيرڤ\" لتقديم خدمات الحلول الشاملة لإدارة المطاعم والكافيهات في مصر",
+      "source_excerpt": "خلال فعاليات معرض كافيكس –Caféx .. “فوري” تعلن عن تعاونها مع “سيرڤ” لتقديم خدمات الحلول الشاملة لإدارة المطاعم والكافيهات في مصر دمج أنظمة “سيرڤ” لخدمة المطاعم داخل انظمة حلول “فور",
+      "enriched_fingerprint": "4d48dbd1177330635034a022e1661687a6f5f35ad1c26a061a7b2dcfb8b1d579"
     },
     {
       "url": "https://www.fawry.com/ar/2023/02/06/%d8%a7%d9%88%d8%b1%d9%86%da%86-%d9%85%d8%b5%d8%b1-%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d9%85%d8%b9-%d9%81%d9%88%d8%b1%d9%8a/",
@@ -437,7 +772,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "79524f429766a8cbeac675294f094bafdc7cb51f0d3c568644dc0849ed107f0f",
       "date": "2023-02-06",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "\"اورنچ مصر\" توقع اتفاقية شراكة مع \"فوري\" لتعزيز خدمات الدفع الرقمي",
+      "source_excerpt": "“اورنچ مصر” توقع اتفاقية شراكة مع “فوري” لتعزيز خدمات الدفع الرقمي وقعت اورنچ مصر اتفاقية شراكة مع شركة “فوري” الرائدة في حلول تكنولوجيا البنوك والمدفوعات الإلكترونية لتعزيز خدمات ",
+      "enriched_fingerprint": "79524f429766a8cbeac675294f094bafdc7cb51f0d3c568644dc0849ed107f0f"
     },
     {
       "url": "https://www.fawry.com/ar/2023/01/12/%d9%81%d9%8a-%d8%b3%d8%b9%d9%8a%d9%87%d8%a7-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%85%d8%b1-%d9%84%d9%84%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%d8%a1-%d8%a8%d9%85%d9%88%d9%82%d9%81%d9%87%d8%a7-%d8%a7%d9%84%d8%a3/",
@@ -450,7 +789,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "21aafe121892675153a45693aa6cba9f7ba40440765c274e972cfd48db23c064",
       "date": "2023-01-12",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "فوري بلس وايجيبت تراست يوقعان بروتوكول شراكة لإتاحة خدمات الختم والتوقيع الإلكتروني للعملاء",
+      "source_excerpt": "فوري بلس وايجيبت تراست يوقعان بروتوكول شراكة لإتاحة خدمات الختم والتوقيع الإلكتروني للعملاء أعلنت شركة فوري بلس الشركة الرائدة في مجال تكنولوجيا البنوك والمدفوعات الإلكترونية عن تو",
+      "enriched_fingerprint": "21aafe121892675153a45693aa6cba9f7ba40440765c274e972cfd48db23c064"
     },
     {
       "url": "https://www.fawry.com/ar/2022/12/07/%d9%81%d9%88%d8%b1%d9%8afmcg-%d8%aa%d8%b4%d8%a7%d8%b1%d9%83-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d8%b9%d8%a9-%d9%84%d9%85%d8%b9%d8%b1%d8%b6-%d9%81/",
@@ -463,7 +806,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "95286392ef3e2bb1090bf6d6f72c6bc8d6581c4b1faefdfdefe1ce73c0bb0b7b",
       "date": "2022-12-07",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "\"فوريFMCG \" تشارك في الدورة السابعة لمعرض \"فوود أفريكا\"",
+      "source_excerpt": "“فوريFMCG ” تشارك في الدورة السابعة لمعرض “فوود أفريكا” “فوري FMCG ” الراعي الرسمي لحلول التكنولوجيا المالية بمعرض فوود آفريكا “فوري FMCG ” تستعرض أحدث الحلول التكنولوجيا المالية ف",
+      "enriched_fingerprint": "95286392ef3e2bb1090bf6d6f72c6bc8d6581c4b1faefdfdefe1ce73c0bb0b7b"
     },
     {
       "url": "https://www.fawry.com/ar/2022/08/21/strategic-partnership-between-fawry-and-egyptair-academy-2/",
@@ -476,7 +823,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "c9a6bd0c2de95c9b3c7759cd88fb504dc65127cad1420b579c26a3d5033799c9",
       "date": "2022-08-21",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "شراكة استراتيجية بين فوري وأكاديمية مصر للطيران",
+      "source_excerpt": "شراكة استراتيجية بين فوري وأكاديمية مصر للطيران فوري توفر حلول الدفع الإلكتروني للأكاديمية احتفلت شركة فوري لتكنولوجيا البنوك والمدفوعات الإلكترونية بإطلاق خدماتها على البوابة الإل",
+      "enriched_fingerprint": "c9a6bd0c2de95c9b3c7759cd88fb504dc65127cad1420b579c26a3d5033799c9"
     },
     {
       "url": "https://www.fawry.com/ar/2022/07/26/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-%d9%81%d9%88%d8%b1%d9%8a-%d9%88-zvendo-com-%d9%84%d8%aa%d8%b9%d8%b2/",
@@ -489,7 +840,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "d75baca6d697ee7cd1c543b447464ebbf22b1239b93e9d10ff7012e7ed5c8cb3",
       "date": "2022-07-26",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "شراكة استراتيجية بين فوري و “zVendo.com” لتعزيز قبول الدفع في التجارة الإلكترونية",
+      "source_excerpt": "شراكة استراتيجية بين فوري و “zVendo.com” لتعزيز قبول الدفع في التجارة الإلكترونية دمج حلول “Fawry Accept” و ” “zVendo.com في بناء مواقع وتطبيقات التجارة الإلكترونية القاهرة، الثلاث",
+      "enriched_fingerprint": "d75baca6d697ee7cd1c543b447464ebbf22b1239b93e9d10ff7012e7ed5c8cb3"
     },
     {
       "url": "https://www.fawry.com/ar/2022/05/19/%d8%aa%d8%b9%d9%85%d9%8a%d9%82-%d8%a7%d9%84%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a8%d9%8a-%d8%aa%d9%83-%d9%88-%d9%81%d9%88%d8%b1%d9%8a-%d9%84%d8%aa%d9%82%d8%af%d9%8a%d9%85/",
@@ -502,7 +857,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "17942449d91bf5aa7afea53feae630242d28791bec2b1cf39328a914e74fb916",
       "date": "2022-05-19",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "تعميق الشراكة بين \"بي تك\" و \"فوري\" لتقديم المزيد من الخدمات لعملائها",
+      "source_excerpt": "تعميق الشراكة بين “بي تك” و “فوري” لتقديم المزيد من الخدمات لعملائها القاهرة، مصر 19 مايو 2022 احتفلت شركة “بي تك” للتجارة، أكبر سلسلة متخصصة في بيع وتوزيع الأجهزة الكهربائية…",
+      "enriched_fingerprint": "17942449d91bf5aa7afea53feae630242d28791bec2b1cf39328a914e74fb916"
     },
     {
       "url": "https://www.fawry.com/ar/2022/02/21/%d9%81%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d9%84%d8%aa%d8%a3%d8%b3%d9%8a%d8%b3-%d9%85%d9%86%d8%b5%d8%a9/",
@@ -515,7 +874,11 @@
       "last_changed": "2026-12-07T14:21:30+00:00",
       "fingerprint": "ed65889d8df7daf86f7292927474002eb9d78fbd4e3decdbc91388665d05daa1",
       "date": "2022-02-21",
-      "date_basis": "publisher"
+      "date_basis": "publisher",
+      "terms": {},
+      "article_title": "«فوري» تعلن عن توقيع شراكة لتأسيس منصة «رودرز» الرقمية لربط التجارة الإلكترونية بمندوبي الشحن",
+      "source_excerpt": "«فوري» تعلن عن توقيع شراكة لتأسيس منصة «رودرز» الرقمية لربط التجارة الإلكترونية بمندوبي الشحن تتعاون «فوري» مع أبرز الشركات الرائدة في الخدمات اللوجستية لإطلاق هذه المنصة، والتي سو",
+      "enriched_fingerprint": "ed65889d8df7daf86f7292927474002eb9d78fbd4e3decdbc91388665d05daa1"
     },
     {
       "url": "https://www.fawry.com/ar/about-2/news/",
@@ -559,7 +922,11 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
       "last_changed": "2026-12-07T14:18:40+00:00",
-      "fingerprint": "d1d26e7aced48751fdd30582be0e1120b137481d27c3f3b57d42d3a60012f2ac"
+      "fingerprint": "d1d26e7aced48751fdd30582be0e1120b137481d27c3f3b57d42d3a60012f2ac",
+      "terms": {},
+      "article_title": "Strategic Alliance Between Contact and e& money",
+      "source_excerpt": "Contact Financial Group announces a strategic alliance with e&money to shape the future of digital finance through innovative, AI-powered financial solutions.",
+      "enriched_fingerprint": "d1d26e7aced48751fdd30582be0e1120b137481d27c3f3b57d42d3a60012f2ac"
     },
     {
       "url": "https://contact.eg/en/media/28/contact-financial-holding-appoints-john-saad-as-ceo,-building-on-the-solid-foundation-laid-by-said-zater-with-strong-fy24-figures:-total-portfolio-surpasses-egp-21bn,-almost-egp-75bn-in-total-lending,-and-gwp-close-to-egp-7bn",
@@ -570,7 +937,11 @@
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
       "last_changed": "2026-12-07T14:18:40+00:00",
-      "fingerprint": "26a17e2fb558bcaa6166c34cb9ee46986e555606796122718426fb60d730f09a"
+      "fingerprint": "26a17e2fb558bcaa6166c34cb9ee46986e555606796122718426fb60d730f09a",
+      "terms": {},
+      "article_title": "Saeed Zaatar Hands Over Executive Leadership of Contact to John Saad",
+      "source_excerpt": "John Saad takes over as CEO of Contact Group from Saeed Zaatar, with a financing portfolio over EGP 21B, loans near EGP 75B, and insurance premiums of EGP 7B.",
+      "enriched_fingerprint": "26a17e2fb558bcaa6166c34cb9ee46986e555606796122718426fb60d730f09a"
     },
     {
       "url": "https://aman.eg/ar/newsroom/%d8%a3%d9%85%d8%a7%d9%86-%d8%aa%d8%b7%d9%84%d9%82-%d8%ae%d8%b7%d8%b7-%d8%aa%d9%85%d9%88%d9%8a%d9%84%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%af%d8%b9%d9%85-%d8%a3%d8%b5%d8%ad%d8%a7%d8%a8/",
@@ -583,7 +954,10 @@
       "last_changed": "2026-12-07T14:18:40+00:00",
       "fingerprint": "5aa1b4151e7bcd9849caa8e9bc4131f514d018df8c4d1c5bd0956f283d693e1e",
       "date": "2023-12-14",
-      "date_basis": "official_listing"
+      "date_basis": "official_listing",
+      "terms": {},
+      "article_title": "إعلان شراكة مميزة مع كرتونة 📢",
+      "enriched_fingerprint": "5aa1b4151e7bcd9849caa8e9bc4131f514d018df8c4d1c5bd0956f283d693e1e"
     },
     {
       "url": "https://aman.eg/ar/newsroom/%d9%86%d8%ad%d9%86-%d9%86%d8%b9%d9%85%d9%84-%d9%84%d8%af%d9%89-%d8%a3%d8%ad%d8%af-%d8%a3%d9%81%d8%b6%d9%84-%d8%a3%d8%b5%d8%ad%d8%a7%d8%a8-%d8%a7%d9%84%d8%b9%d9%85%d9%84/",
@@ -596,7 +970,10 @@
       "last_changed": "2026-12-07T14:18:40+00:00",
       "fingerprint": "4b17bda414ca00fbc87865908217c07e76d7f72d48f4f75e540a935bbfdedcea",
       "date": "2023-12-14",
-      "date_basis": "official_listing"
+      "date_basis": "official_listing",
+      "terms": {},
+      "article_title": "أمان تعقد شراكة مع “ذهب مصر” لإتاحة تقسيط شراء الذهب",
+      "enriched_fingerprint": "4b17bda414ca00fbc87865908217c07e76d7f72d48f4f75e540a935bbfdedcea"
     }
   ]
 }
