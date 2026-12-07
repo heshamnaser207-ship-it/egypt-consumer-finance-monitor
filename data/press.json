@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T19:56:13+00:00",
+  "checked_at": "2026-12-07T20:17:52+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -155,7 +155,7 @@
       "name": "جلوبال كورب للتمويل الاستهلاكي والعقاري(اولين)",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D8%B1%D8%A8+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+%D9%88%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D8%B1%D8%A8%22+OR+%22%D8%A3%D9%88%D9%84%D9%8A%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Ollin%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "27": {
       "name": "ابو ظبي الاسلامي للتمويل الاستهلاكي",
@@ -203,7 +203,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -367,9 +367,7 @@
       "fingerprint": "49855e70d8196e80b0a9320f2c274727ef3bb3d45a5df5ab7ecd70c36e837bf5",
       "first_seen": "2026-12-07T14:30:35+00:00",
       "last_changed": "2026-12-07T14:30:35+00:00",
-      "terms": {
-        "مدة التقسيط": "تقسيط يصل إلى 84 شهرًا"
-      }
+      "terms": {}
     },
     {
       "id": "a3d87c9fee34b759c1354ac0993e8c51b573d22f321cfe96a5985fbca8b10d5e",
@@ -508,23 +506,6 @@
       "terms": {}
     },
     {
-      "id": "7d0452186d510bc2e7cf0d518b30d55083c9b4ea6f158baea0c5099994d4bb2a",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOdEh4N2VuYVhlbTNTNW9XUUs0a0NJVW5OYnpQMzB1RkxBdG11bURGM2JYekRSZkE5Zkx4YTRobU94ODFfMDFSQzBlSkhvY21iYm8xYUh6MzFQdG5VYUNQSFlQOGlDbGhNVlpuWXJGSFdLX283Q2RYdm1BMkxpSmlBbmMzUEZyOUJlQ0VEb3pJMGxTRmtic1l5YkR0ZndmdjNDNlB3YnhLUVVFRHZHUTdIcFFIeFdoVmZ2MUh1Z05kc2tGWmhnbExZcTFkQXJNRmQ2Sm0wbkZhNmRuS0hwaW40RlFkSko3b211Smt1SDFtRG5NVDdYZ1dTVWFMemJOTFZCU0JPV2k5SHMwUGdJbGRMSnN6NWJCVzQxWDFlOGlvMkZDY0gxQ3BHeFBkVERjb3d4aUVGSG1neXRLVERiSzNpVHFoTjczbHJ6SzJXb0FmR1d0LTd5T1NnVHljU1NQdHk3elIxcTRpeVhpckMzZEE?oc=5",
-      "title": "إيجلز فيرت للأسمدة تستهدف إطلاق منصة فاليو آند باستثمارات تتجاوز 20 مليون جنيه خلال 2027 - جريدة المال",
-      "date": "2026-11-18",
-      "date_basis": "rss",
-      "publisher_url": "https://almalnews.com",
-      "source": "جريدة المال",
-      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
-      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
-      "type": "سوق",
-      "tag": "رصد صحفي",
-      "fingerprint": "7d0452186d510bc2e7cf0d518b30d55083c9b4ea6f158baea0c5099994d4bb2a",
-      "first_seen": "2026-12-07T16:09:04+00:00",
-      "last_changed": "2026-12-07T16:09:04+00:00",
-      "terms": {}
-    },
-    {
       "id": "45b6f19f30c4bde94480e5b00047ea02705bb0d681dc53f94b29d13f49c4e99b",
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPQjhoT0ZvU1VEZTZhXzlPT294WWlCY0lJUzNLWGtzVWpQakxNV2ROR2k3NEs1d2VGOVFveTE1cHAxMm9MRjBkWU9HeGcxMm9NWXFKcUlERlloLTZsSXVlX21ZZVJXTmxsdFAtXzROTVhFZFNHRTBhamxyZ05PU21qVGpEUEFRTUUxaXVNalQwcEd5M2h2SElXNDlwWXluVnluaGxjTUV4dnNqOTlxZ0FsZHdwdG81S29UZkV4Y0hzZW1IZmN3YXZoNkVFWmZzcUFPMUJqTUNVUDRobVdFRUgwTUlEVTBXZ3lZay1WMHlKeU9hd1RsWTFDbEUxNXU4YzVZaG1rSU9wSmV6dUlYWHFTUUE1THVRMGxfTUNIaFFZYUdxaVE0NEV2c2V2Sm1yNE5ST1BmSHAzb3ZTS3Zkd05BSl82Szh6QQ?oc=5",
       "title": "إي اف چي هيرميس تعلن إتمام إصدار سندات توريق بقيمة 301 مليون جنيه لصالح كليڤر للتمويل الاستهلاكي (Klivvr) - 25H",
@@ -571,23 +552,6 @@
       "type": "سوق",
       "tag": "رصد صحفي",
       "fingerprint": "ff0d53d5077b937b1fabe440829de7d55bc34324a0f727b2420e9c8e329f5dae",
-      "first_seen": "2026-12-07T15:46:05+00:00",
-      "last_changed": "2026-12-07T15:46:05+00:00",
-      "terms": {}
-    },
-    {
-      "id": "92d4f097a0ad5b5f6c3e621ad4965ad1b2381adc8b2e548f26a1b8b084d85d21",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBkMktnS1BaSGdEbHhaWWhBZlRhTUZYQzZrSFVFMVdKVEhrTVpsUHVsaWRlZjdsLXhBOU83ajdua05sRjZ3?oc=5",
-      "title": "جونسون آند جونسون تستحوذ على Ollin Biosciences لتطوير علاجات العيون - https://capsulah.com/",
-      "date": "2026-11-17",
-      "date_basis": "rss",
-      "publisher_url": "https://capsulah.com",
-      "source": "https://capsulah.com/",
-      "company": "جلوبال كورب للتمويل الاستهلاكي والعقاري(اولين)",
-      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
-      "type": "سوق",
-      "tag": "رصد صحفي",
-      "fingerprint": "92d4f097a0ad5b5f6c3e621ad4965ad1b2381adc8b2e548f26a1b8b084d85d21",
       "first_seen": "2026-12-07T15:46:05+00:00",
       "last_changed": "2026-12-07T15:46:05+00:00",
       "terms": {}
@@ -675,9 +639,7 @@
       "fingerprint": "b3fdd38db8f6d32081298c8498d111a0af0cc18e6232788c74cac8b580e15206",
       "first_seen": "2026-12-07T14:30:35+00:00",
       "last_changed": "2026-12-07T14:30:35+00:00",
-      "terms": {
-        "مدة التقسيط": "تمويل\" تصدر سندات بقيمة 1.5 مليار جنيه لأجل 13 شهرًا"
-      }
+      "terms": {}
     },
     {
       "id": "5db0f2bb8708ec5a34752700255d656eb43e8607e073516216bd8ac58180c9ef",
@@ -813,9 +775,7 @@
       "fingerprint": "813ed4267def0fd9fb396b293e99665d292ba439e78a3a9e4438bef91ea7adab",
       "first_seen": "2026-12-07T15:46:05+00:00",
       "last_changed": "2026-12-07T15:46:05+00:00",
-      "terms": {
-        "مدة التقسيط": "سداد تصل لـ 10 سنوات"
-      }
+      "terms": {}
     },
     {
       "id": "8005e0b1c743c006345d4e0e13e16c21d8c6c2cbab76492c21e216508baa3ba5",

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T19:55:26+00:00",
+  "checked_at": "2026-12-07T20:16:36+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -21,7 +21,8 @@
       "ok": false,
       "url": "https://www.souhoola.com/",
       "name": "Souhoola",
-      "error": "HTTPError"
+      "error": "ValueError",
+      "http_status": null
     },
     "Aman": {
       "ok": true,
@@ -48,10 +49,12 @@
       "method": "html"
     },
     "Fawry (group)": {
-      "ok": false,
-      "url": "https://www.fawry.com/ar/about-2/news/",
+      "ok": true,
+      "count": 13,
+      "url": "https://www.fawry.com/investor-relations/press-releases/",
       "name": "Fawry (group)",
-      "error": "HTTPError"
+      "page_monitored": true,
+      "method": "html"
     },
     "Drive": {
       "ok": true,
@@ -65,7 +68,8 @@
       "ok": false,
       "url": "https://seven.eg/",
       "name": "Seven",
-      "error": "TimeoutError"
+      "error": "TimeoutError",
+      "http_status": null
     },
     "Premium Card": {
       "ok": true,
@@ -111,7 +115,8 @@
       "ok": false,
       "url": "https://souhoola.com/faq",
       "name": "Souhoola - offers FAQ",
-      "error": "HTTPError"
+      "error": "ValueError",
+      "http_status": null
     },
     "Seven - Beltone": {
       "ok": true,
@@ -141,13 +146,16 @@
       "ok": false,
       "url": "https://advaeg.com/",
       "name": "ADVA",
-      "error": "Error"
+      "error": "Error",
+      "http_status": null
     },
     "2B - Souhoola offer": {
-      "ok": false,
+      "ok": true,
+      "count": 1,
       "url": "https://2b.com.eg/en/souhoola-2b-offer23",
       "name": "2B - Souhoola offer",
-      "error": "HTTPError"
+      "page_monitored": true,
+      "method": "html"
     },
     "One Finance - news": {
       "ok": false,
@@ -169,7 +177,8 @@
       "ok": false,
       "url": "https://forsaegypt.com/en/offers",
       "name": "Forsa - offers",
-      "error": "Error"
+      "error": "ValueError",
+      "http_status": null
     },
     "Valu - EFG announcements": {
       "ok": true,
@@ -184,7 +193,7 @@
     "Contact": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
     "Aman": "98d18ad0ee4e1d8c6332d068758f9123663c71d50d8eb3e32da1b1daa19ff19f",
     "Halan": "30920cd5d0fe8e121cb8a1bef6a3ecad22a46bf43f8c553c3198c33d14027865",
-    "Fawry (group)": "d1058c15854548f4d42b50f532eb9115f06e1f4bfbc0d45777f66e729347bc89",
+    "Fawry (group)": "f7ffd7a441e52e968845ab72d11d69ba8a04fefb876727706f0187b8bae4f9c2",
     "Drive": "8c685bcdec5773f86d09ad6f193367b5ffecb66ab3346b7ac913d42b13fbe044",
     "Klivvr": "9a4e064950688af2549d860e848def813464fa6b5e0cbb2e53cc448b4f5ac97c",
     "Seven - Beltone": "33a3e42150a0b587bf76249569a628450d484007e9adb5cfbe8b810c7cc5740a",
@@ -205,7 +214,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T19:55:26+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -220,7 +229,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T19:55:26+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -235,7 +244,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T19:55:26+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -250,7 +259,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T19:55:26+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -265,7 +274,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-07T19:55:26+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -280,16 +289,181 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-07T19:55:26+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
       "date": "2026-09-07",
       "date_basis": "publisher",
       "article_title": "تمويل وتقسيط مصاريف المدارس في مصر",
       "source_excerpt": "تُسدَّد مصاريف المدارس عادةً في مواعيد محددة، وقد يصعب على بعض الأسر دفع قيمتها كاملةً في وقت واحد. لذلك يتيح تمويل وتقسيط مصاريف المدارس في مصر توزيع التكلفة على أقساط شهرية، وفق ",
-      "terms": {
-        "مدة التقسيط": "سداد تتراوح بين 6 و12 شهرًا"
-      },
+      "terms": {},
       "enriched_fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9"
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2026/04/Fawry-Secures-Microinsurance-License-Expanding-Financial-Inclusion-Offerings-in-Egypt.pdf",
+      "title": "Fawry Secures Microinsurance License, Expanding Financial Inclusion Offerings in EgyptFawry Establishes “Fawry Holding for Financial Investments",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "2e2a0480cfe6014e4a6e149ccf3ddaec508b403b0737ef27f92ddc942049af4e",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2026/04/Fawry-MSME-Finance-Secures-EGP-250-Million-EBRD-Facility-to-Accelerate-Youth-Led-SME-Growth-in-Egypt.pdf",
+      "title": "Fawry MSME Finance Secures EGP 250 Million EBRD Facility to Accelerate Youth-Led SME Growth in Egypt",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "afaaa851972e73c90d6199910cab35badbf17d4940f76dbdaa47659362d00ec4",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2026/05/Fawry-PR-TPA-English-v1.pdf",
+      "title": "Fawry Obtains Third-Party Administrator (TPA) License in Egypt Through “Treemed TPA” to Launch Fawry Healthcare",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "7b006d94cf1df0380237099971437701175e5ebe44a58d1507b2443ea982085e",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2026/07/Fawry-PR-MSMEDA-loan.pdf",
+      "title": "As part of the Ministry of Finance’s initiative to support small and medium enterprises, Fawry Secures EGP 550 Million Financing Facility from MSMEDA",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "4dadc6fd750f9f217fe62e3141785c32754ee13e6d51da731624482a89278532",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2026/10/Fawry-PR-Factoring-v2.pdf",
+      "title": "Fawry secures FRA preliminary approval to expand into factoring, broadening its financial services offering to Enterprise clients",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "8501b91566727c3b7f111de7018042116a08c3e2c51f060673b78712eb216060",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2025/12/Fawry-Establishes-Fawry-Holding-for-Financial-Investments.pdf",
+      "title": "Fawry Establishes “Fawry Holding for Financial Investments”",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "35d50762310a8e8f87ebc7d03c4a561f1fd21272ffc56844b03f1d082b14fa09",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2025/12/Fawry-Secures-Islamic-Financing-License-from-the-Financial-Regulatory-Authority-FRA-through-Fawry-MSME-Finance.pdf",
+      "title": "Fawry Secures Islamic Financing License from the Financial Regulatory Authority (FRA) through Fawry MSME Finance",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "3131bb1bff0ce3bbf73b67d4645a94e0227e939288b62255668a3994ba7e1984",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2025/12/Fawry-MSME-Finance-Completes-First-Securitized-Bond-Issuance-Worth-EGP-497.5-Million-with-CI-Capital-as-Lead-Advisor.pdf",
+      "title": "Fawry MSME Finance Completes First Securitized Bond Issuance Worth EGP 497.5 Million, with CI Capital as Lead Advisor",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "dda40f9509b1ac3cef685fc27d7af728b0ced1e6b352184b9420c0171dc51249",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/pdfs/Fawry_Medical%20Insurance%20Launch_EN_17.10.24.pdf",
+      "title": "Fawry Launches “Sehetak Fawry” Medical Insurance Product After Issuing Over 700K Policies Since Inception",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "3bc0e624b261d358d7c1b6a5042a43c9e39cc6b65d8012caee7a8c1043e7051e",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2023/08/Fawry-PR-FRA-Approval-E-Final.pdf",
+      "title": "Fawry Microfinance Receives Preliminary Approval from FRA to Add SME Financing to its Portfolio",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "f3ea4eba975eaa3c668ced9153fad2bed43886b31183b60221f770cbf7e8f6d6",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2022/08/Fawry-PR-Microfinance-1BN-E-Final.pdf",
+      "title": "Fawry Microfinance Reaches EGP 1 Billion in Total Disbursals Since Inception",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "717f051a4a0c1e6c88a25ca820af54cab77178b3d68bb5333df60a8c78cdcab0",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2022/11/Fawry-PR-MF-APP-Final.pdf",
+      "title": "Fawry Microfinance Launches Tamweelak Fawry Mobile App",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "945bf8fe34e41483e53e6df44116ca7a2eb356e422d3ba02be8eac1ba7a1e64f",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/wp-content/uploads/2022/08/Fawry-PR-FCF-Eng-v5-HM-clean.pdf",
+      "title": "Fawry broadens its platform for consumer finance offerings to capture the growing opportunity on the financial services market",
+      "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "مستجدات الشركات",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "eca2ba294bd4d3d06fe80b4735fe25e16ff35c57698a1aa63032eef301faaf63",
+      "terms": {}
+    },
+    {
+      "url": "https://www.fawry.com/investor-relations/press-releases/",
+      "title": "Fawry (group) — رصد تغيير في محتوى التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Fawry (group)",
+      "type": "سوق",
+      "tag": "تغيير صفحة",
+      "first_seen": "2026-12-07T20:16:36+00:00",
+      "last_changed": "2026-12-07T20:16:36+00:00",
+      "fingerprint": "f7ffd7a441e52e968845ab72d11d69ba8a04fefb876727706f0187b8bae4f9c2"
     },
     {
       "url": "https://2b.com.eg/en/souhoola-2b-offer23",

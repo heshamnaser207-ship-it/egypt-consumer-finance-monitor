@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T19:54:58+00:00",
+  "checked_at": "2026-12-07T20:16:03+00:00",
   "sources": {
     "news": {
       "ok": true,
@@ -81,8 +81,7 @@
       "first_seen": "2026-12-07T14:18:14+00:00",
       "fingerprint": "71f01661e767190b3c6fc771b82b20be9fab85fef28eba709d5ea938cb50ade3",
       "last_changed": "2026-12-07T15:44:49+00:00",
-      "terms": {},
-      "enriched_fingerprint": "71f01661e767190b3c6fc771b82b20be9fab85fef28eba709d5ea938cb50ade3"
+      "terms": {}
     },
     {
       "url": "https://fra.gov.eg/wp-content/uploads/2026/09/alamiria_2026_2735-R.pdf",
@@ -344,8 +343,7 @@
       "last_changed": "2026-12-07T14:18:14+00:00",
       "date": "2026-02-19",
       "date_basis": "official_listing",
-      "terms": {},
-      "enriched_fingerprint": "140dbc3cfe464a7ef32b5248bc5035a201fd8b704b052243acdf4a681cf0a522"
+      "terms": {}
     },
     {
       "url": "https://fra.gov.eg/%d8%aa%d9%86%d8%a8%d9%8a%d9%87-%d8%a8%d8%ae%d8%b5%d9%88%d8%b5-%d9%85%d8%b2%d8%a7%d9%88%d9%84%d8%a9-%d9%86%d8%b4%d8%a7%d8%b7-%d8%a7%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa/",
