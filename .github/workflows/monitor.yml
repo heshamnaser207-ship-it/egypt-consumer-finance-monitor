@@ -1,4 +1,4 @@
-name: Daily consumer finance monitor
+name: Consumer finance monitor
 on:
   workflow_dispatch:
   push:
@@ -6,7 +6,7 @@ on:
     paths-ignore:
       - 'data/**'
   schedule:
-    - cron: '23 4 * * *'
+    - cron: '3-59/10 * * * *'
   pull_request:
     paths:
       - 'scripts/**'
@@ -88,8 +88,9 @@ jobs:
       - name: Mobile and desktop browser smoke test
         run: python scripts/browser_smoke.py
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: failure() || github.event_name == 'pull_request'
         with:
+          retention-days: 3
           name: browser-smoke-screenshots
           path: /tmp/ecfm-browser-*.png
           if-no-files-found: ignore
