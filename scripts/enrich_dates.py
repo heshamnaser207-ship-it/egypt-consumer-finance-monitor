@@ -10,19 +10,21 @@ from pypdf import PdfReader
 
 MONTHS="يناير فبراير مارس ابريل مايو يونيو يوليو اغسطس سبتمبر اكتوبر نوفمبر ديسمبر".split()
 EN="january february march april may june july august september october november december".split()
-def valid(y,m,d):
+def valid(y,m,d,allow_future=False):
     try:
         v=date(int(y),int(m),int(d))
-        return v.isoformat() if date(2000,1,1)<=v<=date.today() else ""
+        return v.isoformat() if date(2000,1,1)<=v and (allow_future or v<=date.today()) else ""
     except (ValueError,TypeError): return ""
-def parse(text):
+def parse(text,allow_future=False):
     t=str(text or "").lower().translate(str.maketrans("أإآ٠١٢٣٤٥٦٧٨٩","ااا0123456789"))
     t=re.sub(r"[\u064b-\u065f\u0670]", "", t)
     t=t.replace("،", ",").replace(" سنة ", " ")
     m=re.match(r"^\s*(20\d{2})-(\d{2})-(\d{2})(?:T|\s|$)",t,re.I)
-    if m:return valid(*m.groups())
+    if m:return valid(*m.groups(),allow_future=allow_future)
     m=re.fullmatch(r"\s*(20\d{2})\s*/\s*(\d{1,2})\s*/\s*(\d{1,2})\s*",t)
-    if m:return valid(*m.groups())
+    if m:return valid(*m.groups(),allow_future=allow_future)
+    m=re.fullmatch(r"\s*(\d{1,2})\s*[/.-]\s*(\d{1,2})\s*[/.-]\s*(20\d{2})\s*",t)
+    if m:return valid(m.group(3),m.group(2),m.group(1),allow_future=allow_future)
     names={n:i+1 for i,n in enumerate(MONTHS)}
     names.update({n:i+1 for i,n in enumerate(EN)})
     names.update({n[:3]:i+1 for i,n in enumerate(EN)})
@@ -31,7 +33,7 @@ def parse(text):
         m=re.search(pattern,t)
         if m:
             a,b,y=m.groups()
-            return valid(y,names[a if rev else b],b if rev else a)
+            return valid(y,names[a if rev else b],b if rev else a,allow_future=allow_future)
     return ""
 def metadata(soup):
     dates=[]
@@ -72,10 +74,10 @@ def terms(text):
     t=compact(text).translate(str.maketrans("٠١٢٣٤٥٦٧٨٩","0123456789"))
     out={}
     pats={
-      "مدة التقسيط":r"(?:(?:تقسيط|تمويل|سداد|اقساط|أقساط).{0,40}?(?:حتى|تصل إلى|لمدة)?\s*\d{1,3}\s*(?:شهرًا|شهراً|شهر|أشهر|اشهر|سنة|سنوات)|(?:up to\s*)?\d{1,3}\s*(?:monthly installments|months)(?=\b))",
+      "مدة التقسيط":r"(?:(?:تقسيط|تمويل|سداد|اقساط|أقساط).{0,40}?(?:حتى|تصل إلى|لمدة)?\s*\d{1,3}\s*(?:شهرًا|شهراً|شهر|أشهر|اشهر|سنة|سنوات)|(?:up to\s*|over\s*)?\d{1,3}\s*(?:monthly installments|months?)(?=\b))",
       "المقدم":r"(?:بدون مقدم|دون مقدم|0\s*%\s*(?:مقدم|down payment)|no down payment|\d{1,2}\s*%\s*(?:مقدم|down payment))",
       "الفائدة":r"(?:بدون فوائد|دون فوائد|0\s*%\s*(?:فوائد|interest)|zero interest|interest.free|(?:\d+(?:\.\d+)?)\s*%\s*(?:monthly interest|annual interest|فائدة|فوائد))",
-      "الرسوم":r"(?:بدون مصاريف(?: إدارية)?|دون مصاريف(?: إدارية)?|0\s*%\s*(?:مصاريف(?: إدارية)?|fees)|no (?:administrative |admin )?fees)",
+      "الرسوم":r"(?:بدون مصاريف(?: إدارية)?|دون مصاريف(?: إدارية)?|0\s*%\s*(?:مصاريف(?: إدارية)?|(?:admin(?:istrative)?\s+)?fees)|no (?:administrative |admin )?fees)",
       "الخصم / الكاش باك":r"(?:خصم|كاش باك|discount|cashback)\s*(?:يصل إلى|حتى|up to)?\s*\d{1,3}\s*[%٪]|(?:\d{1,3})\s*[%٪]\s*(?:خصم|كاش باك|discount|cashback)"
     }
     for label,p in pats.items():
@@ -84,7 +86,7 @@ def terms(text):
     # Explicit offer validity only; no assumptions based on publication.
     m=re.search(r"(?:offer is valid (?:on|until|through)|offer valid (?:on|until)|العرض (?:ساري|سار|صالح) (?:حتى|يوم)|ينتهي العرض (?:يوم|في))\s*([^.!؟\n]{3,75})",t,re.I)
     if m:
-        d=parse(m.group(1))
+        d=parse(m.group(1),allow_future=True)
         if d:out["valid_until"]=d
     return out
 def document_dates(raw):
@@ -116,7 +118,7 @@ def document_dates(raw):
     return out
 def enrich(item):
     tag=item.get("tag","")
-    if tag in ("رصد أولي","تغيير صفحة"):return item
+    if tag in ("رصد أولي","تغيير صفحة") or item.get("offer_id"):return item
     title=item.get("title","")
     item["terms"]={**item.get("terms",{}),**terms(title)}
     url=item.get("url","")
