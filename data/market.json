@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T09:38:53+00:00",
+  "checked_at": "2026-12-08T10:39:59+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -21,8 +21,8 @@
       "ok": false,
       "url": "https://www.souhoola.com/",
       "name": "Souhoola",
-      "error": "HTTPError",
-      "http_status": 403
+      "error": "ValueError",
+      "http_status": null
     },
     "Aman": {
       "ok": true,
@@ -49,11 +49,12 @@
       "method": "html"
     },
     "Fawry (group)": {
-      "ok": false,
+      "ok": true,
+      "count": 13,
       "url": "https://www.fawry.com/investor-relations/press-releases/",
       "name": "Fawry (group)",
-      "error": "HTTPError",
-      "http_status": 403
+      "page_monitored": true,
+      "method": "html"
     },
     "Drive": {
       "ok": true,
@@ -114,8 +115,8 @@
       "ok": false,
       "url": "https://souhoola.com/faq",
       "name": "Souhoola - offers FAQ",
-      "error": "HTTPError",
-      "http_status": 403
+      "error": "ValueError",
+      "http_status": null
     },
     "Seven - Beltone": {
       "ok": true,
@@ -149,11 +150,12 @@
       "http_status": null
     },
     "2B - Souhoola offer": {
-      "ok": false,
+      "ok": true,
+      "count": 1,
       "url": "https://2b.com.eg/en/souhoola-2b-offer23",
       "name": "2B - Souhoola offer",
-      "error": "HTTPError",
-      "http_status": 403
+      "page_monitored": true,
+      "method": "html"
     },
     "One Finance - news": {
       "ok": false,
@@ -213,7 +215,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-08T09:38:53+00:00",
+      "last_changed": "2026-12-08T10:39:59+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -228,7 +230,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-08T09:38:53+00:00",
+      "last_changed": "2026-12-08T10:39:59+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -243,7 +245,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-08T09:38:53+00:00",
+      "last_changed": "2026-12-08T10:39:59+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -258,7 +260,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-08T09:38:53+00:00",
+      "last_changed": "2026-12-08T10:39:59+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -273,7 +275,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-08T09:38:53+00:00",
+      "last_changed": "2026-12-08T10:39:59+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -288,7 +290,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-08T09:38:53+00:00",
+      "last_changed": "2026-12-08T10:39:59+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
       "date": "2026-09-07",
       "date_basis": "publisher",
@@ -315,17 +317,6 @@
       "first_seen": "2026-12-08T09:38:53+00:00",
       "last_changed": "2026-12-08T09:38:53+00:00",
       "fingerprint": "9fb9a1e3fca325b6b50885e86605373748d8efd2037cb8942177f9d06cdc107c"
-    },
-    {
-      "url": "https://forsaegypt.com/en/offers",
-      "title": "Forsa - offers — رصد تغيير في محتوى التمويل والعروض",
-      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
-      "source": "Forsa - offers",
-      "type": "سوق",
-      "tag": "تغيير صفحة",
-      "first_seen": "2026-12-08T09:38:53+00:00",
-      "last_changed": "2026-12-08T09:38:53+00:00",
-      "fingerprint": "f1b2f927411a342450282c0a83f3e1d3b8891a9ba5bd068b7371ceffd6c43aac"
     },
     {
       "url": "https://www.fawry.com/wp-content/uploads/2026/04/Fawry-Secures-Microinsurance-License-Expanding-Financial-Inclusion-Offerings-in-Egypt.pdf",
@@ -515,6 +506,17 @@
       "enriched_fingerprint": "0d57a3066f9e7c6fcabe8762bddd4e9935caef7c9491dadb6cdd4b71134fc66c"
     },
     {
+      "url": "https://forsaegypt.com/en/offers",
+      "title": "Forsa - offers — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "02382966c18b01149c3075e2f143a91be18e26ed1a4f5165e4fb553f7ec4fc22"
+    },
+    {
       "url": "https://contact.eg/en/media/15/sarwa-insurance-launches-the-first-title-insurance-policy-in-egypt",
       "title": "Sarwa Insurance Launches the First Title Insurance Policy in Egypt",
       "desc": "مادة مرصودة من موقع الشركة؛ راجع المصدر لمعرفة الشروط والتاريخ.",
@@ -558,7 +560,8 @@
       "date": "2023-12-14",
       "date_basis": "official_listing",
       "article_title": "أمان تخطط لإطلاق خدماتها في السعودية خلال 2024",
-      "terms": {}
+      "terms": {},
+      "enriched_fingerprint": "6dc6fe53472311ca5a2fe9fa85c3ec88d79ffeadbd92cd2bd1185cbac5135736"
     },
     {
       "url": "https://premiumcard.net/ar/",
@@ -917,17 +920,6 @@
       "first_seen": "2026-12-07T16:07:54+00:00",
       "last_changed": "2026-12-07T16:07:54+00:00",
       "fingerprint": "c87a50951b53d56c4a4d9355f93ea45d0a6a09d57b1569f0c1be72025a861092"
-    },
-    {
-      "url": "https://forsaegypt.com/en/offers",
-      "title": "Forsa - offers — أول رصد لصفحة التمويل والعروض",
-      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
-      "source": "Forsa - offers",
-      "type": "سوق",
-      "tag": "رصد أولي",
-      "first_seen": "2026-12-07T16:07:54+00:00",
-      "last_changed": "2026-12-07T16:07:54+00:00",
-      "fingerprint": "02382966c18b01149c3075e2f143a91be18e26ed1a4f5165e4fb553f7ec4fc22"
     },
     {
       "url": "https://www.efgholding.com/en/media/news/NissanxValu",
