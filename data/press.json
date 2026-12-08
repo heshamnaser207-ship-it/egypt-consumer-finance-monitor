@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T14:03:50+00:00",
+  "checked_at": "2026-12-08T15:08:52+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -89,7 +89,7 @@
       "name": "امان للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A3%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Aman+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "16": {
       "name": "اور للتمويل الاستهلاكي",
@@ -184,9 +184,8 @@
     "31": {
       "name": "جميل للتمويل (عبد اللطيف جميل للتمويل سابقا)( الشركه العالميه المتحده للتجاره (المباشر) سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%85%D9%8A%D9%84+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Jameel+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 1
     },
     "32": {
       "name": "بريميوم انترناشيونال لخدمات التمويل (بريميوم انترناشونال لخدمات الائتمان سابقا )",
@@ -298,6 +297,23 @@
       "fingerprint": "492733d9bb11d28b4ca86fe524a94bc4e8f5dc1fc3c6bb520bbdc622af273342",
       "first_seen": "2026-12-07T15:46:05+00:00",
       "last_changed": "2026-12-07T15:46:05+00:00",
+      "terms": {}
+    },
+    {
+      "id": "0e5903e70f0f43b7f7861296c739816843c66da538245ba22e1c515fb63bbf6d",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vLVlpV3g4SjF4QmZWcUZxRlYzUW4zTENlVzh2WFRKeXdTV3VLcmVrR3NQWUx5TDJEVGk3ZlFraldvSVR1LUprN2xpU3lDSmU0U3pR?oc=5",
+      "title": "أمان القابضة توحد خدمات نشاط التمويل الاستهلاكي تحت مظلة شركة أمان للتمويل الاستهلاكي - شبكة تواصل الإخبارية",
+      "date": "2026-12-04",
+      "date_basis": "rss",
+      "publisher_url": "https://twaslnews1.twaslnews.com",
+      "source": "شبكة تواصل الإخبارية",
+      "company": "امان للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "0e5903e70f0f43b7f7861296c739816843c66da538245ba22e1c515fb63bbf6d",
+      "first_seen": "2026-12-08T15:08:52+00:00",
+      "last_changed": "2026-12-08T15:08:52+00:00",
       "terms": {}
     },
     {
