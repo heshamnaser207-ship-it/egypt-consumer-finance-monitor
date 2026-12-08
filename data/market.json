@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T11:40:13+00:00",
+  "checked_at": "2026-12-08T12:47:06+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -175,7 +175,7 @@
     },
     "Forsa - offers": {
       "ok": true,
-      "count": 17,
+      "count": 18,
       "url": "https://forsaegypt.com/en/offers",
       "name": "Forsa - offers",
       "page_monitored": true,
@@ -203,7 +203,7 @@
     "2B - Souhoola offer": "8e929269165bdb093967a0450f7fe6ce33082573b2f3c23a9deafd72118c67b2",
     "Premium Card": "daa4df6d4379e868a5d7d911cba56b8fd6ffbd28ad151609f8d56643be9647fa",
     "Mogo": "76a285520f295da7a25ab8f4cc27d8d77706dc486562f26d74d15caae46b6e5b",
-    "Forsa - offers": "f1b2f927411a342450282c0a83f3e1d3b8891a9ba5bd068b7371ceffd6c43aac",
+    "Forsa - offers": "03a4b7a51ec2668d7ebe135e1f0669022c8d35b9884d470049ec7001a46be7cb",
     "Valu - EFG announcements": "7c6631469d5eab332c3f3d53ff449cc2aaa11e75a22b8c64e063fe9e3169b589"
   },
   "items": [
@@ -215,7 +215,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-08T11:40:13+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -230,7 +230,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-08T11:40:13+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -245,7 +245,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-08T11:40:13+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -260,7 +260,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-08T11:40:13+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -275,7 +275,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-08T11:40:13+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -290,7 +290,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-08T11:40:13+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
       "date": "2026-09-07",
       "date_basis": "publisher",
@@ -298,6 +298,207 @@
       "source_excerpt": "تُسدَّد مصاريف المدارس عادةً في مواعيد محددة، وقد يصعب على بعض الأسر دفع قيمتها كاملةً في وقت واحد. لذلك يتيح تمويل وتقسيط مصاريف المدارس في مصر توزيع التكلفة على أقساط شهرية، وفق ",
       "terms": {},
       "enriched_fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "625ada13e81c10afdab464a309bc464f853f405892661c7ca87ec09609ab104f",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-625ada13e81c10af",
+      "title": "عرض فرصة لدى Jovial Watch Egypt — Install up to 24 months 0% admin fees & 2% interest per month",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install up to 24 months",
+        "الرسوم": "0% admin fees",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "625ada13e81c10afdab464a309bc464f853f405892661c7ca87ec09609ab104f"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "ad03efe3ad416528349b4a048716ec427043cadfb3fb478e1941ff98b0cb3d3d",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-ad03efe3ad416528",
+      "title": "عرض فرصة لدى Tire & Tech By El Sayed Shehata — Install up to 12 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install up to 12 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "ad03efe3ad416528349b4a048716ec427043cadfb3fb478e1941ff98b0cb3d3d"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "b9eb1a97c943bf50e97b4574cb5cb5909bf76d93a88ee61a86902dc86422b5a2",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-b9eb1a97c943bf50",
+      "title": "عرض فرصة لدى Auto Power — Install up to 12 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install up to 12 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "b9eb1a97c943bf50e97b4574cb5cb5909bf76d93a88ee61a86902dc86422b5a2"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "c76f33a33fe8525d173a651b7a9e279a063affa61babc76e3684caa2288a1f55",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-c76f33a33fe8525d",
+      "title": "عرض فرصة لدى OUD Shop — Install up to 6 Months triple zero",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install up to 6 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "c76f33a33fe8525d173a651b7a9e279a063affa61babc76e3684caa2288a1f55"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "fe2c1f5fd16b6353f71719df52339ca7bfaaddabfaae6710ba315189a48ea15e",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-fe2c1f5fd16b6353",
+      "title": "عرض فرصة لدى Nasaq Home Store — Install up to 12 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install up to 12 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "fe2c1f5fd16b6353f71719df52339ca7bfaaddabfaae6710ba315189a48ea15e"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "86ef2ce78a1d2b44c3b7f416e3794bdca1e5ad427033205427e35d670c35cc2c",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-86ef2ce78a1d2b44",
+      "title": "عرض فرصة لدى Elryan Bike Store — Install up to 24 months 0% admin fees & 2% interest per month",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install up to 24 months",
+        "الرسوم": "0% admin fees",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "86ef2ce78a1d2b44c3b7f416e3794bdca1e5ad427033205427e35d670c35cc2c"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "82ce9dbb3893c4faa2f8cc601383afd89f53063b6782397c1bb31ce3ee082fe2",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-82ce9dbb3893c4fa",
+      "title": "عرض فرصة لدى Power Rangers Travel — Install up to 12 Months with 0% Interest",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install up to 12 Months",
+        "الفائدة": "0% Interest",
+        "valid_until": "2026-12-31"
+      },
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "82ce9dbb3893c4faa2f8cc601383afd89f53063b6782397c1bb31ce3ee082fe2"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "c7ec44aa49baca4485f265ec782526f2995616232403370475f708c6e1a4108e",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-c7ec44aa49baca44",
+      "title": "عرض فرصة لدى Power Rangers Travel — Install over 3 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install over 3 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "c7ec44aa49baca4485f265ec782526f2995616232403370475f708c6e1a4108e"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "37fc7bda75f4d82a4548da1470d7c19b5d1a41f651767484c4ebfdd37bf6c7a4",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-37fc7bda75f4d82a",
+      "title": "عرض فرصة لدى Games Spot — Install up to 6 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install up to 6 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "37fc7bda75f4d82a4548da1470d7c19b5d1a41f651767484c4ebfdd37bf6c7a4"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "1663d75c61f6c780f023b3af27ab2dd795f8bb031605744c9797926fcda27a52",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-1663d75c61f6c780",
+      "title": "عرض فرصة لدى Best Aqua — Install up to 6 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install up to 6 Months",
+        "valid_until": "2026-12-31",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "1663d75c61f6c780f023b3af27ab2dd795f8bb031605744c9797926fcda27a52"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "title": "Forsa - offers — رصد تغيير في محتوى التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "تغيير صفحة",
+      "first_seen": "2026-12-08T12:47:06+00:00",
+      "last_changed": "2026-12-08T12:47:06+00:00",
+      "fingerprint": "03a4b7a51ec2668d7ebe135e1f0669022c8d35b9884d470049ec7001a46be7cb"
     },
     {
       "url": "https://forsaegypt.com/en/offers",
