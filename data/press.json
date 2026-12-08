@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T12:48:04+00:00",
+  "checked_at": "2026-12-08T14:03:50+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -89,7 +89,7 @@
       "name": "امان للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A3%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Aman+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "16": {
       "name": "اور للتمويل الاستهلاكي",
@@ -204,7 +204,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 5
+      "count": 7
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -232,6 +232,23 @@
     }
   },
   "items": [
+    {
+      "id": "f36135f371c113e529c81bf16160cc0020959eedc8156d7fffa48c6b2f099dc3",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNZl9wZzk0NW02SXJkTEpmU3drZHU4Q3MyY1FXenNPeGZ1NFpZT0NXTU9aOHFDUjRDX0NrajB1a3BmVTJ6bFlJZWFDdW5DN1pqMnJCUGFJRF94dEY2dFdURzdSZ0Z0OGQ5M2pqelAySVFnVkVrQ3haSWtoYV83YVVGVFZwTHRIMGpRcGpfRlZiaUFTUzNZTDhvSmhfelcwY2RSMlkzdGtya1BiVXcxT2hSX0ZJTVFoU09TclB1NDU1SEttYzBIZnlOYVlVSUltUDRWNE54eS1uclNFblRoTXB1aTNuR1BINmNhMm81XzV0NXpnd3JLd2pqX29BT3hqV2lFZm95UUVZUEJEenBpbVdNUV94Y3VBWlc1YjJObU4wcGpKeFVFY2gwdEJ4ZlpiUGhfb0daa20wV3c0dGJlX0E?oc=5",
+      "title": "لجنة القيد توافق على قيد سندات بقيمة 1.75 مليار جنيه لـ«بلتون للأوراق المالية» و«يو للتمويل الاستهلاكي» - جريدة المال",
+      "date": "2026-12-08",
+      "date_basis": "rss",
+      "publisher_url": "https://almalnews.com",
+      "source": "جريدة المال",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "f36135f371c113e529c81bf16160cc0020959eedc8156d7fffa48c6b2f099dc3",
+      "first_seen": "2026-12-08T14:03:50+00:00",
+      "last_changed": "2026-12-08T14:03:50+00:00",
+      "terms": {}
+    },
     {
       "id": "7436f40533e946d6f33f54a0915bbd3a436ef47f5796610a8a764a30086861d0",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2ZVWFQ2V0Z5LURCem1GXzM0UnhVNWRIbEVzZXBkMUVhVU5TSmlQQUFndnNvbTh1eHVUX0hnOHZuMUFzRlhqRUZHTVk5Wkt4eWY2b2I5S3JRYTBITENzcWlZVFVWU0U4YnRmS1NKRFg1SnhIaUhJdUk3Y1lzVVhGTWpDSzBDZFBQeUJMYXNvdFVoZHZNelM0?oc=5",
