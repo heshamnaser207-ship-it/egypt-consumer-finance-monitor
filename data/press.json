@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T21:55:42+00:00",
+  "checked_at": "2026-12-09T23:12:00+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -41,7 +41,7 @@
       "name": "كليفر للتمويل الاستهلاكي KLIVVR FOR CONSUMER FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%83%D9%84%D9%8A%D9%81%D8%B1+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+KLIVVR+FOR+CONSUMER+FINANCE%22+OR+%22%D9%83%D9%84%D9%8A%D9%81%D8%B1%22+OR+%22Klivvr%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "8": {
       "name": "برافو للتمويل الاستهلاكي BRAVO FINANCE",
@@ -65,7 +65,7 @@
       "name": "جلوبال كونتكت للتمويل الاستهلاكي GLOBAL CONTACT FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+GLOBAL+CONTACT+FINANCE%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Contact+Financial%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "12": {
       "name": "بي تك للتمويل BTECH FINANCE SAE",
@@ -605,6 +605,23 @@
       "fingerprint": "ff0d53d5077b937b1fabe440829de7d55bc34324a0f727b2420e9c8e329f5dae",
       "first_seen": "2026-12-07T15:46:05+00:00",
       "last_changed": "2026-12-07T15:46:05+00:00",
+      "terms": {}
+    },
+    {
+      "id": "666aa19cccf747ccd4124ae2133bee48254352f09a739ccfcf8fc6865aed61b2",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQMFBoX0E5c0VZeUtxcFJrT2diVnROeTJNdVBRWWRMdXBPNXhYYlBhWk41enhJbGFnV2owNlZCZ2hYdUNiZlpTVi1GaDRmekZzUVdNQnJtdDBiaUE0MTU0cmQtMjdNU2ZlekRocFBfYUhyYXN1TEVsUHlwS1Rhb3ZpNi1qLTJRVmVjbW1Odk1lRjhEbmlkNENLX1RGN0w2U1dNdFZZSzRNVWpkcEE4QXV1M0lXTVpuaHZwZDEyb05NSy1QUUpZTlNTaXczQ0pjMkpEVkYzWmtFZ2s4eXpHSE1QQ1l2VGFkWklBU2pYd3lvZzNVNjV1QkhoVUVCa2VUTlQzaFZEZXBXWDE0SnhnTHMzMTRlRFdpdTdrZlI2VzVJUFJSRUREckVnSENWWGdCMUdkRTdWVEkxSlphWWptY1pacmxIOHphb3Y3c1NlOE5Wd1JxdF9zQkZiRkpGZmZOQndBc2l3RXVEb1FBcUFOaXlPclNnWGpVbXJCNWprX3dB?oc=5",
+      "title": "إي اف جي هيرميس تتم إصدار سندات توريق لصالح كليفر للتمويل الاستهلاكي - آراب فاينانس",
+      "date": "2026-11-17",
+      "date_basis": "rss",
+      "publisher_url": "https://www.arabfinance.com",
+      "source": "آراب فاينانس",
+      "company": "كليفر للتمويل الاستهلاكي KLIVVR FOR CONSUMER FINANCE",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "666aa19cccf747ccd4124ae2133bee48254352f09a739ccfcf8fc6865aed61b2",
+      "first_seen": "2026-12-09T23:12:00+00:00",
+      "last_changed": "2026-12-09T23:12:00+00:00",
       "terms": {}
     },
     {

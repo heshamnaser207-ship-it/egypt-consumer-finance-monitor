@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T21:54:46+00:00",
+  "checked_at": "2026-12-09T23:10:57+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -203,7 +203,7 @@
     "2B - Souhoola offer": "8e929269165bdb093967a0450f7fe6ce33082573b2f3c23a9deafd72118c67b2",
     "Premium Card": "daa4df6d4379e868a5d7d911cba56b8fd6ffbd28ad151609f8d56643be9647fa",
     "Mogo": "76a285520f295da7a25ab8f4cc27d8d77706dc486562f26d74d15caae46b6e5b",
-    "Forsa - offers": "ceddbd73908504e4b2a58fb07d473a1595e24f224bd2378d2d9aca944fe67ae1",
+    "Forsa - offers": "0e66628ba5eda9299d309491f0eec2a897d180df1a03f1f452f944cf6f64fdd6",
     "Valu - EFG announcements": "209d31dff27abff3d3855a6b879209e8ed67064538a4af0ffe16cc41831c9e78"
   },
   "items": [
@@ -215,7 +215,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-09T21:54:46+00:00",
+      "last_changed": "2026-12-09T23:10:57+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -230,7 +230,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-09T21:54:46+00:00",
+      "last_changed": "2026-12-09T23:10:57+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -245,7 +245,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-09T21:54:46+00:00",
+      "last_changed": "2026-12-09T23:10:57+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -260,7 +260,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-09T21:54:46+00:00",
+      "last_changed": "2026-12-09T23:10:57+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -275,7 +275,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-09T21:54:46+00:00",
+      "last_changed": "2026-12-09T23:10:57+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -290,7 +290,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-09T21:54:46+00:00",
+      "last_changed": "2026-12-09T23:10:57+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
       "date": "2026-09-07",
       "date_basis": "publisher",
@@ -298,6 +298,36 @@
       "source_excerpt": "تُسدَّد مصاريف المدارس عادةً في مواعيد محددة، وقد يصعب على بعض الأسر دفع قيمتها كاملةً في وقت واحد. لذلك يتيح تمويل وتقسيط مصاريف المدارس في مصر توزيع التكلفة على أقساط شهرية، وفق ",
       "terms": {},
       "enriched_fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "offer_id": "a682c2b0d61f84f075e8a2ace70ac4bee971ddeac3073e4faa694d4945fdff5a",
+      "archive_key": "https://forsaegypt.com/en/offers#offer-a682c2b0d61f84f0",
+      "title": "عرض فرصة لدى Raneen — Install up to 15 Months triple zero offer",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "عرض موثق",
+      "desc": "عرض منشور في قائمة عروض فرصة؛ تاريخ النشر غير معلن. تاريخ الانتهاء مستقل.",
+      "date": "",
+      "terms": {
+        "مدة التقسيط": "Install up to 15 Months",
+        "valid_until": "2026-12-12",
+        "المقدم": "Triple zero — راجع شروط العرض"
+      },
+      "first_seen": "2026-12-09T23:10:57+00:00",
+      "last_changed": "2026-12-09T23:10:57+00:00",
+      "fingerprint": "a682c2b0d61f84f075e8a2ace70ac4bee971ddeac3073e4faa694d4945fdff5a"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "title": "Forsa - offers — رصد تغيير في محتوى التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "تغيير صفحة",
+      "first_seen": "2026-12-09T23:10:57+00:00",
+      "last_changed": "2026-12-09T23:10:57+00:00",
+      "fingerprint": "0e66628ba5eda9299d309491f0eec2a897d180df1a03f1f452f944cf6f64fdd6"
     },
     {
       "url": "https://forsaegypt.com/en/offers",
