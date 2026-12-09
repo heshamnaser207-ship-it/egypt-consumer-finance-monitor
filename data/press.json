@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T01:58:33+00:00",
+  "checked_at": "2026-12-09T03:09:02+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -203,7 +203,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -319,11 +319,11 @@
     {
       "id": "3a441ce8792c9fd5952b43ee57ac102386780b4c2501c5c5b843f011017fd4f5",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZSEhRNElnSVJDRU52N0NIdW9UVzN2MjI5VkJ3UW0xX194WS0yQ3dtbS1lUEF3SERwbjVlVklvNG9WZ0pu?oc=5",
-      "title": "راية وفاليو خارج موجة الهبوط.. ماذا حدث لأسهم التكنولوجيا المالية بالبورصة؟ - https://www.youlyou.com/",
+      "title": "راية وفاليو خارج موجة الهبوط.. ماذا حدث لأسهم التكنولوجيا المالية بالبورصة؟ - youlyou.com",
       "date": "2026-11-28",
       "date_basis": "rss",
       "publisher_url": "https://www.youlyou.com",
-      "source": "https://www.youlyou.com/",
+      "source": "youlyou.com",
       "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
       "type": "سوق",
