@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T19:25:05+00:00",
+  "checked_at": "2026-12-14T20:54:35+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -22,9 +22,8 @@
     "4": {
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 1
     },
     "5": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -204,7 +203,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -235,11 +234,11 @@
     {
       "id": "f64f5973a4efde4d7055481b11f320f0802d4abe44c4c53328d229774d90b963",
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNdHNRNUFYSkt5M281YWh1VEdqMjE0LXdQUFVPWTlMeXBQVTB2UjJNZlhXZnRyeWJwSlFPQlRIY1Y0SW1Ga3luZG4wZHlnWmtTaHF5M09lSUprY215T0ZlRC1TS1lUczRYZW9qcDJiN054ejkxSnNFVkxwS09IbVZCZExORzlKMWFneklpdldZRU5JU0VGZGc5bnotSEl5aktqSHhkbGRpWGNjXzVxZVpSeTBuU21ZMHY0Vm9sdTNQcmdibjRBa2Y3NWFESV8za2wxTENPdzBIUHI0TmVTWkJmaTg0NW1Td2I3b3c4Rkw0SWhJR0txNDJQV2JZLWJnMG9pWUhhM29ydjhYUzduWjVJZHNrZE8ybTlnQjI3UVZ2OVo0M3MzNkxmZkl6aEh4NW5HTmhJVldzdTJ5U1FtTmhwRXEzQzlqdw?oc=5",
-      "title": "PayTabs Egypt تضيف خدمة الشراء الآن والدفع لاحقًا من Klivvr إلى بوابتها - أراجيك - Arageek",
+      "title": "PayTabs Egypt تضيف خدمة الشراء الآن والدفع لاحقًا من Klivvr إلى بوابتها - Arageek",
       "date": "2026-12-14",
       "date_basis": "rss",
       "publisher_url": "https://www.arageek.com",
-      "source": "أراجيك - Arageek",
+      "source": "Arageek",
       "company": "كليفر للتمويل الاستهلاكي KLIVVR FOR CONSUMER FINANCE",
       "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
       "type": "سوق",
