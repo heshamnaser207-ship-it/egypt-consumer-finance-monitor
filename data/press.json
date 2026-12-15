@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T12:30:34+00:00",
+  "checked_at": "2026-12-15T14:25:49+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -65,7 +65,7 @@
       "name": "جلوبال كونتكت للتمويل الاستهلاكي GLOBAL CONTACT FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+GLOBAL+CONTACT+FINANCE%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Contact+Financial%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "12": {
       "name": "بي تك للتمويل BTECH FINANCE SAE",
@@ -77,7 +77,7 @@
       "name": "معاك للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%85%D8%B9%D8%A7%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%85%D8%B9%D8%A7%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "14": {
       "name": "اوتو للتمويل الاستهلاكي",
@@ -203,7 +203,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -280,6 +280,23 @@
       "fingerprint": "6e6b758f8f3b41098042a415d211122a90234b0ffbe6c1b59d1ac72612ff034e",
       "first_seen": "2026-12-15T10:56:41+00:00",
       "last_changed": "2026-12-15T10:56:41+00:00",
+      "terms": {}
+    },
+    {
+      "id": "a22e2c4800b9ff3e9f1d5cc0952d2b3781a864b45ea8c352ffc3ea47b8777202",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQcnZNSVpzV2lQVjlKZ3MwUVVULUZlZ1R2Yi1mVF9UZUZmUWNSZXRrV3JNc2FnbjVLWGFuNlgxYmczM1VGSXQ2MGhJQ1ZYa0ZXUE11UFg3WkU0WTZnT0MxUXE1cUhTbVd5ZDdaNVhMdWs0UFR5MkJ6Y0duZmRSNXdXMVdQNHBEX0FSdWlIUTZPaDVOTXZqTHhCaFFXYTBZNUp4WUNKNm5EN0JBeHVvSnR4ZjhCZGx1SjdnQlZyNkhnbWFRNkJzMm5zVlFXU0xuZUlzdW9EZnVhUTZnM0dPem5VVWEzc1psbnJNQ1lYNUhQZzdKNUtORi0zT0w4TVFDYnhsX1pfeGlMR1pBcDJyd3MtVmp2R0hGRU83VEhjZVh6cVJWSnBRTjJmNGxEbUVLRnpPRmZSLXVOQWJqeXI4eGlTZU1BT1RiaVplTVFySXB5Zk1CbVU?oc=5",
+      "title": "الرقابة المالية تشطب قيد مسؤولة مكافحة غسل الأموال السابقة بشركة «معاك للتمويل» - أموال الغد",
+      "date": "2026-12-15",
+      "date_basis": "rss",
+      "publisher_url": "https://amwalalghad.com",
+      "source": "أموال الغد",
+      "company": "معاك للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "a22e2c4800b9ff3e9f1d5cc0952d2b3781a864b45ea8c352ffc3ea47b8777202",
+      "first_seen": "2026-12-15T14:25:49+00:00",
+      "last_changed": "2026-12-15T14:25:49+00:00",
       "terms": {}
     },
     {
@@ -639,6 +656,23 @@
       "fingerprint": "a3d87c9fee34b759c1354ac0993e8c51b573d22f321cfe96a5985fbca8b10d5e",
       "first_seen": "2026-12-07T16:09:04+00:00",
       "last_changed": "2026-12-07T16:09:04+00:00",
+      "terms": {}
+    },
+    {
+      "id": "50265f366c21bbd34754332f70a80b83037083df796f5d2cbcf0003c9e2f575d",
+      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQTk9OWnVsSkt6ZjJhTXpXMzdMR0xPUzBnWjRrbHVMZU5wUWN5eGJPUTBBSUpLS3gyb3cyTVN5VXFGVlhhVU43eVN4M0dCMWxQTUdjcXIyUER5Tk5zNkNDeldqUW1GbWt2d1VtMlJ4ejZOOFpacWxyUmJoM2xNVXlSVF9zV1hXUWlOY3FiZjJORGswaTQzMVROR0RMRElQLVVWWnhQRVZFYjVRQ3hwd25ocFRReUZ4TTJZME55Y0ppckczQzkxdjhKVjNTcGFHRXR3SUF3TUo3Z292enlyRk9vb0NKMk85UDJTUlhKZkdGNTVfNHFiUUFjRUoxWWUtZ00yVGFBYlhIckRuRFlSd0kwR2NzSXRoLVF4N05PZG9DdDA3bVZ3V3Z3RXdDM2dUclY4d2cxdlJNbFc3Snd5V3N2azZ3OHhUcGVCVEJBYXg4d01qUGxYQmpYSDRHZ0Uxd3IxaUx6N3BnOFYxTlNsM3lnaFdhZ2p3ZWZDbGNiQ1Z4X0VMaEJUWjMtOHBUaW90M0RjSGg4OFoycWtleFlOVlNmZmx4WjJteTFRUnhTWmhvb1d2dWp4dFE?oc=5",
+      "title": "«نيسان مصر» و«ڤاليو» تطلقان شراكة استراتيجية لتيسير امتلاك السيارات عبر منصة «Valu Shift» - جريدة المال",
+      "date": "2026-11-23",
+      "date_basis": "rss",
+      "publisher_url": "https://almalnews.com",
+      "source": "جريدة المال",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "50265f366c21bbd34754332f70a80b83037083df796f5d2cbcf0003c9e2f575d",
+      "first_seen": "2026-12-15T14:25:49+00:00",
+      "last_changed": "2026-12-15T14:25:49+00:00",
       "terms": {}
     },
     {
