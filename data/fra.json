@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T20:02:15+00:00",
+  "checked_at": "2026-12-16T20:43:10+00:00",
   "sources": {
     "news": {
       "ok": true,
@@ -7,9 +7,9 @@
       "url": "https://fra.gov.eg/news/"
     },
     "notices": {
-      "ok": true,
-      "count": 3,
-      "url": "https://fra.gov.eg/تعميمات-ومنشورات/"
+      "ok": false,
+      "url": "https://fra.gov.eg/تعميمات-ومنشورات/",
+      "error": "ConnectionError"
     },
     "legislation": {
       "ok": true,
