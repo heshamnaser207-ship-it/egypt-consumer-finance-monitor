@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T11:22:59+00:00",
+  "checked_at": "2026-12-16T12:06:48+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -16,8 +16,9 @@
     "3": {
       "name": "ملاذ للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%85%D9%84%D8%A7%D8%B0+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%85%D9%84%D8%A7%D8%B0+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "4": {
       "name": "تيلدا للتمويل الاستهلاكي",
@@ -58,15 +59,14 @@
     "10": {
       "name": "باي اند جو للتمويل الاستهلاكي (باي اند جو للتوكيلات التجاريه BUY AND GO سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A8%D8%A7%D9%8A+%D8%A7%D9%86%D8%AF+%D8%AC%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A8%D8%A7%D9%8A+%D8%A7%D9%86%D8%AF+%D8%AC%D9%88%22+OR+%22Buy+and+Go%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "11": {
       "name": "جلوبال كونتكت للتمويل الاستهلاكي GLOBAL CONTACT FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+GLOBAL+CONTACT+FINANCE%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Contact+Financial%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     "12": {
       "name": "بي تك للتمويل BTECH FINANCE SAE",
@@ -125,9 +125,8 @@
     "21": {
       "name": "كونتكت كريدي تك للتمويل الاستهلاكي CONTACT CREDITECH",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%83%D8%B1%D9%8A%D8%AF%D9%8A+%D8%AA%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+CONTACT+CREDITECH%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%83%D8%B1%D9%8A%D8%AF%D9%8A+%D8%AA%D9%83%22+OR+%22Contact+Creditech%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 1
     },
     "22": {
       "name": "ميد بنك للتمويل الاستهلاكي موجو (ميد بنك للتمويل الاستهلاكي ميد تقسيط سابقا)",
@@ -186,9 +185,8 @@
     "31": {
       "name": "جميل للتمويل (عبد اللطيف جميل للتمويل سابقا)( الشركه العالميه المتحده للتجاره (المباشر) سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%85%D9%8A%D9%84+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Jameel+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "32": {
       "name": "بريميوم انترناشيونال لخدمات التمويل (بريميوم انترناشونال لخدمات الائتمان سابقا )",
@@ -199,14 +197,15 @@
     "33": {
       "name": "رواج للتمويل الاستهلاكي ( رواج لتجاره السيارات سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%B1%D9%88%D8%A7%D8%AC+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%B1%D9%88%D8%A7%D8%AC+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Rawaj+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "34": {
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -217,8 +216,9 @@
     "36": {
       "name": "سكاي فاينانس للتمويل الاستهلاكي ( سكاي فاينانس لتقسيط السيارات سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%B3%D9%83%D8%A7%D9%8A+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%B3%D9%83%D8%A7%D9%8A+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3%22+OR+%22Sky+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "37": {
       "name": "بلتون للتمويل الاستهلاكي (سفن) بل كاش سابقا (بلتون لخدمات البيع بالتقسيط سابقا",
@@ -761,6 +761,23 @@
       "fingerprint": "50265f366c21bbd34754332f70a80b83037083df796f5d2cbcf0003c9e2f575d",
       "first_seen": "2026-12-15T14:25:49+00:00",
       "last_changed": "2026-12-15T14:25:49+00:00",
+      "terms": {}
+    },
+    {
+      "id": "e2beaf6237efbbd5717e74f04dea4be2e0ab6e4647649f48c30e2d6ca569af32",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45MHpjMnd0TGVObjYwRTdmYUNOU0JpRXNnaFdmNmF3Q3lnMTY1SXZVZzVCOVZFRndrTHVwc2E5S183YVBSd1F1V3QzUmR4NXI5VDE0dThB?oc=5",
+      "title": "«نيسان مصر» و«فاليو» تطلقان منصة رقمية لبيع السيارات بالتقسيط - جريدة البورصة",
+      "date": "2026-11-23",
+      "date_basis": "rss",
+      "publisher_url": "https://alborsaanews.com",
+      "source": "جريدة البورصة",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "e2beaf6237efbbd5717e74f04dea4be2e0ab6e4647649f48c30e2d6ca569af32",
+      "first_seen": "2026-12-16T12:06:48+00:00",
+      "last_changed": "2026-12-16T12:06:48+00:00",
       "terms": {}
     },
     {
