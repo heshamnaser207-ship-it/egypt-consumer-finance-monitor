@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T08:35:27+00:00",
+  "checked_at": "2026-12-16T09:35:06+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -65,7 +65,7 @@
       "name": "جلوبال كونتكت للتمويل الاستهلاكي GLOBAL CONTACT FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+GLOBAL+CONTACT+FINANCE%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Contact+Financial%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     "12": {
       "name": "بي تك للتمويل BTECH FINANCE SAE",
@@ -88,8 +88,9 @@
     "15": {
       "name": "امان للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A3%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Aman+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "16": {
       "name": "اور للتمويل الاستهلاكي",
@@ -167,7 +168,7 @@
       "name": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+%D8%BA%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D9%87%22+OR+%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Drive+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 1
+      "count": 3
     },
     "29": {
       "name": "حالا للتمويل الاستهلاكي",
@@ -202,8 +203,9 @@
     "34": {
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -246,6 +248,40 @@
       "fingerprint": "cd1644f17d05f58ab0038bb3d3481b5fb39f6949bebe99f3a2039a4bfccd46c0",
       "first_seen": "2026-12-16T08:35:27+00:00",
       "last_changed": "2026-12-16T08:35:27+00:00",
+      "terms": {}
+    },
+    {
+      "id": "a00f8202fd3a3bdaf93700f0dadc7d956c3fc7c23e789bd4276a5434f3c9e99e",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51cGFFNUxrdkk1b2Fsb0hEcy1ETmtOMXVySWs2RXlwOEhiVmYteVM4MFlTN3U3ckFlT0J6emp2ZjZrRWlCd3pv?oc=5",
+      "title": "«درايف للتمويل» تعلن صرف الكوبون من سنداتها ذات العائد الثابت - Pioneers Misr",
+      "date": "2026-12-16",
+      "date_basis": "rss",
+      "publisher_url": "https://pioneersmisr.com",
+      "source": "Pioneers Misr",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "a00f8202fd3a3bdaf93700f0dadc7d956c3fc7c23e789bd4276a5434f3c9e99e",
+      "first_seen": "2026-12-16T09:35:06+00:00",
+      "last_changed": "2026-12-16T09:35:06+00:00",
+      "terms": {}
+    },
+    {
+      "id": "568fad085d12a88a8313025fe4216299808eb75b36a99366b9d63bc61e616385",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0ZHRXYXVHRWc5UFRmZHZ0Q2dlVHdFZmNGNEIxbTFOUXYwRFFhdk9VVlgtbGJldDBsQ3poWGtsYVFFZFFmTGE1NXpMc3NFZHp5UnBB?oc=5",
+      "title": "شركة درايف للتمويل تحدد موعد صرف الكوبون رقم 55 لسنداتها بفائدة 13.5% - شبكة تواصل الإخبارية",
+      "date": "2026-12-16",
+      "date_basis": "rss",
+      "publisher_url": "https://twaslnews1.twaslnews.com",
+      "source": "شبكة تواصل الإخبارية",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "568fad085d12a88a8313025fe4216299808eb75b36a99366b9d63bc61e616385",
+      "first_seen": "2026-12-16T09:35:06+00:00",
+      "last_changed": "2026-12-16T09:35:06+00:00",
       "terms": {}
     },
     {
