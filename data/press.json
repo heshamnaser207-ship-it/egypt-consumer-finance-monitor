@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T10:28:15+00:00",
+  "checked_at": "2026-12-16T11:22:59+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -58,8 +58,9 @@
     "10": {
       "name": "باي اند جو للتمويل الاستهلاكي (باي اند جو للتوكيلات التجاريه BUY AND GO سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A8%D8%A7%D9%8A+%D8%A7%D9%86%D8%AF+%D8%AC%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A8%D8%A7%D9%8A+%D8%A7%D9%86%D8%AF+%D8%AC%D9%88%22+OR+%22Buy+and+Go%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "11": {
       "name": "جلوبال كونتكت للتمويل الاستهلاكي GLOBAL CONTACT FINANCE",
@@ -124,8 +125,9 @@
     "21": {
       "name": "كونتكت كريدي تك للتمويل الاستهلاكي CONTACT CREDITECH",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%83%D8%B1%D9%8A%D8%AF%D9%8A+%D8%AA%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+CONTACT+CREDITECH%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%83%D8%B1%D9%8A%D8%AF%D9%8A+%D8%AA%D9%83%22+OR+%22Contact+Creditech%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "22": {
       "name": "ميد بنك للتمويل الاستهلاكي موجو (ميد بنك للتمويل الاستهلاكي ميد تقسيط سابقا)",
@@ -184,8 +186,9 @@
     "31": {
       "name": "جميل للتمويل (عبد اللطيف جميل للتمويل سابقا)( الشركه العالميه المتحده للتجاره (المباشر) سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%85%D9%8A%D9%84+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Jameel+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "32": {
       "name": "بريميوم انترناشيونال لخدمات التمويل (بريميوم انترناشونال لخدمات الائتمان سابقا )",
@@ -203,7 +206,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -280,6 +283,23 @@
       "fingerprint": "568fad085d12a88a8313025fe4216299808eb75b36a99366b9d63bc61e616385",
       "first_seen": "2026-12-16T09:35:06+00:00",
       "last_changed": "2026-12-16T09:35:06+00:00",
+      "terms": {}
+    },
+    {
+      "id": "0ddccf2fb9f78526a460aad1dd7bded8b9d4ba2ce0d2fa71bbf8554377df4f42",
+      "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxNekFlWnNhS0hCZ0dlanF6a1hDX19rQlNSR3YtMWthM0dpcllOM3g2ek5MSnA5WXJ1RmNOa1p2eEVBYjdGZ0taYVprdTBsMjUyM0psZWpEeHRoNkljQ0pzMmI3Q0VtV2IxRy03YUswRXFBQWFGcTZCWTVHYU81YTV6V3hyRUpldmtfY3lBaGIzUWZfUENjalFCS0tpbl9QNmlzMUtScHhNX1Z2YzBJX2lfYnZBOWhfSFlrQ2lYWE93OXBEOV9YMEhsV1djNzJBWW0wTjdMQmktbG5hcjlxMXpuVjExUkJoeEtWQ1RhWW1YQWRTS2pULUktVGFnR3hwNUw2T19sYTZ4SzBYWWVMUmNTMnZkWGg3a0xJT0RBdTNBZ2RvRkdKNG1JZ0xFTFNXcUV2OG55MHhnZU9kcTRmRXFqbG51U0NxYlNjMTB4eG82NGZIdDZ6Yk93Tk9sUzVudFRiNFNGVFFyc2tpWUlmM1hWeF9EaXpPbW1nM2phNzhUaGQxektjam1SeElsM0JOY3R5RExsNTI5QXZrbW1ad0hRcFFFTGZMRDNjMjNzYURsXzRxVHZFRkNkSVRyMlQ5MldWeFRMdzVIc1R5SlVWSTBTRTBXbS15b0UydjU5M3Vic2J5TFV2MDNsSTlhMl9xUjdFSDFUenVHbmxTN25JZTJpeElkbWoxWXkwdFdtVGc0a0trWFZHdkhnUlFyVGhuQ0psZzZVQ2J3aEVrTXMyNm1vOXNoUlNZRnZhSFNYV0NHTWR4ai1DSkZQY2VB?oc=5",
+      "title": "«درايف للتمويل» تحدد 31 ديسمبر لصرف الكوبون رقم 55 لسنداتها بعائد 13.5% | أموال الغد - اخبارك نت",
+      "date": "2026-12-16",
+      "date_basis": "rss",
+      "publisher_url": "https://www.akhbarak.net",
+      "source": "اخبارك نت",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "0ddccf2fb9f78526a460aad1dd7bded8b9d4ba2ce0d2fa71bbf8554377df4f42",
+      "first_seen": "2026-12-16T11:22:59+00:00",
+      "last_changed": "2026-12-16T11:22:59+00:00",
       "terms": {}
     },
     {
