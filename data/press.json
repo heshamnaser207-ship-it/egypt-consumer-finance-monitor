@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T16:52:44+00:00",
+  "checked_at": "2026-12-16T17:25:43+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -314,6 +314,23 @@
       "fingerprint": "0772bb33f95f9a33ade7e245c8892b230e77e03311e6d09b51b9e3e04d11f7a0",
       "first_seen": "2026-12-16T13:57:03+00:00",
       "last_changed": "2026-12-16T13:57:03+00:00",
+      "terms": {}
+    },
+    {
+      "id": "687da8a75e857a6c34ad57c9aade4aeb895eeb8d0114829dfa91c1f83467eca2",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sQ2ZGUDUybGkwVVNHYXlNcUdaVTFtN1NpY1l5dDBOejRXTDBmN0RIekthVFJyQlZud093dlNhZlJveFVnaDd1MXhVT0NtSk0tT2szVFJ3?oc=5",
+      "title": "«فاليو» تتم الإصدار الـ24 من سندات التوريق بقيمة 274.4 مليون جنيه - جريدة البورصة",
+      "date": "2026-12-16",
+      "date_basis": "rss",
+      "publisher_url": "https://alborsaanews.com",
+      "source": "جريدة البورصة",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "687da8a75e857a6c34ad57c9aade4aeb895eeb8d0114829dfa91c1f83467eca2",
+      "first_seen": "2026-12-16T17:25:43+00:00",
+      "last_changed": "2026-12-16T17:25:43+00:00",
       "terms": {}
     },
     {
