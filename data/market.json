@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T11:41:19+00:00",
+  "checked_at": "2026-12-17T12:18:24+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -21,8 +21,8 @@
       "ok": false,
       "url": "https://www.souhoola.com/",
       "name": "Souhoola",
-      "error": "ValueError",
-      "http_status": null
+      "error": "HTTPError",
+      "http_status": 403
     },
     "Aman": {
       "ok": true,
@@ -49,12 +49,11 @@
       "method": "html"
     },
     "Fawry (group)": {
-      "ok": true,
-      "count": 13,
+      "ok": false,
       "url": "https://www.fawry.com/investor-relations/press-releases/",
       "name": "Fawry (group)",
-      "page_monitored": true,
-      "method": "html"
+      "error": "HTTPError",
+      "http_status": 403
     },
     "Drive": {
       "ok": true,
@@ -115,16 +114,15 @@
       "ok": false,
       "url": "https://souhoola.com/faq",
       "name": "Souhoola - offers FAQ",
-      "error": "ValueError",
-      "http_status": null
+      "error": "HTTPError",
+      "http_status": 403
     },
     "Seven - Beltone": {
-      "ok": true,
-      "count": 0,
+      "ok": false,
       "url": "https://www.beltoneholding.com/en/business-line/consumer-finance-seven",
       "name": "Seven - Beltone",
-      "page_monitored": true,
-      "method": "html"
+      "error": "TimeoutError",
+      "http_status": null
     },
     "Lime": {
       "ok": true,
@@ -150,12 +148,11 @@
       "http_status": null
     },
     "2B - Souhoola offer": {
-      "ok": true,
-      "count": 1,
+      "ok": false,
       "url": "https://2b.com.eg/en/souhoola-2b-offer23",
       "name": "2B - Souhoola offer",
-      "page_monitored": true,
-      "method": "html"
+      "error": "HTTPError",
+      "http_status": 403
     },
     "One Finance - news": {
       "ok": false,
@@ -215,7 +212,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-17T11:41:19+00:00",
+      "last_changed": "2026-12-17T12:18:24+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -230,7 +227,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-17T11:41:19+00:00",
+      "last_changed": "2026-12-17T12:18:24+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -245,7 +242,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-17T11:41:19+00:00",
+      "last_changed": "2026-12-17T12:18:24+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -260,7 +257,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-17T11:41:19+00:00",
+      "last_changed": "2026-12-17T12:18:24+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -275,7 +272,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-17T11:41:19+00:00",
+      "last_changed": "2026-12-17T12:18:24+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -290,7 +287,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-17T11:41:19+00:00",
+      "last_changed": "2026-12-17T12:18:24+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
       "date": "2026-09-07",
       "date_basis": "publisher",
@@ -298,17 +295,6 @@
       "source_excerpt": "تُسدَّد مصاريف المدارس عادةً في مواعيد محددة، وقد يصعب على بعض الأسر دفع قيمتها كاملةً في وقت واحد. لذلك يتيح تمويل وتقسيط مصاريف المدارس في مصر توزيع التكلفة على أقساط شهرية، وفق ",
       "terms": {},
       "enriched_fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9"
-    },
-    {
-      "url": "https://www.efgholding.com/en/media/news",
-      "title": "Valu - EFG announcements — رصد تغيير في محتوى التمويل والعروض",
-      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
-      "source": "Valu - EFG announcements",
-      "type": "سوق",
-      "tag": "تغيير صفحة",
-      "first_seen": "2026-12-17T11:41:19+00:00",
-      "last_changed": "2026-12-17T11:41:19+00:00",
-      "fingerprint": "93db642b48f6d1be8959ccb38fe125802af889c2b169129ff4986b333ae86d0a"
     },
     {
       "url": "https://forsaegypt.com/en/offers",
@@ -1241,17 +1227,6 @@
       "enriched_fingerprint": "0d57a3066f9e7c6fcabe8762bddd4e9935caef7c9491dadb6cdd4b71134fc66c"
     },
     {
-      "url": "https://forsaegypt.com/en/offers",
-      "title": "Forsa - offers — أول رصد لصفحة التمويل والعروض",
-      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
-      "source": "Forsa - offers",
-      "type": "سوق",
-      "tag": "رصد أولي",
-      "first_seen": "2026-12-07T16:07:54+00:00",
-      "last_changed": "2026-12-07T16:07:54+00:00",
-      "fingerprint": "02382966c18b01149c3075e2f143a91be18e26ed1a4f5165e4fb553f7ec4fc22"
-    },
-    {
       "url": "https://www.efgholding.com/en/media/news",
       "title": "Valu - EFG announcements — أول رصد لصفحة التمويل والعروض",
       "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
@@ -1261,6 +1236,17 @@
       "first_seen": "2026-12-07T16:07:54+00:00",
       "last_changed": "2026-12-07T16:07:54+00:00",
       "fingerprint": "7c6631469d5eab332c3f3d53ff449cc2aaa11e75a22b8c64e063fe9e3169b589"
+    },
+    {
+      "url": "https://forsaegypt.com/en/offers",
+      "title": "Forsa - offers — أول رصد لصفحة التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Forsa - offers",
+      "type": "سوق",
+      "tag": "رصد أولي",
+      "first_seen": "2026-12-07T16:07:54+00:00",
+      "last_changed": "2026-12-07T16:07:54+00:00",
+      "fingerprint": "02382966c18b01149c3075e2f143a91be18e26ed1a4f5165e4fb553f7ec4fc22"
     },
     {
       "url": "https://contact.eg/en/media/15/sarwa-insurance-launches-the-first-title-insurance-policy-in-egypt",
