@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-17T20:21:56+00:00",
+  "checked_at": "2026-12-17T21:00:52+00:00",
   "sources": {
     "news": {
-      "ok": false,
-      "url": "https://fra.gov.eg/news/",
-      "error": "ConnectionError"
+      "ok": true,
+      "count": 0,
+      "url": "https://fra.gov.eg/news/"
     },
     "notices": {
       "ok": true,
@@ -12,14 +12,14 @@
       "url": "https://fra.gov.eg/تعميمات-ومنشورات/"
     },
     "legislation": {
-      "ok": false,
-      "url": "https://fra.gov.eg/تشريعات-أنشطة-التمويلي-غير-المصرفي-2/?description_search=&filtered_type=all&filtered_year=all&taxonomy_filter=%25d8%25aa%25d8%25b4%25d8%25b1%25d9%258a%25d8%25b9%25d8%25a7%25d8%25aa-%25d8%25a7%25d9%2584%25d8%25aa%25d9%2585%25d9%2588%25d9%258a%25d9%2584-%25d8%25a7%25d9%2584%25d8%25a7%25d8%25b3%25d8%25aa%25d9%2587%25d9%2584%25d8%25a7%25d9%2583%25d9%258a",
-      "error": "ConnectionError"
+      "ok": true,
+      "count": 13,
+      "url": "https://fra.gov.eg/تشريعات-أنشطة-التمويلي-غير-المصرفي-2/?description_search=&filtered_type=all&filtered_year=all&taxonomy_filter=%25d8%25aa%25d8%25b4%25d8%25b1%25d9%258a%25d8%25b9%25d8%25a7%25d8%25aa-%25d8%25a7%25d9%2584%25d8%25aa%25d9%2585%25d9%2588%25d9%258a%25d9%2584-%25d8%25a7%25d9%2584%25d8%25a7%25d8%25b3%25d8%25aa%25d9%2587%25d9%2584%25d8%25a7%25d9%2583%25d9%258a"
     },
     "licenses": {
-      "ok": false,
-      "url": "https://fra.gov.eg/قرارات-سجلات-التمويل/",
-      "error": "ConnectionError"
+      "ok": true,
+      "count": 10,
+      "url": "https://fra.gov.eg/قرارات-سجلات-التمويل/"
     }
   },
   "items": [
@@ -353,7 +353,8 @@
       "last_changed": "2026-12-07T14:18:14+00:00",
       "date": "2026-09-05",
       "date_basis": "official_listing",
-      "terms": {}
+      "terms": {},
+      "enriched_fingerprint": "9ede3cd2bb4499ddd0dd37266c41ade95d5c5c19dd7b49fcd723dd6cd86f211a"
     },
     {
       "url": "https://fra.gov.eg/%d8%a7%d9%84%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d8%a6%d9%8a%d8%a9-%d9%84%d8%a3%d8%b9%d8%b6%d8%a7%d8%a1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84/",
