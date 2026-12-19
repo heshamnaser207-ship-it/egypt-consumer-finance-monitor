@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T16:04:54+00:00",
+  "checked_at": "2026-12-19T16:45:21+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -101,7 +101,7 @@
       "name": "الكان فاينانس للخدمات الماليه ALKAN FINANCE FOR FINANCIAL SERVICES",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%84%D9%83%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3+%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+ALKAN+FINANCE+FOR+FINANCIAL+SERVICES%22+OR+%22%D8%A7%D9%84%D9%83%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3%22+OR+%22Alkan+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "18": {
       "name": "خزنه للتمويل الاستهلاكي ( فاروس للتمويل الاستهلاكي سابقا)",
@@ -1268,6 +1268,23 @@
       "fingerprint": "5db0f2bb8708ec5a34752700255d656eb43e8607e073516216bd8ac58180c9ef",
       "first_seen": "2026-12-07T14:30:35+00:00",
       "last_changed": "2026-12-07T14:30:35+00:00",
+      "terms": {}
+    },
+    {
+      "id": "1cbbd4c85c23144678857aaa1e24291324e8a5cd3bbe2c1472b1a6154f7a7cba",
+      "url": "https://news.google.com/rss/articles/CBMiwAdBVV95cUxNQkVQanBlT0ZkX01qemFxRVhDVEloODFEMVBaZmsxejNOTjM3NkFLV3ZRMFVqSS1iNHlaTkd3U0JzRFpGNVhQS1ptTGJRTkxyRVV5MTVXa0IzMWJlYTVvOGI3cEI1eG1mY2dhRWszTF9ZSVBwODl2ZG81NGVGMXotUDlzSDlSUWVxUEFqdE94MGhVc2lOd0N6dFJnbmI5QWVWbnBaUnZ2b0xHTEJTTE96M0ZBS1hPSDJzQUpQWF9JN3phTEV1Q01vc1M4dmd6RE9VR1ctSHp4ZkxJbk1zR2tUWkF6NEZ1cThfUHV5T2FjWTAxZjNvNldIQzhTeHc3cmc4NFNaYmpaNjFXZHVpaml5SGVkTVFkc3lsZ1BYRTlMb2xqQjVBVExKeVpRWU9ESk9kWmhUdmZNbTBFd2Rka0pXUnZaZVI2Q3FHUkZPNTd4cUo0UUplbEJqclhrMHRSLVRuMWdfODJXUnkwYXVIZFN4a0UzZW1JS3R5MjVab1BtN1NfZlk1eVpxMmpvQ0pOTWdhN25JZHpVbE1nY3hzYnFyQzc1YUhaVzlWTkhGelM5V3FMZ3VmQmExT0JBZDBmdGVUNkllYy1XbE52ZS1FbjhMLVBXVDR6cTFSZ0dzR0FzN0N5cDBORzN4WDc2NnpiM2REZUF5MnRycktUYm1FOU85dk5mUHBnUjVCaW9KNGNncXNTbFNNc0JMTG9CRXFVdEV0OHFtLXU0Zi1PeUxoZTR6Ny1KaHFtNzU3NElweUl5T0R3T3BZZ2psVHV0SFdGQTIzRjlUekx1ZDBlRzZuN1owTjZILV9ZcFJnT3RIU3lEM2RERXFqZEZLWDhZWU5vOV95RDZBT1l3Ym5Ya2NZZW9zLTF2U3llcy0zTDdRdTdkRmdQdm9wSWhQaWRpemNpekVzb1pQcS1DNXoyUUxaOXBNVUVLekVRaTZ2WEV6Y0huSlB6Nlc1a1ZSMHVOeXZNcUdhMUhfaHd5ZmtFS085WnF2SWY2UXZfU0NTQ0VKcTJfWS1XOUxtaVR1YWtlMmZOVFFIODFuMjRtNlFUaEhWNXcxNTJQaTM4Yzk3cndEeVFSc1J2NzhvME5zS3hyZTdzVDg5Q1ppWVlENTdKYkZqUFNQRWlHQUtjajNfYW9aV0owaWZOcklZX3k5Y2FScFVKUGlFSWFTdTk1Tk1aTV9YMVZkOWFvbE9jb1RPMGs4UWsyMWRJREZNTWVqQnJkSU0wYzRyS19SV3dMd1laVXdGWHYweTRsZlRFVmprZUFaS2hUbTE?oc=5",
+      "title": "العنوان :صكوك الكان فاينانس صكوك الاصدار الاول فبراير 2030 (EGKALSK01CV) يعلن عن توزيع كوبون السند رقم (16)المصدر : صكوك الكان فاينانس صكوك الاصد - مباشر",
+      "date": "2026-07-13",
+      "date_basis": "rss",
+      "publisher_url": "https://www.mubasher.info",
+      "source": "مباشر",
+      "company": "الكان فاينانس للخدمات الماليه ALKAN FINANCE FOR FINANCIAL SERVICES",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "1cbbd4c85c23144678857aaa1e24291324e8a5cd3bbe2c1472b1a6154f7a7cba",
+      "first_seen": "2026-12-19T16:45:21+00:00",
+      "last_changed": "2026-12-19T16:45:21+00:00",
       "terms": {}
     },
     {
