@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T07:36:50+00:00",
+  "checked_at": "2026-12-19T08:21:03+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -77,7 +77,7 @@
       "name": "معاك للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%85%D8%B9%D8%A7%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%85%D8%B9%D8%A7%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "14": {
       "name": "اوتو للتمويل الاستهلاكي",
@@ -203,7 +203,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -945,6 +945,23 @@
       "fingerprint": "cc06913624d79a47e10fe4a528a4be68e247fcd031c3fe18aa1629960668b6be",
       "first_seen": "2026-12-16T22:04:09+00:00",
       "last_changed": "2026-12-16T22:04:09+00:00",
+      "terms": {}
+    },
+    {
+      "id": "04930a75fe713fc50860a81882f84e3cbde95e9dc61df32740439be6219d76d4",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEoxRXlfcmkza0puZFJVN3dSVDBJaEw2dE5GVGdLSG1NVzRKRkFkZG5LN0NlWUtWV0VnU243eUlVVV9GOVAxeXV5RVViM1pKVEhVNTJ3bnpfRmRkN0FpX0s1THA0SWwwTEZadmNqUUFlNjlIZnFjNE92bGdjbnJ0X0tFVW04QkEtUXRfOEdXU1BJZkptc3ZCbUswTDNFN01QdkhaVzBnUQ?oc=5",
+      "title": "فاليو تطلق منصة Valu Shift لبيع السيارات وتمويل شرائها - بوابة الشروق",
+      "date": "2026-11-23",
+      "date_basis": "rss",
+      "publisher_url": "https://www.shorouknews.com",
+      "source": "بوابة الشروق",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "04930a75fe713fc50860a81882f84e3cbde95e9dc61df32740439be6219d76d4",
+      "first_seen": "2026-12-19T08:21:03+00:00",
+      "last_changed": "2026-12-19T08:21:03+00:00",
       "terms": {}
     },
     {
