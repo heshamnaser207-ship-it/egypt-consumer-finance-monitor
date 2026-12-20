@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T07:24:53+00:00",
+  "checked_at": "2026-12-20T08:12:57+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -204,7 +204,7 @@
     "Premium Card": "daa4df6d4379e868a5d7d911cba56b8fd6ffbd28ad151609f8d56643be9647fa",
     "Mogo": "76a285520f295da7a25ab8f4cc27d8d77706dc486562f26d74d15caae46b6e5b",
     "Forsa - offers": "c04b0926c63dfc3a818a3f559f93b5e0902a346c653e5d94ebe2da28b5a3d287",
-    "Valu - EFG announcements": "93db642b48f6d1be8959ccb38fe125802af889c2b169129ff4986b333ae86d0a"
+    "Valu - EFG announcements": "92a43647037cff12f947996af49d999be8225448844f1e8bb6f4baa02ea9ffe9"
   },
   "items": [
     {
@@ -215,7 +215,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-20T07:24:53+00:00",
+      "last_changed": "2026-12-20T08:12:57+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -230,7 +230,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-20T07:24:53+00:00",
+      "last_changed": "2026-12-20T08:12:57+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -245,7 +245,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-20T07:24:53+00:00",
+      "last_changed": "2026-12-20T08:12:57+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -260,7 +260,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-20T07:24:53+00:00",
+      "last_changed": "2026-12-20T08:12:57+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -275,7 +275,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-20T07:24:53+00:00",
+      "last_changed": "2026-12-20T08:12:57+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -290,7 +290,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-20T07:24:53+00:00",
+      "last_changed": "2026-12-20T08:12:57+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
       "date": "2026-09-07",
       "date_basis": "publisher",
@@ -298,6 +298,17 @@
       "source_excerpt": "تُسدَّد مصاريف المدارس عادةً في مواعيد محددة، وقد يصعب على بعض الأسر دفع قيمتها كاملةً في وقت واحد. لذلك يتيح تمويل وتقسيط مصاريف المدارس في مصر توزيع التكلفة على أقساط شهرية، وفق ",
       "terms": {},
       "enriched_fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9"
+    },
+    {
+      "url": "https://www.efgholding.com/en/media/news",
+      "title": "Valu - EFG announcements — رصد تغيير في محتوى التمويل والعروض",
+      "desc": "تم رصد محتوى ذي صلة بالتمويل. راجع الصفحة للتحقق من تفاصيل التغيير وشروط العرض. هذا رصد للصفحة وليس إعلاناً مؤكداً عن عرض جديد.",
+      "source": "Valu - EFG announcements",
+      "type": "سوق",
+      "tag": "تغيير صفحة",
+      "first_seen": "2026-12-20T08:12:57+00:00",
+      "last_changed": "2026-12-20T08:12:57+00:00",
+      "fingerprint": "92a43647037cff12f947996af49d999be8225448844f1e8bb6f4baa02ea9ffe9"
     },
     {
       "url": "https://forsaegypt.com/en/offers",
