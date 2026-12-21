@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T19:18:19+00:00",
+  "checked_at": "2026-12-21T20:00:39+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -173,7 +173,7 @@
       "name": "حالا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AD%D8%A7%D9%84%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AD%D8%A7%D9%84%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Halan%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "30": {
       "name": "بلنك للتمويل الاستهلاكي",
@@ -185,7 +185,7 @@
       "name": "جميل للتمويل (عبد اللطيف جميل للتمويل سابقا)( الشركه العالميه المتحده للتجاره (المباشر) سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%85%D9%8A%D9%84+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Jameel+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "32": {
       "name": "بريميوم انترناشيونال لخدمات التمويل (بريميوم انترناشونال لخدمات الائتمان سابقا )",
@@ -450,6 +450,23 @@
       "fingerprint": "2da91308946ce903a216d5f633ad77a729235320dce1511477908392761ad568",
       "first_seen": "2026-12-21T17:50:01+00:00",
       "last_changed": "2026-12-21T17:50:01+00:00",
+      "terms": {}
+    },
+    {
+      "id": "29a2ba232ece1783b26600b1fd559393623ee067e825f04394b2fede1d36e532",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB2RVU1VDQ5V19nSGxnTlZNYTB6UmVramZFdkdwTUJfSlZwZzJ4OWY2YzkyVDBnNnJiWnZnNE42cHlRMXQw?oc=5",
+      "title": "«جميل للتمويل» ترفع إصدارات سندات التوريق إلى 981 مليون جنيه خلال 2026 - بوابة التكنولوجيا المالية",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "جميل للتمويل (عبد اللطيف جميل للتمويل سابقا)( الشركه العالميه المتحده للتجاره (المباشر) سابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "29a2ba232ece1783b26600b1fd559393623ee067e825f04394b2fede1d36e532",
+      "first_seen": "2026-12-21T20:00:39+00:00",
+      "last_changed": "2026-12-21T20:00:39+00:00",
       "terms": {}
     },
     {
