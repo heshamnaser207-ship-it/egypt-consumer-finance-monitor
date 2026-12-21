@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T14:37:09+00:00",
+  "checked_at": "2026-12-21T15:28:55+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -348,6 +348,40 @@
       "fingerprint": "371db8eb225d0724a58a68d11ecb34d9029c5cb3d995f4515eec698ff44888a3",
       "first_seen": "2026-12-21T14:37:09+00:00",
       "last_changed": "2026-12-21T14:37:09+00:00",
+      "terms": {}
+    },
+    {
+      "id": "bfb79cd5a980abce950b978af789d3abef889b316191b925d15d9786c755dcee",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1adGxnYWpnOHdMVEI3OEQ3R29aX3drQUdacVl4TTdtemcydlFGQ2NmVWJibDV3SlJETVlHUVNmUHMzaUxDLUVYUUxn?oc=5",
+      "title": "«بنك القاهرة» و«تيلدا» يطلقان خدمة «تيلدا باي» للدفع بهواتف أندرويد دون إنترنت أو بطاقة - بوابة التكنولوجيا المالية",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://www.fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "bfb79cd5a980abce950b978af789d3abef889b316191b925d15d9786c755dcee",
+      "first_seen": "2026-12-21T15:28:55+00:00",
+      "last_changed": "2026-12-21T15:28:55+00:00",
+      "terms": {}
+    },
+    {
+      "id": "b58a8ebaecb2f9774c0718b05007eff93da12b04b1396451fa29aae6015d6553",
+      "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNYmprdFg0ZXE3TUN2eF9yNTM5Mkg1YlRrX2FkdTlRSElrQXRfWFNjek1rYUtHY1hIVXlNSVRVTGVFREtKaVhPdkQxTGlhak9VRHZ3QURqbkpLeW9RRll0eWdCS2ZrN0hZM0ItWFF2TldLSVh6QVZjelAwQm1OY052VEFjMzlIemhkRE1Jd3MtUW1GQy1tTVBvdDY5bFF2ekNmdUYxVUtxSFp6c0NWTEF0cDljRlR6UVd5ZHBNcXVQbG5ZcElsUVZ5cUJZSXVmOXo0ZFdZMlU2a3JWbGcyN083cXl3Wi1oWno2MC0yRExxX3JERXRyQTlPeGtRMF9CUDluVHZRdzNKNkFlWGxmUlI1LWl0ekxRd2RkRVdheG9seXpCdEVicy02eW10VV9SNEpsbEY5aU50cTdrZ3lnSHd2U3lmRkE2RnhibndGZlFXTkhEcGhYc0xHMU9yUHVETUdWSTRienBfdnViWHRSSGs2WjF4YWtudndLbEQydUFXLWVUYVNMRmhVUmdWSXdIZlJ2ak8ybVl1WDVQRzktTm82bFFYN3ZIUFR5OC1hVWdOZWJzTl9rVDVleTVCV1lKeDNWY1U2eVJ4SnZPRFlOYTdNanl5dmExM2NhT0duck1Qai1sVTZDdmw4VTdtczBQdDZaTmd6Wk9yWjEtRkg4LVk5UnAwVS14QzVLUEpVZzZIbUNfOTNLaGtPREh6ZzV5TnZBcU8wNXNR?oc=5",
+      "title": "بنك القاهرة وتيلدا يطلقان خدمة للدفع بالهاتف دون إنترنت | أموال الغد - اخبارك نت",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://akhbarak.net",
+      "source": "اخبارك نت",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "b58a8ebaecb2f9774c0718b05007eff93da12b04b1396451fa29aae6015d6553",
+      "first_seen": "2026-12-21T15:28:55+00:00",
+      "last_changed": "2026-12-21T15:28:55+00:00",
       "terms": {}
     },
     {
