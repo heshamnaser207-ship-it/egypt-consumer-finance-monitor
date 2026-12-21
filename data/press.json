@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T13:45:22+00:00",
+  "checked_at": "2026-12-21T14:37:09+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -23,7 +23,7 @@
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "5": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -297,6 +297,57 @@
       "fingerprint": "8d2303cd2ac40c4175e7e25fa08ca3ae08da6e9e6fbd38f37a9434dd131ee764",
       "first_seen": "2026-12-21T13:45:22+00:00",
       "last_changed": "2026-12-21T13:45:22+00:00",
+      "terms": {}
+    },
+    {
+      "id": "b0e9019bb1ce36ca163e0e08ff0a08eb80eaae69e62363fb38487e9a3d662720",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2NktiRDluVGVPOXczckVJTWZsOUlGVFhmS09HWU1ELUZWejJNYTlCYUFMcExFUmIyeWE4M190MjRrWlFtaThlWHh4VDY0dkJxRTYyM1ln?oc=5",
+      "title": "بنك القاهرة و«تيلدا» يطلقان خدمة الدفع بهواتف أندرويد دون إنترنت أو بطاقة - بوابة الأهرام",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://gate.ahram.org.eg",
+      "source": "بوابة الأهرام",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "b0e9019bb1ce36ca163e0e08ff0a08eb80eaae69e62363fb38487e9a3d662720",
+      "first_seen": "2026-12-21T14:37:09+00:00",
+      "last_changed": "2026-12-21T14:37:09+00:00",
+      "terms": {}
+    },
+    {
+      "id": "86209762978d17b0c84945287e2cb3722741043a118ef8dbdc7bfde6f1fb68ea",
+      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPU1ZTd1Rud3JYNlBHMmNOU2doN0hLUmxRSHRQXzlNNXZ2QWV5WENJQW0wRHR0N3hOaWpDWTFsdWlsSlFTbHNVSnhQdHlVbHhUMlUwM3FPTmY2ZmpDMllWMVp0WlBoZFZ0X0tLSEN5QmVSMGlJTnRpR1MzWXpELUcyVmswT25oZC1faHB5UGkxWmJzRTZldVFSR0lCaDdVRHFoWmh2N1VNTnFhVzBRcGtvTFBDOVpUVENReWtyQ3JnNE9hb3FBcFV6UmVUTVJRWnNCYVhISkxyZHdXUWQ0alp6bUJVSXA2TEMwd0tFT1U1NnJpZ2c3S1BWZ01QdzhnSW8tTWxkSmVUUjh0UW9XblRNUU5FLTJIVWpiMm8tei1SQUE0Y3hubEkyZzV6SWhhLUVDQnl3S2NYaDQzaU9ZeDFvRmZNcGhnYzdyWkJBTEtSejJ1bmVsbHFwdXJVNlUxZjRqcDZ4VGNab09ZRVRoTDlzcDRzX3JUMEY1cUU2a0FLbzQ0ZFQxU3pqbjJ5bV95UktsQ2E1eTZEVG1HZGdPSXg1WXFfaXkxRFhZbHRRbUozaV9weVVHMXlIVFNnZE5SczFwd1llOEhILWdlaWdwYTZYc1BCYmVxN0FMaEVVUDNETi1uQ0RVSXJBVFctLU8zbUhqUm5WUVlmbjF5TXV3djVmOXllTUVZb05RVzZXUmRkWDdtWWg2clVHUjhIeUdsZVRyZG5SX2tJR0dlcms?oc=5",
+      "title": "بنك القاهرة وتيلدا يطلقان خدمة للدفع بالهاتف دون إنترنت | أموال الغد - اخبارك نت",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://www.akhbarak.net",
+      "source": "اخبارك نت",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "86209762978d17b0c84945287e2cb3722741043a118ef8dbdc7bfde6f1fb68ea",
+      "first_seen": "2026-12-21T14:37:09+00:00",
+      "last_changed": "2026-12-21T14:37:09+00:00",
+      "terms": {}
+    },
+    {
+      "id": "371db8eb225d0724a58a68d11ecb34d9029c5cb3d995f4515eec698ff44888a3",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zUXBpR3dWdE9VYUNuMHpqV2IyWExHQlc2bmU0NkFuV1BicXlmdm1QSnRxQ3JDQVNqWlJ2Ymlad1dLaFJ2b3lCdld3?oc=5",
+      "title": "بنك القاهرة وتيلدا يطلقان تيلدا باي للدفع بأندرويد بلا إنترنت - بوابة مولانا",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://mwlana.com",
+      "source": "بوابة مولانا",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "371db8eb225d0724a58a68d11ecb34d9029c5cb3d995f4515eec698ff44888a3",
+      "first_seen": "2026-12-21T14:37:09+00:00",
+      "last_changed": "2026-12-21T14:37:09+00:00",
       "terms": {}
     },
     {
