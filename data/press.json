@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T12:37:01+00:00",
+  "checked_at": "2026-12-21T13:45:22+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -23,7 +23,7 @@
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 0
+      "count": 4
     },
     "5": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -130,9 +130,8 @@
     "22": {
       "name": "ميد بنك للتمويل الاستهلاكي موجو (ميد بنك للتمويل الاستهلاكي ميد تقسيط سابقا)",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%85%D9%8A%D8%AF+%D8%A8%D9%86%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+%D9%85%D9%88%D8%AC%D9%88%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "23": {
       "name": "بدايتي للتمويل الاستهلاكي",
@@ -149,9 +148,8 @@
     "25": {
       "name": "ام ال اف للتمويل العقاري و التاجير التمويلي و التخصيم",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%85+%D8%A7%D9%84+%D8%A7%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A+%D9%88+%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D9%8A%D8%B1+%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%D9%8A+%D9%88+%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D9%8A%D9%85%22+OR+%22%D8%A7%D9%85+%D8%A7%D9%84+%D8%A7%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "26": {
       "name": "جلوبال كورب للتمويل الاستهلاكي والعقاري(اولين)",
@@ -210,9 +208,8 @@
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A8%D9%8A+%D8%A7%D9%85+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+%D8%B3%D9%87%D9%88%D9%84%D9%87+SAE%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "36": {
       "name": "سكاي فاينانس للتمويل الاستهلاكي ( سكاي فاينانس لتقسيط السيارات سابقا )",
@@ -234,6 +231,74 @@
     }
   },
   "items": [
+    {
+      "id": "9a4ceabc06255b1ac86f8a767fa541ec9a156989674629c974ff0f92986be450",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOcnEzZmYwNVR1NzFhalBuZEVpNXVmMHpYeDZFRi1LdlctYmZua2RDVkcxWGxMaENoV0FSQWsxMzJ0akxSVGR4b3ZQUXhGUlF0bm4weHdIVGlmbGxFbFluSTdfdHVVUEVTQTVPVU16NmwzSFdqbGl3MnlXR2I5WnhxeWZ6WkpxUW0wZ2xKVm50RTFqbk8zLXlnZkZEeEtIZDZlUVNxa096VHRUS1J0ei1HYlFJd0I1MDF6SUotTG9iMTlObmZIRC1nVGhYR2xrcEo1X3htbVhranBKNlFNcFMxcUlvMDVKSnhQT2FMTEJkWGVpVnQ2Y053UUhyaUxTYmRIVEJjRnBrcHVoNDhJNWFsVWZsRFYxNERfWWJodTJ5SGZySEQ5c08zd21pUUFobFNkNGhCblFkNk9nNEJVTVRwOG9xZzBFTG1vSkNsWmJoYUVfYzNmNWsxLXJ4STRfRXZyT3Azd2VqZVlUMi16dnc?oc=5",
+      "title": "بنك القاهرة وتيلدا يطلقان خدمة «تيلدا باي» للدفع الإلكتروني عبر هواتف أندرويد - جريدة المال",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://almalnews.com",
+      "source": "جريدة المال",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "9a4ceabc06255b1ac86f8a767fa541ec9a156989674629c974ff0f92986be450",
+      "first_seen": "2026-12-21T13:45:22+00:00",
+      "last_changed": "2026-12-21T13:45:22+00:00",
+      "terms": {}
+    },
+    {
+      "id": "e32dca2d7293af28c55db014795cc09987f824e73d6fd595386104bef02aa374",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9YbVJJcjR6R0hRdmhLRHREQ0xrQkRHV2VabDZKc0l2YkFVRzZOM2dFSjY3N1BTQ3paWTJESjJ2OWl4WHZr?oc=5",
+      "title": "«بنك القاهرة» و«تيلدا» يطلقان خدمة «تيلدا باي» للدفع بهواتف أندرويد دون إنترنت أو بطاقة - بوابة التكنولوجيا المالية",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "e32dca2d7293af28c55db014795cc09987f824e73d6fd595386104bef02aa374",
+      "first_seen": "2026-12-21T13:45:22+00:00",
+      "last_changed": "2026-12-21T13:45:22+00:00",
+      "terms": {}
+    },
+    {
+      "id": "ef1f4df5fbd098f10963ec2610b11450f524d062a51f78ee1469a8ef0743188c",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNZ1oxT1M2Y1cycHg4LVRfU1lGQWpDWm9vYmF1bzF6eHFpYmNuZzVQc0tKczRSVHk0c3RMcUFORTdHZlJJcHhqcFVhWHFMbTYyTXc1NVotMXJEYUQtajFfY3E1YnUtdGlCTllEY19pU2xTTkxaQS1UenlIaEttYU5VYU9LdUJWSnJXTFdmd2xJbnVLWXplLWZRaTk2U2hyTG5NZDN5TmRTZ0hBWlJOejJFYWFFZW5nN1N4Zl9OVndpU1BRRXBnb1VoelV6UFBzanR3NkY2WjZUdU9EWlBqVW5SVHM5clNUR2pvMmgtRER3aTl5d290dGpWWFBRZ2Jydlc3aEh3N0wzLXpzRngwdGN4bUozblNmRm85dnRZQklsQnM2ZV90VGUyRUtXc3FyX0R6djlvamk5X0JQby00ZzRPLXotZVRQN1BNTU1TRWFmb2xHRWRp?oc=5",
+      "title": "بنك القاهرة وتيلدا يطلقان خدمة للدفع بالهاتف دون إنترنت - أموال الغد",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://amwalalghad.com",
+      "source": "أموال الغد",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "ef1f4df5fbd098f10963ec2610b11450f524d062a51f78ee1469a8ef0743188c",
+      "first_seen": "2026-12-21T13:45:22+00:00",
+      "last_changed": "2026-12-21T13:45:22+00:00",
+      "terms": {}
+    },
+    {
+      "id": "8d2303cd2ac40c4175e7e25fa08ca3ae08da6e9e6fbd38f37a9434dd131ee764",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxONmNwRmNlWW9tV3FJbWdDTVdOVGpVZUFHT2JraVlJNTNOUVZLbklSQW1KTVhqN0hiRzJzbnFLRElGT3A5MkR2U3l6bkZWSldZOE5vM0RweEN3NzFMRk9kNE51OVgyZ3UtUGdvNHc4Zml3MzlZUndnejNzSzV1UDFEVEFsdF8tUDlFVHp3WEExZGUtdzA3cGJwallLZnFIWGdlcEpDVHptX1BhaU1SU3E1U243Q2RBajlXbkdORGQzV2puMFpBWnVqYlgya1NLblhEYnBnQ2xTX1RvMU5lQTBoNzdSQktXa25iTHRBVnd3UkZhZU80dWdZNng0b2RnbDdMQnNYalJqdkw1ampZNmg4LWVId0ZLc0VJZnFtc3JnWDZkTUpJMWw5YWZ2NlRjU0FfTWR0VHRtNElMeVBPdHdoU1c2S25YMUxZUzdEX0M5dzkwVDhPcG9JZlhCT3kxT0hmR3pneTJ3and6cURXVWdzRmRzUXZsQTBqQmRTb2lKVXVRZEpNbDVWTk1ZdjZmdw?oc=5",
+      "title": "بنك القاهرة و«تيلدا» يطلقان «تيلدا باي».. الدفع بالهاتف دون بطاقة أو إنترنت - عالم المال",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://alamalmal.net",
+      "source": "عالم المال",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "8d2303cd2ac40c4175e7e25fa08ca3ae08da6e9e6fbd38f37a9434dd131ee764",
+      "first_seen": "2026-12-21T13:45:22+00:00",
+      "last_changed": "2026-12-21T13:45:22+00:00",
+      "terms": {}
+    },
     {
       "id": "98b40e084938731f6a31771c207e7e1b69b2539549e90146215583cf1940e441",
       "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOczFLWUY4R2VFeWg4VGNIOFd3aV9ld0V2ZUdYRzhJX2gwamJjd3N4LWZ1U2ZxZlljdnYwa1I5cHg1TXhlVTRpY0FOMl9BRFVGVDNKX1Y0Z2RSNEVoejQ4Z3JTejZ4VnVYNVBKa3FtdkZ1Q1VHTHlGVGpmTWVYbnBIQmppY2VlWk1jMXlqWTUtRzE4V3pZZklrX2NHNVBDQnhOZVhfU0lmSFVLQXNZVjhoYnNOd0djS3NJLUdjbTN4M25VSG1YM0NnTTROZkZINi1MaTZ0eWc3V0ZOMGJKdzBHcmdGRzNyQ3NpdlJyc0ZmMHN1NHNpZVFTc09LeC0xNUl5dnlvTEZLTGx6RDZidm9oRm5KdlZ5eUoyaWVXa3BRN1pRakUxR0tlNW00MlhIcDNTX0U5Y2RFZkYtXzg?oc=5",
