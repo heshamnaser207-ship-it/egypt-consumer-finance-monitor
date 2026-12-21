@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T15:28:55+00:00",
+  "checked_at": "2026-12-21T16:20:09+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -23,7 +23,7 @@
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 5
+      "count": 7
     },
     "5": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -203,7 +203,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -382,6 +382,40 @@
       "fingerprint": "b58a8ebaecb2f9774c0718b05007eff93da12b04b1396451fa29aae6015d6553",
       "first_seen": "2026-12-21T15:28:55+00:00",
       "last_changed": "2026-12-21T15:28:55+00:00",
+      "terms": {}
+    },
+    {
+      "id": "95effb0a010279f3b0de3dabfaeb04139fdefb7e398669ca756b29ac5ef37506",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbGlwbDk3MjlJcVh3eEJlZFVKaXp4VjA1am1TNHgzVDltMUxiOEJYel9zbzdrZElEbGp0dklWYXdZdVJxYUVxOHpKaVRpZFhsclBjV1lUX0VxRFF2Mngyd3FvTVZLX1haWTk4TGpRUW8wTldibUcwZnlsRUljYUlhaE1yTnRuWTVRbk9YN3U1VGF3eUdCVW1MdnB2OXYwbmFZam1ldlFCWE9XLVRYVTFySzFsWkpPMjhVYmNwVkJjWXdzSkRoZnFDYUIxbllvT2QwREd2S2F2WHNBMUJDMEdra3Z1NU1hVTJMSGZCLVZQM3pYaVJER0QtZTlZRVhYdVFiQVBMUXdLcVJGTEFvNDZmRE1LQUJZdw?oc=5",
+      "title": "كل ما تريد معرفته عن خدمة تيلدا باي.. الدفع بالموبايل دون بطاقة أو إنترنت - جريدة المال",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://almalnews.com",
+      "source": "جريدة المال",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "95effb0a010279f3b0de3dabfaeb04139fdefb7e398669ca756b29ac5ef37506",
+      "first_seen": "2026-12-21T16:20:09+00:00",
+      "last_changed": "2026-12-21T16:20:09+00:00",
+      "terms": {}
+    },
+    {
+      "id": "6c6af7435c1f55e975eb38781223445cd9f8fcae0e5eee7246bde51bfb833767",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOUlhSQ3VIUUZSMDgxejdtb3Q2VHRRTU9sQms3Y0dFZ0hXaWdmUDBLYnlPbDg2T095RTdMYnUxQzNodHNrMlRmNDYyYmFLbkZnV1lhR0d6N1BCa214X1g2SG1WV1gweVRuU3M2dGxtbEhjSUdWY212T0w5REF2WHoxU0pNMjBNLXRpMVRoXzN3WmNITmhPeTBiSUE5NjloaC1rVGFjMjBZQ2N0NEh5MXFjWUxSa1IwTTVaYXVMcXREVF9oN2kwRmZFdkZBQkFab1d4WTNpaXcweEU4ZlVXNjFTVTFHV2s1YmNXbVg5WEJWVXBRdUJUYjlVSFJMVWxuMkJDTEhqaVpNbE9SNXJGaVl6VHVOeXA0ZVo4STl4MEJJMDZqczJjLU9NLU5sb2JBMXhiOGE3NXhPdnJZd0d0OWppUjlHTDlGSTNqTFZjMmdnUUxvSWxnWXFsN2JkQzBkZw?oc=5",
+      "title": "بنك القاهرة يطلق خدمة «تيلدا باي» للدفع الإلكتروني عبر هواتف أندرويد - بوابة بلوم",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://bloom-gate.com",
+      "source": "بوابة بلوم",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "6c6af7435c1f55e975eb38781223445cd9f8fcae0e5eee7246bde51bfb833767",
+      "first_seen": "2026-12-21T16:20:09+00:00",
+      "last_changed": "2026-12-21T16:20:09+00:00",
       "terms": {}
     },
     {
@@ -773,6 +807,23 @@
       "fingerprint": "eb15afaed18481ce2f1ba5ac68480ae8d320bfc473964f4943277c543de71c9d",
       "first_seen": "2026-12-15T16:08:43+00:00",
       "last_changed": "2026-12-15T16:08:43+00:00",
+      "terms": {}
+    },
+    {
+      "id": "9c77d5544e79f95d262c7b33f05ededbc69361a481012da3da16704cd496e799",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOeVVHcXVIZGJfLXM5Q245eXZmNWlYWVhiYVpLdmdXUXFKZ3BRdUZHZlp2OU9xM2VDVzU3WDBCSjJndGNzYW41VXRfLVoyMXRJT3BBOEZLRWZSX1JFSEtuVDhaTW5la1daYXczR3F4emVUSU4zZVAyQlRvaDFjNjlidElPazBrdU5FSUtSUjhaZFU1VmpVOFFYV255MVpMUm0yeEhSUEtBWGl0YnNJZXd4M1Ayd1J5SzBpUEd3RnYxNl9mUzI3aExYRWt6QjNab1Z2YzFERTV3UC0xbWVWRk43dzRVaTdIMDdmQzhkbWN2WWlkTFdNdUppOVZXQmJXVnQxaHUzVjJIZGhSUnQ1M3dUcFJkYmg3bkVlWVUwVHJEbmhBcmJSTUVnUFR5eU5jSkJKbHl4Z0gwbTFsYURtbUQtaklkVF9BRWRWZ0NvNGQyaEN6V0RZalg3Vmhlc3c1dVpFeVgwUUV0WTk3MjI5SlVUVkE5SWFoLXltQ2lhTTRtcjhxQjR4?oc=5",
+      "title": "فاليو ومجموعة بيك الباتروس للفنادق والمنتجعات السياحية تعلنان عن شراكة استراتيجية حصرية - بوابة أخبار اليوم الإلكترونية",
+      "date": "2026-12-14",
+      "date_basis": "rss",
+      "publisher_url": "https://akhbarelyom.com",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "9c77d5544e79f95d262c7b33f05ededbc69361a481012da3da16704cd496e799",
+      "first_seen": "2026-12-21T16:20:09+00:00",
+      "last_changed": "2026-12-21T16:20:09+00:00",
       "terms": {}
     },
     {
