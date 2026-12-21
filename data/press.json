@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T17:08:55+00:00",
+  "checked_at": "2026-12-21T17:50:01+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -142,9 +142,8 @@
     "24": {
       "name": "فوري للتمويل الاستهلاكي والتخصيم (فوري للتمويل الاستهلاكي سابقا)",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%81%D9%88%D8%B1%D9%8A+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D9%8A%D9%85%22+OR+%22%D9%81%D9%88%D8%B1%D9%8A+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Fawry+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "25": {
       "name": "ام ال اف للتمويل العقاري و التاجير التمويلي و التخصيم",
@@ -174,7 +173,7 @@
       "name": "حالا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AD%D8%A7%D9%84%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AD%D8%A7%D9%84%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Halan%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "30": {
       "name": "بلنك للتمويل الاستهلاكي",
@@ -186,14 +185,13 @@
       "name": "جميل للتمويل (عبد اللطيف جميل للتمويل سابقا)( الشركه العالميه المتحده للتجاره (المباشر) سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%85%D9%8A%D9%84+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Jameel+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "32": {
       "name": "بريميوم انترناشيونال لخدمات التمويل (بريميوم انترناشونال لخدمات الائتمان سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D9%88%D9%85+%D8%A7%D9%86%D8%AA%D8%B1%D9%86%D8%A7%D8%B4%D9%8A%D9%88%D9%86%D8%A7%D9%84+%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D9%88%D9%85+%D8%A7%D9%86%D8%AA%D8%B1%D9%86%D8%A7%D8%B4%D9%8A%D9%88%D9%86%D8%A7%D9%84%22+OR+%22Premium+Card%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "33": {
       "name": "رواج للتمويل الاستهلاكي ( رواج لتجاره السيارات سابقا )",
@@ -435,6 +433,23 @@
       "fingerprint": "99356c376d367f1c819a3b4d9135b746b23f001688b8a1caad40c6174700a5b5",
       "first_seen": "2026-12-21T17:08:55+00:00",
       "last_changed": "2026-12-21T17:08:55+00:00",
+      "terms": {}
+    },
+    {
+      "id": "2da91308946ce903a216d5f633ad77a729235320dce1511477908392761ad568",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNX041ZlFiMGpTbEdGVzJTR05kOFNuRHdUUVowLVFNa3gxMzdHSmZXM2loQlV5UXdKTXdJSTYwU3FyY3lSV216YUtQeXBWbTNJTWwyeVg1NTdtdElGdU40d3M5VWhvckdsM2l6SVliOS1kVzFrcks5QTdjYVg2SHVnTl93OVVBRzJoLW5kbUgzdDNoMTM5cHJBQUxOZEx6TzlBM1hiejgyc0xWMzEzZWJYeDVNUk5PS2lfMFhLX0Fsb1I0NzFoYjNmR0tHU3BsZ29ubEZvVkxaMnVSUE12OVQ0RFZQSHFPVFlVQ2U2cG9acXJpSGNnQUdSOS0wMnFMb0hfeTg3MGN4UGRIdGw1MHlhZ1ZtVktqYjR3SFZCN0NWeFlRd2JNenkxNE5tbjFTdzBYVTNiX3FCZkVnQk41OHRYQlZyTElDc2Vpc25fbkJCdnBpUWVVOXpr?oc=5",
+      "title": "جميل للتمويل مصر تصدر سندات توريق بقيمة 193 مليون جنيه - جريدة حابي",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://hapijournal.com",
+      "source": "جريدة حابي",
+      "company": "جميل للتمويل (عبد اللطيف جميل للتمويل سابقا)( الشركه العالميه المتحده للتجاره (المباشر) سابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "2da91308946ce903a216d5f633ad77a729235320dce1511477908392761ad568",
+      "first_seen": "2026-12-21T17:50:01+00:00",
+      "last_changed": "2026-12-21T17:50:01+00:00",
       "terms": {}
     },
     {
