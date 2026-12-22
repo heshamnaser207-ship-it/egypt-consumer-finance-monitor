@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T17:41:58+00:00",
+  "checked_at": "2026-12-22T18:22:26+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -57,11 +57,12 @@
       "method": "html"
     },
     "Drive": {
-      "ok": false,
+      "ok": true,
+      "count": 0,
       "url": "https://www.drive-finance.com/ar",
       "name": "Drive",
-      "error": "Error",
-      "http_status": null
+      "page_monitored": true,
+      "method": "html"
     },
     "Seven": {
       "ok": false,
@@ -214,7 +215,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-22T17:41:58+00:00",
+      "last_changed": "2026-12-22T18:22:26+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -229,7 +230,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-22T17:41:58+00:00",
+      "last_changed": "2026-12-22T18:22:26+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -244,7 +245,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-22T17:41:58+00:00",
+      "last_changed": "2026-12-22T18:22:26+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -259,7 +260,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-22T17:41:58+00:00",
+      "last_changed": "2026-12-22T18:22:26+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -274,7 +275,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-22T17:41:58+00:00",
+      "last_changed": "2026-12-22T18:22:26+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -289,7 +290,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-22T17:41:58+00:00",
+      "last_changed": "2026-12-22T18:22:26+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
       "date": "2026-09-07",
       "date_basis": "publisher",
@@ -2328,7 +2329,10 @@
       "first_seen": "2026-12-07T14:18:40+00:00",
       "last_changed": "2026-12-07T14:18:40+00:00",
       "fingerprint": "d1d26e7aced48751fdd30582be0e1120b137481d27c3f3b57d42d3a60012f2ac",
-      "terms": {}
+      "terms": {},
+      "article_title": "Strategic Alliance Between Contact and e& money",
+      "source_excerpt": "Contact Financial Group announces a strategic alliance with e&money to shape the future of digital finance through innovative, AI-powered financial solutions.",
+      "enriched_fingerprint": "d1d26e7aced48751fdd30582be0e1120b137481d27c3f3b57d42d3a60012f2ac"
     },
     {
       "url": "https://contact.eg/en/media/28/contact-financial-holding-appoints-john-saad-as-ceo,-building-on-the-solid-foundation-laid-by-said-zater-with-strong-fy24-figures:-total-portfolio-surpasses-egp-21bn,-almost-egp-75bn-in-total-lending,-and-gwp-close-to-egp-7bn",
@@ -2340,7 +2344,10 @@
       "first_seen": "2026-12-07T14:18:40+00:00",
       "last_changed": "2026-12-07T14:18:40+00:00",
       "fingerprint": "26a17e2fb558bcaa6166c34cb9ee46986e555606796122718426fb60d730f09a",
-      "terms": {}
+      "terms": {},
+      "article_title": "Saeed Zaatar Hands Over Executive Leadership of Contact to John Saad",
+      "source_excerpt": "John Saad takes over as CEO of Contact Group from Saeed Zaatar, with a financing portfolio over EGP 21B, loans near EGP 75B, and insurance premiums of EGP 7B.",
+      "enriched_fingerprint": "26a17e2fb558bcaa6166c34cb9ee46986e555606796122718426fb60d730f09a"
     },
     {
       "url": "https://aman.eg/ar/newsroom/%d8%a3%d9%85%d8%a7%d9%86-%d8%aa%d8%b7%d9%84%d9%82-%d8%ae%d8%b7%d8%b7-%d8%aa%d9%85%d9%88%d9%8a%d9%84%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%af%d8%b9%d9%85-%d8%a3%d8%b5%d8%ad%d8%a7%d8%a8/",
