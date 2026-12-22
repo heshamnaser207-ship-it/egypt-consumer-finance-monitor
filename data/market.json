@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T21:34:12+00:00",
+  "checked_at": "2026-12-22T22:16:50+00:00",
   "sources": {
     "Valu": {
       "ok": false,
@@ -21,8 +21,8 @@
       "ok": false,
       "url": "https://www.souhoola.com/",
       "name": "Souhoola",
-      "error": "ValueError",
-      "http_status": null
+      "error": "HTTPError",
+      "http_status": 403
     },
     "Aman": {
       "ok": true,
@@ -49,12 +49,11 @@
       "method": "html"
     },
     "Fawry (group)": {
-      "ok": true,
-      "count": 13,
+      "ok": false,
       "url": "https://www.fawry.com/investor-relations/press-releases/",
       "name": "Fawry (group)",
-      "page_monitored": true,
-      "method": "html"
+      "error": "HTTPError",
+      "http_status": 403
     },
     "Drive": {
       "ok": true,
@@ -115,8 +114,8 @@
       "ok": false,
       "url": "https://souhoola.com/faq",
       "name": "Souhoola - offers FAQ",
-      "error": "ValueError",
-      "http_status": null
+      "error": "HTTPError",
+      "http_status": 403
     },
     "Seven - Beltone": {
       "ok": true,
@@ -132,7 +131,7 @@
       "url": "https://www.lime.com.eg/ar/news",
       "name": "Lime",
       "page_monitored": true,
-      "method": "html"
+      "method": "browser"
     },
     "Ollin": {
       "ok": true,
@@ -150,12 +149,11 @@
       "http_status": null
     },
     "2B - Souhoola offer": {
-      "ok": true,
-      "count": 1,
+      "ok": false,
       "url": "https://2b.com.eg/en/souhoola-2b-offer23",
       "name": "2B - Souhoola offer",
-      "page_monitored": true,
-      "method": "html"
+      "error": "HTTPError",
+      "http_status": 403
     },
     "One Finance - news": {
       "ok": false,
@@ -174,12 +172,11 @@
       "method": "html"
     },
     "Forsa - offers": {
-      "ok": true,
-      "count": 0,
+      "ok": false,
       "url": "https://forsaegypt.com/en/offers",
       "name": "Forsa - offers",
-      "page_monitored": true,
-      "method": "browser"
+      "error": "TimeoutError",
+      "http_status": null
     },
     "Valu - EFG announcements": {
       "ok": true,
@@ -215,7 +212,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-22T21:34:12+00:00",
+      "last_changed": "2026-12-22T22:16:50+00:00",
       "fingerprint": "9ff3a794922d13cdb192bc8b8da55e0ddad3df634228bd7684e441df4e2095a4",
       "terms": {},
       "article_title": "Contact Financial Holding Appoints Dr. Manal Hussein Abdel Razek as Chairperson of the Board",
@@ -230,7 +227,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-22T21:34:12+00:00",
+      "last_changed": "2026-12-22T22:16:50+00:00",
       "fingerprint": "e06bf875db1722ea8e5248220fcbc01460af1bc36adcfc40bc85c7a2fa2b2757",
       "terms": {},
       "article_title": "Contact Announces Sherif Bakir’s Election to the Egyptian Federation for Consumer Finance Board",
@@ -245,7 +242,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-22T21:34:12+00:00",
+      "last_changed": "2026-12-22T22:16:50+00:00",
       "fingerprint": "fa2ffce80ba3b41d93ccf46138908b76e980d7c063e4c9f29241fd6313948c98",
       "terms": {},
       "article_title": "Contact and Safe Egypt Launch Strategic Partnership to Empower Women",
@@ -260,7 +257,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-22T21:34:12+00:00",
+      "last_changed": "2026-12-22T22:16:50+00:00",
       "fingerprint": "b243bfdbc820d736269ad95e61a487eb1fde846e21afa9a41f5da90bac425228",
       "terms": {},
       "article_title": "Contact Now Enters Egypt’s Sports Sector with Digital Financing Solutions",
@@ -275,7 +272,7 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T14:18:40+00:00",
-      "last_changed": "2026-12-22T21:34:12+00:00",
+      "last_changed": "2026-12-22T22:16:50+00:00",
       "fingerprint": "c0d0d1f4542840940b3dc9b5ed316b358768826c530a39c3a4cb0ecec86b7022",
       "terms": {},
       "article_title": "Contact Financial Holding and Al Safy Group Sign MoU for Strategic Partnership",
@@ -290,14 +287,13 @@
       "type": "سوق",
       "tag": "مستجدات الشركات",
       "first_seen": "2026-12-07T15:45:16+00:00",
-      "last_changed": "2026-12-22T21:34:12+00:00",
+      "last_changed": "2026-12-22T22:16:50+00:00",
       "fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9",
       "date": "2026-09-07",
       "date_basis": "publisher",
       "article_title": "تمويل وتقسيط مصاريف المدارس في مصر",
       "source_excerpt": "تُسدَّد مصاريف المدارس عادةً في مواعيد محددة، وقد يصعب على بعض الأسر دفع قيمتها كاملةً في وقت واحد. لذلك يتيح تمويل وتقسيط مصاريف المدارس في مصر توزيع التكلفة على أقساط شهرية، وفق ",
-      "terms": {},
-      "enriched_fingerprint": "10911f51828d32f75115e73ada55f8f81667230ca238e8e1f1a643f2708bc6f9"
+      "terms": {}
     },
     {
       "url": "https://forsaegypt.com/en/offers",
@@ -1333,8 +1329,7 @@
       "date": "2026-06-04",
       "date_basis": "publisher",
       "article_title": "لماذا أصبحت مصروفات التعليم قصة تمويل استهلاكي؟",
-      "terms": {},
-      "enriched_fingerprint": "dd90785ef65a3659626246bcbc0c026a3d352eb078271142ee4324f1381e02e9"
+      "terms": {}
     },
     {
       "url": "https://lime.com.eg/ar/news/lime-consumer-finance-joins-egypts-fintech-ecosystem-with-a-seamless-education-centric-app",
@@ -1349,8 +1344,7 @@
       "date": "2025-07-20",
       "date_basis": "publisher",
       "article_title": "لايم للتمويل الاستهلاكي تنضم إلى منظومة التكنولوجيا المالية في مصر عبر منصة رقمية تركز على التعليم",
-      "terms": {},
-      "enriched_fingerprint": "d834c91d94dd89db342c018e3438c8face3d8c09b4d3c3744af059ac0802b577"
+      "terms": {}
     },
     {
       "url": "https://forsaegypt.com/en/offers",
@@ -1709,8 +1703,7 @@
       "date_basis": "publisher",
       "article_title": "لايم توقع شراكة استراتيجية مع Vertex Learning Solutions لتوسيع الوصول إلى التعليم والتطوير المهني",
       "source_excerpt": "لقاهرة، 17 أغسطس 2026 – كجزء من التزامها بتوسيع نطاق الوصول إلى فرص التعليم، وقعت \"لايم للتمويل الاستهلاكي\"، أكبر منصة لتمويل التعليم في مصر، شراكة استراتيجية مع \"فيرتكس للحلول الت",
-      "terms": {},
-      "enriched_fingerprint": "ee567261780bb52fbff785c6572fd00a862c2a3d0a31f475f2941bd8ffaaffec"
+      "terms": {}
     },
     {
       "url": "https://lime.com.eg/ar/news/lime-and-wellspring-join-forces-to-build-future-leaders-and-key-skills",
@@ -1725,8 +1718,7 @@
       "date": "2026-04-08",
       "date_basis": "publisher",
       "article_title": "لتمكين الأجيال القادمة: لايم وWellSpring في شراكة لتعزيز المهارات والقيادة",
-      "terms": {},
-      "enriched_fingerprint": "a19867a257da9101e7b9c7c5ffd4529a9af0e003399ac0b2561bf2db07531fc4"
+      "terms": {}
     },
     {
       "url": "https://lime.com.eg/ar/news/lime-partners-with-cippo-egypt-to-expand-access-to-inclusive-high-quality-education",
@@ -1741,8 +1733,7 @@
       "date": "2026-03-29",
       "date_basis": "publisher",
       "article_title": "لايم تتعاون مع CIPPO مصر لتوسيع فرص الوصول إلى تعليم شامل وعالي الجودة",
-      "terms": {},
-      "enriched_fingerprint": "8f466284ff58ec8788bb0018e941934bf86499be4282e35b47e5ee75c9b1582a"
+      "terms": {}
     },
     {
       "url": "https://lime.com.eg/ar/news/lime-launches-swing-for-flexible-repayments-for-postpaid-tuition-fees",
@@ -1773,8 +1764,7 @@
       "date": "2025-12-03",
       "date_basis": "publisher",
       "article_title": "ماجد الفطيم تتعاون مع لايم للتمويل الاستهلاكي لتعزيز تجربة العملاء فى أهم مراكز التسوّق في مصر",
-      "terms": {},
-      "enriched_fingerprint": "0f3ffa073417997d4f2943f1b5ce0fcbcd9b9834fe165e4650edf03444a1f4dd"
+      "terms": {}
     },
     {
       "url": "https://lime.com.eg/ar/news/lime-partners-with-eslsca-university-to-empower-students-and-support-flexible-education-financing-solutions",
@@ -1789,8 +1779,7 @@
       "date": "2025-09-07",
       "date_basis": "publisher",
       "article_title": "لايم تتعاون مع جامعة إسلسكا لتمكين الطلاب ودعم حلول التمويل التعليمي المرن",
-      "terms": {},
-      "enriched_fingerprint": "56fafc822008c4909879e270865d1dcfa04a45b38b89f536bc0d1dc442005d35"
+      "terms": {}
     },
     {
       "url": "https://lime.com.eg/ar/news/lime-expands-k-12-partnerships-with-eduhive-and-innovvette-to-offer-flexible-tuition-financing",
@@ -1821,8 +1810,7 @@
       "date": "2025-08-11",
       "date_basis": "publisher",
       "article_title": "شركة لايم للتمويل الاستهلاكي توقع مذكرة تفاهم مع مؤسسة جلوبال أكاديمي بهدف تسهيل سداد المصروفات الدراسية للطلاب",
-      "terms": {},
-      "enriched_fingerprint": "7388619788b2a83276467c39d2083b75e838477cca97d376c2b56609f704dc26"
+      "terms": {}
     },
     {
       "url": "https://lime.com.eg/ar/news/lime-consumer-finance-signs-strategic-partnership-with-future-university-in-egypt-at-edugate",
