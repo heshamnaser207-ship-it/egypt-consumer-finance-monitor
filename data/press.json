@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T07:37:41+00:00",
+  "checked_at": "2026-12-22T08:33:32+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -173,7 +173,7 @@
       "name": "حالا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AD%D8%A7%D9%84%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AD%D8%A7%D9%84%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Halan%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 5
+      "count": 3
     },
     "30": {
       "name": "بلنك للتمويل الاستهلاكي",
@@ -246,6 +246,23 @@
       "fingerprint": "711458ec5f979a20f23fdaba6e6934c62e251c10dff94eee41502e8ed5d40919",
       "first_seen": "2026-12-22T07:37:41+00:00",
       "last_changed": "2026-12-22T07:37:41+00:00",
+      "terms": {}
+    },
+    {
+      "id": "ed4c5fad051b74a88ab0072afe5b8efe7b9b787174f20fea34bc3467c2f19f57",
+      "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPS2I2N3RlSldYSjAzVkRGRTREYlplNlBNVmtYNlc2ZHBWR0JoYUM3TTZMWnBjMzFBMkI2NmRyeVRIWU5pU1BOQTVndklyVWJVZlloOGgwMFpQOVFPLW5nd3Y0cEVHMVIzZzVmMVF5N0I5MmphemM2cXhUTkt0U1dBUVUwRzM0OU5uUEFMWFBlQWhvSndhNmI0TUdxNVRDbEQxS2tCSFZlUURYVkpsVUt0bVE4c2JfMVBBVDE3VU9EV2ZOVVB2NnktMU9uVDJkZnFWQzBkMW9qTW05NU83R2FUd2YyZWFLTWl1VHRiZ092MjVoVjRKdThuT0xDQkY0VnRCOWRvNWZSS2NldUUtSnp0S0NLbjYzTzdUSDFtdXV0NXNJZUticVJXY0tQSzZiZ20wM1pESkVOcGNSa2x0Q3VSSUFkNjBNQ01rajZwR3l2ZF9tbjVsUVBfSERHajBZQXFEdVFNQkhVOHViWVFTZExXSjM0Ql8xbGZTRVd5QmhLeEdWZE82QWg0Rndib0tENllkMC1tT3dVc1RvWE9ib184SEFub01Ya3AwWGxIa1ZSa1pFbnNoclBCR255WHk0S2N0QTQtbS1kVjRRMWJFblNCZXhJOHlfN0hWOGQ5T1c4YWVyYjR0MnU5MmNpcnViVVpZeklZdkVEbm5KbFF4QnVPTWlwVVA1NHhZcklHSjVBemg5RzRtWHFvSA?oc=5",
+      "title": "بنك القاهرة وتيلدا يطلقان خدمة تيلدا باي للدفع عبر هواتف أندرويد - آراب فاينانس",
+      "date": "2026-12-22",
+      "date_basis": "rss",
+      "publisher_url": "https://www.arabfinance.com",
+      "source": "آراب فاينانس",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "ed4c5fad051b74a88ab0072afe5b8efe7b9b787174f20fea34bc3467c2f19f57",
+      "first_seen": "2026-12-22T08:33:32+00:00",
+      "last_changed": "2026-12-22T08:33:32+00:00",
       "terms": {}
     },
     {
