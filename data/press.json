@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T18:23:46+00:00",
+  "checked_at": "2026-12-22T19:23:46+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -23,7 +23,7 @@
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 12
+      "count": 13
     },
     "5": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -331,6 +331,40 @@
       "fingerprint": "1dc594b74eb976aabaeb89edb2c881ee1fc678beca33754bc538235e01f1bab4",
       "first_seen": "2026-12-22T16:59:57+00:00",
       "last_changed": "2026-12-22T16:59:57+00:00",
+      "terms": {}
+    },
+    {
+      "id": "d0459eee395e6cfb8dd828189c992ed5f81fbf6b3d583ce9852afb05a857403a",
+      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPLUpBcjZwTFNWU3R3TmJoQ0FuRVdlVFZhMW5kaDI4Rk44RF8zcjFyMnIxWEdyOHZnTzBCUDJrMk5KdkpRZnVTcDNYQmx0MEV1YVk2eFBNbHRaSHlPUWxoOE5pRmwyVHU1dUJBSUNaRGIzbkpEbnp6aldOSlFtanBaZDhXTW0ySm1mLWJsX2ZNa3djNUR4R1pNalJ6dXByQVhDVGJ5R0UzY2dxeXk1Tk5vZ1lYcXRnR2dzZEsxR0JFT2k2N21TMDZsbUdvV0NjLXB4eDRGZHEwMGRBQnRPazlxTnVMYm5ta2VILVdtdm5WWmVwNEZ4NjItWkNmTkVvZFdoaTJRa0RPcldxSzZhdGtibENHSmdKSFV4aTRrWm1kZmdNMDBMM2U5QlJIczJLam9HSXkxS1hMYjl1UFN4dGxMN2VRdWY0UnE0NW5HN2I0Umx0S2lIS05hNFF4dXRfTzdiZmkwLUJMa1QyTDVnZXlFOXRIRk9kQQ?oc=5",
+      "title": "موديوباي توسّع تعاونها مع تيلدا لإطلاق خدمة Telda Pay لمستخدمي أندرويد في مصر - جريدة المال",
+      "date": "2026-12-22",
+      "date_basis": "rss",
+      "publisher_url": "https://almalnews.com",
+      "source": "جريدة المال",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "d0459eee395e6cfb8dd828189c992ed5f81fbf6b3d583ce9852afb05a857403a",
+      "first_seen": "2026-12-22T19:23:46+00:00",
+      "last_changed": "2026-12-22T19:23:46+00:00",
+      "terms": {}
+    },
+    {
+      "id": "57feaa2d3eb8a24be48e5307f8bebe41f586593f06088ff57d83bd48bfd56008",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHNWFBc3p5YWc3d1U0QkxGM3B3NU9tM3BHeFlISVdnV2hibG9IZllPRk16ZWNTQms4TXJac0pGaWZIVjk5MHZzQldDQ3ZTUEMtRlhPZEktc2stRHhwTXJ3b2Q0OWxfUUxubzdtTw?oc=5",
+      "title": "\"تيلدا\" تطلق خدمة Telda Pay لتوسيع نطاق “Contactless Payments” لمستخدمي أجهزة أندرويد في جميع أنحاء مصر بدعم من \"موديوباي\" - almotawwer.com",
+      "date": "2026-12-22",
+      "date_basis": "rss",
+      "publisher_url": "https://almotawwer.com",
+      "source": "almotawwer.com",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "57feaa2d3eb8a24be48e5307f8bebe41f586593f06088ff57d83bd48bfd56008",
+      "first_seen": "2026-12-22T19:23:46+00:00",
+      "last_changed": "2026-12-22T19:23:46+00:00",
       "terms": {}
     },
     {
