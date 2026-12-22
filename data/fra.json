@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T19:21:58+00:00",
+  "checked_at": "2026-12-22T20:10:02+00:00",
   "sources": {
     "news": {
       "ok": true,
@@ -7,9 +7,9 @@
       "url": "https://fra.gov.eg/news/"
     },
     "notices": {
-      "ok": true,
-      "count": 3,
-      "url": "https://fra.gov.eg/تعميمات-ومنشورات/"
+      "ok": false,
+      "url": "https://fra.gov.eg/تعميمات-ومنشورات/",
+      "error": "ConnectionError"
     },
     "legislation": {
       "ok": true,
@@ -130,8 +130,7 @@
       "first_seen": "2026-12-07T14:18:14+00:00",
       "fingerprint": "71f01661e767190b3c6fc771b82b20be9fab85fef28eba709d5ea938cb50ade3",
       "last_changed": "2026-12-07T15:44:49+00:00",
-      "terms": {},
-      "enriched_fingerprint": "71f01661e767190b3c6fc771b82b20be9fab85fef28eba709d5ea938cb50ade3"
+      "terms": {}
     },
     {
       "url": "https://fra.gov.eg/wp-content/uploads/2026/09/alamiria_2026_2735-R.pdf",
@@ -180,8 +179,7 @@
       "first_seen": "2026-12-07T14:18:14+00:00",
       "fingerprint": "2e8b73aaaf910ca2aafaf134c1776e674aa22b72bd25c846aa45f06536a7695a",
       "last_changed": "2026-12-07T15:44:49+00:00",
-      "terms": {},
-      "enriched_fingerprint": "2e8b73aaaf910ca2aafaf134c1776e674aa22b72bd25c846aa45f06536a7695a"
+      "terms": {}
     },
     {
       "url": "https://fra.gov.eg/wp-content/uploads/2026/03/alamiria_2026_45.pdf",
