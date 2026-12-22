@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T06:21:18+00:00",
+  "checked_at": "2026-12-22T07:37:41+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -23,7 +23,7 @@
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "5": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -65,7 +65,7 @@
       "name": "جلوبال كونتكت للتمويل الاستهلاكي GLOBAL CONTACT FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+GLOBAL+CONTACT+FINANCE%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Contact+Financial%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "12": {
       "name": "بي تك للتمويل BTECH FINANCE SAE",
@@ -231,6 +231,23 @@
     }
   },
   "items": [
+    {
+      "id": "711458ec5f979a20f23fdaba6e6934c62e251c10dff94eee41502e8ed5d40919",
+      "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPTHFObWw2bDN1b0VYS2YzMm1aczdCbUpzLVp1MGR5UkFlRDJNaTdyQk5Dcm9sNUpFaDQ3VUxfSkxjZXhBZWFoZ24yMEQ0QUVUdXlRZmYtd01TSG5oRHRjSERwcHIyaE9WeVE2X3hSN3Rob2VjM0ZjWkR6SlpXVWR5eERzLWpPSjFSSk9KVTlncUJEbDV5RWJYRWFqQXlCelZsa1lkOElCUk9RdXE4Z1RVdkFJVXk0MXZpU0tDdV9Ja2VmWV9HX2VsaTlPTGVmQ2lTdXo4ZzEyelZSUXc5d1c3NmdyYjRDdFlLb1F1MWNmM09fUHVwX0NWUjdFRjJKbmpSN0ZmNFR5NS1scldfQTdlQ3AzcW5PSFpkcldfZzdIU2g4a0lvTWJoQjktaUsydGRFNkZBSUF4NmV6dnh1X1huVVdQbl9XVlBYYlZXLW01a2lXZ3BYZW1XMi1ZVTlVT19zRjg5ck1pM0twaTI0Zi1ldWNPQ05xcXE3cUM3a3E0WXh3aVdlNHhNZnVaNnd5dFFySjhnNEZfbFUxMUk1bUxsOGtiN3VGbEQ2aUNPOFF1Z0kwWnM0R2pXMnFaZVRCYms3V1YyaHYwMTItSHBfeXcwaC1VNTE2YlU5aDZpWG5EZG94dVRDZXV3NlZLdC03TXpJck03eF9DYVRORWt1WGNqaVcxeGlPcWRpWmM3TGFyc2s?oc=5",
+      "title": "بنك القاهرة وتيلدا يطلقان خدمة تيلدا باي للدفع عبر هواتف الذكية - آراب فاينانس",
+      "date": "2026-12-22",
+      "date_basis": "rss",
+      "publisher_url": "https://www.arabfinance.com",
+      "source": "آراب فاينانس",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "711458ec5f979a20f23fdaba6e6934c62e251c10dff94eee41502e8ed5d40919",
+      "first_seen": "2026-12-22T07:37:41+00:00",
+      "last_changed": "2026-12-22T07:37:41+00:00",
+      "terms": {}
+    },
     {
       "id": "9a4ceabc06255b1ac86f8a767fa541ec9a156989674629c974ff0f92986be450",
       "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOcnEzZmYwNVR1NzFhalBuZEVpNXVmMHpYeDZFRi1LdlctYmZua2RDVkcxWGxMaENoV0FSQWsxMzJ0akxSVGR4b3ZQUXhGUlF0bm4weHdIVGlmbGxFbFluSTdfdHVVUEVTQTVPVU16NmwzSFdqbGl3MnlXR2I5WnhxeWZ6WkpxUW0wZ2xKVm50RTFqbk8zLXlnZkZEeEtIZDZlUVNxa096VHRUS1J0ei1HYlFJd0I1MDF6SUotTG9iMTlObmZIRC1nVGhYR2xrcEo1X3htbVhranBKNlFNcFMxcUlvMDVKSnhQT2FMTEJkWGVpVnQ2Y053UUhyaUxTYmRIVEJjRnBrcHVoNDhJNWFsVWZsRFYxNERfWWJodTJ5SGZySEQ5c08zd21pUUFobFNkNGhCblFkNk9nNEJVTVRwOG9xZzBFTG1vSkNsWmJoYUVfYzNmNWsxLXJ4STRfRXZyT3Azd2VqZVlUMi16dnc?oc=5",
