@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T16:11:24+00:00",
+  "checked_at": "2026-12-22T16:59:57+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -94,9 +94,8 @@
     "16": {
       "name": "اور للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%88%D8%B1+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A3%D9%88%D8%B1+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "17": {
       "name": "الكان فاينانس للخدمات الماليه ALKAN FINANCE FOR FINANCIAL SERVICES",
@@ -108,7 +107,7 @@
       "name": "خزنه للتمويل الاستهلاكي ( فاروس للتمويل الاستهلاكي سابقا)",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AE%D8%B2%D9%86%D9%87+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AE%D8%B2%D9%86%D8%A9+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Khazna%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "19": {
       "name": "شهري للتمويل الاستهلاكي",
@@ -179,8 +178,9 @@
     "30": {
       "name": "بلنك للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A8%D9%84%D9%86%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A8%D9%84%D9%86%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Blink+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "31": {
       "name": "جميل للتمويل (عبد اللطيف جميل للتمويل سابقا)( الشركه العالميه المتحده للتجاره (المباشر) سابقا )",
@@ -315,6 +315,23 @@
       "fingerprint": "796cb8ff51ac9d157229e370c7881e4e130101e52655c947f206a7d93ed8c80d",
       "first_seen": "2026-12-22T15:21:13+00:00",
       "last_changed": "2026-12-22T15:21:13+00:00",
+      "terms": {}
+    },
+    {
+      "id": "1dc594b74eb976aabaeb89edb2c881ee1fc678beca33754bc538235e01f1bab4",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPOG9DRG5TX1NtR0Y5MEk2SGtmRUI5eHg5OHpxQWZ3OC1udmpVajlrZ0laU0VuWTBlSVp3dmh2WnRoamdWajFvSHlWTEpqbTJGS3ZyLXo5QWZibXc3Y2d6ZkFXLUJHaGxVT016YTg3ZnZKSHB2Z0pwRFRNUGEzUzIzWERIRy1mQ2g0ZkhhNUZhLXd5SmtBbDhCZ1FBeHdJTDFMU3k0SmduZnQwZk9oRENhUjZJX3M1MGZMZlRoczFfSjdSMW5WR3JPWnE5N2I4eERTSmh6TFdEMVdIRkxWY2lGQzNJTjZOcF9abGphdXdqZGs0STNlT0tvOUliZzgtbzEyMmZaLWp2S3ZkZUJFMmJtQ0RUTkxCRXlEZ282dWlQUE9WMlh5MkJpU0trSDUtdTZtUkJ1N3VtcWNBcjQ0bVRtRnQ1WQ?oc=5",
+      "title": "Khazna تغلق تمويلاً بقيمة 1.33 مليار دولار لمراكز بيانات الذكاء الاصطناعي في عجمان وأبوظبي - Arageek",
+      "date": "2026-12-22",
+      "date_basis": "rss",
+      "publisher_url": "https://www.arageek.com",
+      "source": "Arageek",
+      "company": "خزنه للتمويل الاستهلاكي ( فاروس للتمويل الاستهلاكي سابقا)",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "1dc594b74eb976aabaeb89edb2c881ee1fc678beca33754bc538235e01f1bab4",
+      "first_seen": "2026-12-22T16:59:57+00:00",
+      "last_changed": "2026-12-22T16:59:57+00:00",
       "terms": {}
     },
     {
