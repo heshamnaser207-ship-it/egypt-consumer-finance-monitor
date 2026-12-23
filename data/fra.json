@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T19:28:18+00:00",
+  "checked_at": "2026-12-23T20:10:10+00:00",
   "sources": {
     "news": {
       "ok": true,
@@ -7,14 +7,14 @@
       "url": "https://fra.gov.eg/news/"
     },
     "notices": {
-      "ok": true,
-      "count": 3,
-      "url": "https://fra.gov.eg/تعميمات-ومنشورات/"
+      "ok": false,
+      "url": "https://fra.gov.eg/تعميمات-ومنشورات/",
+      "error": "ConnectionError"
     },
     "legislation": {
-      "ok": true,
-      "count": 13,
-      "url": "https://fra.gov.eg/تشريعات-أنشطة-التمويلي-غير-المصرفي-2/?description_search=&filtered_type=all&filtered_year=all&taxonomy_filter=%25d8%25aa%25d8%25b4%25d8%25b1%25d9%258a%25d8%25b9%25d8%25a7%25d8%25aa-%25d8%25a7%25d9%2584%25d8%25aa%25d9%2585%25d9%2588%25d9%258a%25d9%2584-%25d8%25a7%25d9%2584%25d8%25a7%25d8%25b3%25d8%25aa%25d9%2587%25d9%2584%25d8%25a7%25d9%2583%25d9%258a"
+      "ok": false,
+      "url": "https://fra.gov.eg/تشريعات-أنشطة-التمويلي-غير-المصرفي-2/?description_search=&filtered_type=all&filtered_year=all&taxonomy_filter=%25d8%25aa%25d8%25b4%25d8%25b1%25d9%258a%25d8%25b9%25d8%25a7%25d8%25aa-%25d8%25a7%25d9%2584%25d8%25aa%25d9%2585%25d9%2588%25d9%258a%25d9%2584-%25d8%25a7%25d9%2584%25d8%25a7%25d8%25b3%25d8%25aa%25d9%2587%25d9%2584%25d8%25a7%25d9%2583%25d9%258a",
+      "error": "ConnectionError"
     },
     "licenses": {
       "ok": true,
