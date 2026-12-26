@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T15:16:47+00:00",
+  "checked_at": "2026-12-26T15:55:10+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -23,7 +23,7 @@
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "5": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -65,7 +65,7 @@
       "name": "جلوبال كونتكت للتمويل الاستهلاكي GLOBAL CONTACT FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+GLOBAL+CONTACT+FINANCE%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Contact+Financial%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 0
+      "count": 6
     },
     "12": {
       "name": "بي تك للتمويل BTECH FINANCE SAE",
@@ -167,13 +167,13 @@
       "name": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+%D8%BA%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D9%87%22+OR+%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Drive+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     "29": {
       "name": "حالا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AD%D8%A7%D9%84%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AD%D8%A7%D9%84%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Halan%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     "30": {
       "name": "بلنك للتمويل الاستهلاكي",
@@ -203,7 +203,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -280,6 +280,40 @@
       "fingerprint": "d1e235e9541cb0016d933380ce6954d7371fad38ffaf39b6215b59f1e5454b9c",
       "first_seen": "2026-12-24T18:25:00+00:00",
       "last_changed": "2026-12-24T18:25:00+00:00",
+      "terms": {}
+    },
+    {
+      "id": "6eb1fd2c32743e23c60aba03c7aa1d4435893062f6a5859f0417b9097a4e75a5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pNGhUT1hMQXUwQjFzVFZKdzctV2JuckJ4RlVTMm5hNi1nQUFjTnpDM3ZVXzFISFZKNnBiRlp0Yl9fSjFqbGExbjgzZ0o5bV9zM1RlYnIwMkpkMGhadnc?oc=5",
+      "title": "سعر سهم يو للتمويل الاستهلاكي (ڤاليو) - معلومات مباشر - مباشر",
+      "date": "2026-12-24",
+      "date_basis": "rss",
+      "publisher_url": "https://www.mubasher.info",
+      "source": "مباشر",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "6eb1fd2c32743e23c60aba03c7aa1d4435893062f6a5859f0417b9097a4e75a5",
+      "first_seen": "2026-12-12T15:02:43+00:00",
+      "last_changed": "2026-12-12T15:02:43+00:00",
+      "terms": {}
+    },
+    {
+      "id": "d5f41b998d2e336aaffee329f6a2ac5775acea9387599b9525de17d1ec4dfbd4",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKMFBld2RpUzZXalJzOG5XQUNlaDVseWlNbDUyZTdwOU1FV3o0ZGp1Zjgybjk1U3lSQmR3Z0tJcUR0QWJhWW1JVWF3Wk9fNlk5LW8xZHlLX0wxenp1Yl9uR2FEeWdncGpz?oc=5",
+      "title": "يو للتمويل الاستهلاكي (VALU) - بيانات الشركة | مباشر - مباشر",
+      "date": "2026-12-24",
+      "date_basis": "rss",
+      "publisher_url": "https://www.mubasher.info",
+      "source": "مباشر",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "d5f41b998d2e336aaffee329f6a2ac5775acea9387599b9525de17d1ec4dfbd4",
+      "first_seen": "2026-12-26T15:55:10+00:00",
+      "last_changed": "2026-12-26T15:55:10+00:00",
       "terms": {}
     },
     {
@@ -875,23 +909,6 @@
       "fingerprint": "f6d8053e98376e77088d57e2115837b90038729010fa8c8d2b0ed2cd712e598b",
       "first_seen": "2026-12-17T19:13:30+00:00",
       "last_changed": "2026-12-17T19:13:30+00:00",
-      "terms": {}
-    },
-    {
-      "id": "6eb1fd2c32743e23c60aba03c7aa1d4435893062f6a5859f0417b9097a4e75a5",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pNGhUT1hMQXUwQjFzVFZKdzctV2JuckJ4RlVTMm5hNi1nQUFjTnpDM3ZVXzFISFZKNnBiRlp0Yl9fSjFqbGExbjgzZ0o5bV9zM1RlYnIwMkpkMGhadnc?oc=5",
-      "title": "سعر سهم يو للتمويل الاستهلاكي (ڤاليو) - معلومات مباشر - مباشر",
-      "date": "2026-12-17",
-      "date_basis": "rss",
-      "publisher_url": "https://www.mubasher.info",
-      "source": "مباشر",
-      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
-      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
-      "type": "سوق",
-      "tag": "رصد صحفي",
-      "fingerprint": "6eb1fd2c32743e23c60aba03c7aa1d4435893062f6a5859f0417b9097a4e75a5",
-      "first_seen": "2026-12-12T15:02:43+00:00",
-      "last_changed": "2026-12-12T15:02:43+00:00",
       "terms": {}
     },
     {
