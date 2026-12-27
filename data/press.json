@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T13:36:10+00:00",
+  "checked_at": "2026-12-27T14:17:14+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -28,9 +28,8 @@
     "5": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%84%D8%AC%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A7%D9%84%D8%AC%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22%D8%A3%D9%88%D8%B1%D8%A7%D9%8A%D9%88%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "6": {
       "name": "ادفا للتمويل الاستهلاكي ADVA CONSUMER FINANCE",
@@ -41,9 +40,8 @@
     "7": {
       "name": "كليفر للتمويل الاستهلاكي KLIVVR FOR CONSUMER FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%83%D9%84%D9%8A%D9%81%D8%B1+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+KLIVVR+FOR+CONSUMER+FINANCE%22+OR+%22%D9%83%D9%84%D9%8A%D9%81%D8%B1%22+OR+%22Klivvr%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "8": {
       "name": "برافو للتمويل الاستهلاكي BRAVO FINANCE",
@@ -54,8 +52,9 @@
     "9": {
       "name": "لايم للتمويل الاستهلاكي LIMA CONSUMER FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%84%D8%A7%D9%8A%D9%85+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+LIMA+CONSUMER+FINANCE%22+OR+%22%D9%84%D8%A7%D9%8A%D9%85+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Lima+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "10": {
       "name": "باي اند جو للتمويل الاستهلاكي (باي اند جو للتوكيلات التجاريه BUY AND GO سابقا )",
@@ -66,9 +65,8 @@
     "11": {
       "name": "جلوبال كونتكت للتمويل الاستهلاكي GLOBAL CONTACT FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+GLOBAL+CONTACT+FINANCE%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Contact+Financial%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 6
     },
     "12": {
       "name": "بي تك للتمويل BTECH FINANCE SAE",
@@ -79,9 +77,8 @@
     "13": {
       "name": "معاك للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%85%D8%B9%D8%A7%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%85%D8%B9%D8%A7%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "14": {
       "name": "اوتو للتمويل الاستهلاكي",
@@ -93,7 +90,7 @@
       "name": "امان للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A3%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Aman+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 3
+      "count": 8
     },
     "16": {
       "name": "اور للتمويل الاستهلاكي",
@@ -122,9 +119,8 @@
     "20": {
       "name": "وان فاينانس لخدمات التمويل الاستهلاكي (المصريه لخدمات التمويل الاستهلاكي سابقا)",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%88%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3+%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%88%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3%22+OR+%22One+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "21": {
       "name": "كونتكت كريدي تك للتمويل الاستهلاكي CONTACT CREDITECH",
@@ -141,9 +137,8 @@
     "23": {
       "name": "بدايتي للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A8%D8%AF%D8%A7%D9%8A%D8%AA%D9%8A+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A8%D8%AF%D8%A7%D9%8A%D8%AA%D9%8A+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "24": {
       "name": "فوري للتمويل الاستهلاكي والتخصيم (فوري للتمويل الاستهلاكي سابقا)",
@@ -154,15 +149,15 @@
     "25": {
       "name": "ام ال اف للتمويل العقاري و التاجير التمويلي و التخصيم",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%85+%D8%A7%D9%84+%D8%A7%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A+%D9%88+%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D9%8A%D8%B1+%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%D9%8A+%D9%88+%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D9%8A%D9%85%22+OR+%22%D8%A7%D9%85+%D8%A7%D9%84+%D8%A7%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "26": {
       "name": "جلوبال كورب للتمويل الاستهلاكي والعقاري(اولين)",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D8%B1%D8%A8+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+%D9%88%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D8%B1%D8%A8%22+OR+%22%D8%A3%D9%88%D9%84%D9%8A%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Ollin%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "27": {
       "name": "ابو ظبي الاسلامي للتمويل الاستهلاكي",
@@ -185,15 +180,14 @@
     "30": {
       "name": "بلنك للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A8%D9%84%D9%86%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A8%D9%84%D9%86%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Blink+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "31": {
       "name": "جميل للتمويل (عبد اللطيف جميل للتمويل سابقا)( الشركه العالميه المتحده للتجاره (المباشر) سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%85%D9%8A%D9%84+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Jameel+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "32": {
       "name": "بريميوم انترناشيونال لخدمات التمويل (بريميوم انترناشونال لخدمات الائتمان سابقا )",
@@ -211,7 +205,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 13
+      "count": 14
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -222,9 +216,8 @@
     "36": {
       "name": "سكاي فاينانس للتمويل الاستهلاكي ( سكاي فاينانس لتقسيط السيارات سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%B3%D9%83%D8%A7%D9%8A+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%B3%D9%83%D8%A7%D9%8A+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3%22+OR+%22Sky+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "37": {
       "name": "بلتون للتمويل الاستهلاكي (سفن) بل كاش سابقا (بلتون لخدمات البيع بالتقسيط سابقا",
@@ -272,6 +265,108 @@
       "fingerprint": "d494fc94a481c350d78adef806ed520bacdd4ebf95164b6fca3bec5c7c53eb16",
       "first_seen": "2026-12-27T11:20:14+00:00",
       "last_changed": "2026-12-27T11:20:14+00:00",
+      "terms": {}
+    },
+    {
+      "id": "9087e49acf6986ef85d007b2932b4adcbf28e368971e8caefb315aa3fe1b9dca",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EcmRTTTlfSTBwaDRQZjU4T0NFQ2hHS2R3N1ZpUExNbHd4T2paQkR5N1FndmJiM1ROR3BSYmk5WXAzUW9lRXI1RjVnQ29HZGVuR2FRaGpR?oc=5",
+      "title": "\"أمان للتمويل\" تحصل على ترخيص مزاولة النشاط باستخدام التكنولوجيا المالية - جريدة البورصة",
+      "date": "2026-12-27",
+      "date_basis": "rss",
+      "publisher_url": "https://alborsaanews.com",
+      "source": "جريدة البورصة",
+      "company": "امان للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "9087e49acf6986ef85d007b2932b4adcbf28e368971e8caefb315aa3fe1b9dca",
+      "first_seen": "2026-12-27T14:17:14+00:00",
+      "last_changed": "2026-12-27T14:17:14+00:00",
+      "terms": {}
+    },
+    {
+      "id": "c4c02256a848e26e697ec879c425276b2e73b93a1aae5584a7bb7f15a5f552b6",
+      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPODRDZVhsUGk4dUN4QlMwMVRmdGtmcm5EamRkU3RaOURnMzVPbjIzYmpRLUlneW1aTi0zQVBtVTdhdktNRW9EMUVFZDQ1eEFYVTJkZUVhT1JvNGNrRnctd1B1M2ltZ21jVmV4RVBqVGdQVkwzVVJhbkU0X2kzaDN1Vk5NRURQQ0dVNm5fRDRYWEh2OG5Dbm8tRGpfN2pVU3d1SG12SG5zTFM2LWVFYU9vaXI2R2tSZXl6dk81N3JtamVOQW1LVmJzX2Yxa1hBd2hVUnB0X2Fuc0U2UDR2Y1d1YzNLREpqNXVaMWcxUW15MU9TekFsc1NTSDkwRldHRVR3VVF5dkZVNVpxNm9fYmdzMEIzc05Ld2FLay13Z3p6TDNCWkowYjZTUXJ2RC1EVW05OFdDMTM4U2twSDMxc1dESUQ3bmxta3NWMWpMcEo2ZTZRX3M1U1BBTS16bVZxcUxhc2p4MVZWaENRa1hzYUx6Mjk0Ym8wcWZCQWJBSkFXSU8za1hoMjBhSThDWUQxblJpSWUxZElFTXhxOHJEel9RaFB2Q3BjR3h3ZHU2M2xGRHp5TmxLUUJrZC1tMUR6cV9rM2xZZXBPTDFyZzQwLXRwYVNWbHFpUWhGdjFGUmRpenlCWUlkWGM4TDBPN2VEcDROMl9pcTNTOTUtam5URF9uY2dBbFc1V0EwSnNOdmhjNFM3MkZMSWluVkcwU1FONE0tNlBpWElHMWNLUjhMcXZNZWhYc19mRVZhM3A3Rm5xN1BmTGE3TVk1TXo3Qm9Ddw?oc=5",
+      "title": "راية القابضة: أمان للتمويل الاستهلاكي تحصل على ترخيص التكنولوجيا المالية - مباشر",
+      "date": "2026-12-27",
+      "date_basis": "rss",
+      "publisher_url": "https://www.mubasher.info",
+      "source": "مباشر",
+      "company": "امان للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "c4c02256a848e26e697ec879c425276b2e73b93a1aae5584a7bb7f15a5f552b6",
+      "first_seen": "2026-12-27T14:17:14+00:00",
+      "last_changed": "2026-12-27T14:17:14+00:00",
+      "terms": {}
+    },
+    {
+      "id": "b33e15c2e7078f826b96ea3cd749e346f7a363767f972e74e0f3adccdaabb350",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPTHNvZk81WmJDOVlzTmt0Tk9VQU83a2dQczNUZlNydTlOd3hwalI5VUdIbEh0S0RXX3hfaTQ1S1o4THhoUDA0NEJzM2hHVmRQVXdsU2V1bFhyRk15ZUs2Uy15M1RyZUdiWmV4MFBtT0gxMVVnOEFnR3ExR2ViaVFWSVE5QUtnY3lJdEFxZWlPVTlqUWRCWWFMS0s2OWcxdzM2ZW5tT1o4Nzk5SEp3OVZTWm10dmpKSThGemxZbDQtbXZma1FPOU9DMEc2c0YzRUEzeGc4ZlNWVkZOVUQwOVotZFBfZVhsMVFIb2lESmR4VjFIOG4wRHAzRjBUQW5KcTRkOVl5ckZET1Q3d0ppeHV1YVlUYzloUGo2NXlTSGkxSkFzQVYybTBnYjlxREo0X29tV2ItODBlQlNLQ05kVGUyeGRIVWpuRlFvUFZrVklhMkVvbkJ5UTBZUlV0a2FYODdJZDhfLUQ3QTZER1JFYjB5ak9FM29VN3RXX2luYm5Ubm9RUU5FOTU0XzZ3Znp4NUQ4SUhENEdB?oc=5",
+      "title": "«أمان للتمويل الاستهلاكي» تحصل على ترخيص مزاولة النشاط باستخدام التكنولوجيا المالية - جريدة المال",
+      "date": "2026-12-27",
+      "date_basis": "rss",
+      "publisher_url": "https://almalnews.com",
+      "source": "جريدة المال",
+      "company": "امان للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "b33e15c2e7078f826b96ea3cd749e346f7a363767f972e74e0f3adccdaabb350",
+      "first_seen": "2026-12-27T14:17:14+00:00",
+      "last_changed": "2026-12-27T14:17:14+00:00",
+      "terms": {}
+    },
+    {
+      "id": "18211ce4367cc8320869fc19f29ca62350a95c846c83f7abc232758275108395",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNTF9OYkw0cC1yRURkUXlrbWlZdjFWbTctU09RZDBKTm1lWGY4N3N1S1VicUNGZ2VDNE80ZkJyWWxTZl9jRUljdlJIdktxOHlmaFdVbk1hNXBXNU4wSDkyRC02a1l2bktFQXdYT3NTQVVwaVE5S1FCYlRBSXJTLVZXZ0M5elJyUDN2V2ZyLXYwZmU0QmNTc1hGNHl0dk5YNWZfbjFlVWRlMFVCV0lHSV8wV1BBX2xDM2xVNkIyMEp0eHlEeHV0bG1vSnMyWnhOS3VZUWk2cld3X2xUdmNtRTdLZURoZlMxeEJpRkJhTDdETGdEVERmSk0wbzhDZFcxWE5mYVU4Q0xMdDdhYm5qN0I0YkJyMjNTN2pNOE5BVzY4QjVVWGdlakNEMHd2UUFIdmYzX0FFOTgzdzJ0eG92d0ZrbFNmdw?oc=5",
+      "title": "«أمان للتمويل الاستهلاكي» تحصل على ترخيص الرقابة المالية لمزاولة النشاط باستخدام التكنولوجيا المالية - أموال الغد",
+      "date": "2026-12-27",
+      "date_basis": "rss",
+      "publisher_url": "https://amwalalghad.com",
+      "source": "أموال الغد",
+      "company": "امان للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "18211ce4367cc8320869fc19f29ca62350a95c846c83f7abc232758275108395",
+      "first_seen": "2026-12-27T14:17:14+00:00",
+      "last_changed": "2026-12-27T14:17:14+00:00",
+      "terms": {}
+    },
+    {
+      "id": "28748a43463e9153b5285251cafa8807b95b7a140d22a6b0d1218501bbc42171",
+      "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQeWJrRG1VRDN1MElEaU9qdHdFVy0tSlF2TGo2NG1TVXR5bGF5RkZueEYxZWdYalBfSzNxRkdtbC1ZTDVvY0stc3Q0OVFqc0VLNl9BRTdoTnRWTUttVkhjb0JqMVU3NGZreVRIWTkzQWJuaXFZR2VxREJKMUpVQVRWUE1SREtOUTYtVXp3RGd0U0VyMEZqeWM0YzV6SnFkTGg2VjhOb3gxQWhnbm1ibjc2eDZUcExCNmlNQXpQMGVLVHIzeWtSMm1yaGFMM3ZORmp0ckJQNEF4OHd2NDlheEpSTk15S1FTZWJ5Y0QyeDJRdGk4VkQtV3JRTkFFb09qc0EzSURFZzJ6MS1XbUJ6Z3BQNU5lOFJnOEc2cVZ1ZkVTOWEweVotLW92OE12a2hiOFZNQmM2QnR3ZXl4bW5KS1JEQ2t1bEQ4Ry1pRHdJU3FlWF9ralAyeUJGMGFJeG8tc0lwYjhlT2JvSDVBN0dZQkxVUmJXeHRfQXhBczVyM29VUDV3RkZlTTBqNV9CaHZkYkp2WFdDQmFzTWt4Rm9LVGFUMHB3MG8tUVVIMHI0Z21idm0zN3UtTHlOLU5USkRxd2xxUmJHSlU4QUpaNEl2N3I3aVNkSUhpVGEtMXEzN0VVSHAyS0tBdVVmZGpJSkJmWDFBdTVuSkRvTGppRDh0d0Fqd3huSDZQWDFSRXNLLXNXUWM5cUFIWE40NXBQUVNuWUp5MGk0cHNaRlpyOFlOaGZ1WGVuLU5peUJlRUgwclRn?oc=5",
+      "title": "“أمان للتمويل” تحصل على ترخيص مزاولة النشاط باستخدام التكنولوجيا المالية - خبر صح",
+      "date": "2026-12-27",
+      "date_basis": "rss",
+      "publisher_url": "https://watan.khabars7.com",
+      "source": "خبر صح",
+      "company": "امان للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "28748a43463e9153b5285251cafa8807b95b7a140d22a6b0d1218501bbc42171",
+      "first_seen": "2026-12-27T14:17:14+00:00",
+      "last_changed": "2026-12-27T14:17:14+00:00",
+      "terms": {}
+    },
+    {
+      "id": "07dee1068fde6958330de222f9937c856d2ccc9d09295b8a0098c686272c11d6",
+      "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQRXhLak9GZ0x3WUpPRV9vTjF6MnpXR1kyOFBoT2h4Z2NUb2YteTNhb1R2ZkVlRDJ4M1V3Vk1EbmRQaWZhTGZtS25sOUh5ejRLQ3RXcG1BWFU2TmRaSXQxck1CNmxRNlh3RDJYSWtwS2xGWE13NS1JbzlQa0lLY2JzejBINkhicVUxOVF2TEFMemtWeVVzZlRZQWR6MXdlVHBfc1lmRlh4aFNmcmZQSXU3S2g1a2JFUkpnTmtPRDRFV1lMYkdfOHA5SDJ6amZOY2J0OGpHZDFPbnZub0NuOHRidEdZMDFqcXRqMUJDbjZheW1nOVViOTY3aE15WkFSRmhPRl9ZOHJ2dzlJYkpiMGd6T2h5RzQ2clUtbGV1d3B3cU04Q2ZnSFRqZEJkMXY5Vktrc2hkb1VHU2ZoQ0JLYWlQZFBmeVJBNU1FSnVmdnRKZ2stOEo4bjAtNmdzQW5nOHhUWVgyMko0V2JOekxOTkVqN2xJVXdQdUNoWWRJaVVacUFpVmhuV2xzQUN2TThpNWVUcHgwa0U1aW5fdWUweU5rSnFPaU8teXFHRjNibHVWczYwZEFfWWNzZFh1NjZwb1VRSEg5dU5Hdm9aelZrZkJF?oc=5",
+      "title": "«فاليو» و«كونتكت» تتنافسان على سوق التمويل الاستهلاكي.. والتمويلات ترتفع إلى 87.67 مليار جنيه خلال 9 أشهر - يلا بيزنس",
+      "date": "2026-12-27",
+      "date_basis": "rss",
+      "publisher_url": "https://yalla.business",
+      "source": "يلا بيزنس",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "07dee1068fde6958330de222f9937c856d2ccc9d09295b8a0098c686272c11d6",
+      "first_seen": "2026-12-27T14:17:14+00:00",
+      "last_changed": "2026-12-27T14:17:14+00:00",
       "terms": {}
     },
     {
