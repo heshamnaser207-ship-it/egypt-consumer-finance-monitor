@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-27T10:03:05+00:00",
+  "checked_at": "2026-12-27T10:38:08+00:00",
   "sources": {
     "news": {
-      "ok": true,
-      "count": 1,
-      "url": "https://fra.gov.eg/news/"
+      "ok": false,
+      "url": "https://fra.gov.eg/news/",
+      "error": "ReadTimeout"
     },
     "notices": {
       "ok": true,
