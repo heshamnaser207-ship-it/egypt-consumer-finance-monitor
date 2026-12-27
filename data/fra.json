@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T20:15:57+00:00",
+  "checked_at": "2026-12-27T20:55:25+00:00",
   "sources": {
     "news": {
       "ok": true,
@@ -7,9 +7,9 @@
       "url": "https://fra.gov.eg/news/"
     },
     "notices": {
-      "ok": false,
-      "url": "https://fra.gov.eg/تعميمات-ومنشورات/",
-      "error": "ConnectionError"
+      "ok": true,
+      "count": 3,
+      "url": "https://fra.gov.eg/تعميمات-ومنشورات/"
     },
     "legislation": {
       "ok": true,
@@ -17,9 +17,9 @@
       "url": "https://fra.gov.eg/تشريعات-أنشطة-التمويلي-غير-المصرفي-2/?description_search=&filtered_type=all&filtered_year=all&taxonomy_filter=%25d8%25aa%25d8%25b4%25d8%25b1%25d9%258a%25d8%25b9%25d8%25a7%25d8%25aa-%25d8%25a7%25d9%2584%25d8%25aa%25d9%2585%25d9%2588%25d9%258a%25d9%2584-%25d8%25a7%25d9%2584%25d8%25a7%25d8%25b3%25d8%25aa%25d9%2587%25d9%2584%25d8%25a7%25d9%2583%25d9%258a"
     },
     "licenses": {
-      "ok": false,
-      "url": "https://fra.gov.eg/قرارات-سجلات-التمويل/",
-      "error": "ConnectionError"
+      "ok": true,
+      "count": 9,
+      "url": "https://fra.gov.eg/قرارات-سجلات-التمويل/"
     }
   },
   "items": [
@@ -169,7 +169,8 @@
       "first_seen": "2026-12-07T14:18:14+00:00",
       "fingerprint": "71f01661e767190b3c6fc771b82b20be9fab85fef28eba709d5ea938cb50ade3",
       "last_changed": "2026-12-07T15:44:49+00:00",
-      "terms": {}
+      "terms": {},
+      "enriched_fingerprint": "71f01661e767190b3c6fc771b82b20be9fab85fef28eba709d5ea938cb50ade3"
     },
     {
       "url": "https://fra.gov.eg/wp-content/uploads/2026/09/alamiria_2026_2735-R.pdf",
@@ -218,7 +219,8 @@
       "first_seen": "2026-12-07T14:18:14+00:00",
       "fingerprint": "2e8b73aaaf910ca2aafaf134c1776e674aa22b72bd25c846aa45f06536a7695a",
       "last_changed": "2026-12-07T15:44:49+00:00",
-      "terms": {}
+      "terms": {},
+      "enriched_fingerprint": "2e8b73aaaf910ca2aafaf134c1776e674aa22b72bd25c846aa45f06536a7695a"
     },
     {
       "url": "https://fra.gov.eg/wp-content/uploads/2026/03/alamiria_2026_45.pdf",
