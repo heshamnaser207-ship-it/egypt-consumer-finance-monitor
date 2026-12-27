@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-27T10:38:08+00:00",
+  "checked_at": "2026-12-27T11:18:42+00:00",
   "sources": {
     "news": {
-      "ok": false,
-      "url": "https://fra.gov.eg/news/",
-      "error": "ReadTimeout"
+      "ok": true,
+      "count": 1,
+      "url": "https://fra.gov.eg/news/"
     },
     "notices": {
       "ok": true,
@@ -417,8 +417,7 @@
       "last_changed": "2026-12-07T14:18:14+00:00",
       "date": "2026-09-05",
       "date_basis": "official_listing",
-      "terms": {},
-      "enriched_fingerprint": "9ede3cd2bb4499ddd0dd37266c41ade95d5c5c19dd7b49fcd723dd6cd86f211a"
+      "terms": {}
     },
     {
       "url": "https://fra.gov.eg/%d8%a7%d9%84%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d8%a6%d9%8a%d8%a9-%d9%84%d8%a3%d8%b9%d8%b6%d8%a7%d8%a1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84/",
