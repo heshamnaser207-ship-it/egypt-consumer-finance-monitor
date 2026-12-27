@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T04:48:57+00:00",
+  "checked_at": "2026-12-27T05:30:50+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -106,8 +106,9 @@
     "18": {
       "name": "خزنه للتمويل الاستهلاكي ( فاروس للتمويل الاستهلاكي سابقا)",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AE%D8%B2%D9%86%D9%87+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AE%D8%B2%D9%86%D8%A9+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Khazna%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "19": {
       "name": "شهري للتمويل الاستهلاكي",
@@ -203,7 +204,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -348,23 +349,6 @@
       "fingerprint": "67d248017c478d18bbdc810c73f4cfd8bf5d69ed336bb633820465f0aaa8f050",
       "first_seen": "2026-12-26T22:54:45+00:00",
       "last_changed": "2026-12-26T22:54:45+00:00",
-      "terms": {}
-    },
-    {
-      "id": "a400dad6e6df62d6706e30e8cb86240f8f103a30d28a0f0f5f1668de709658b9",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtMm1QU0FHeHJiQ0ZQQ2RfYVowMmMzdEF1VjRkTUN2SGU2T3F6eE5TX0JiZERIeFJIMmdjbVZrQ0NzaTVNRmZYaXBnRzZoTEhuR0R4ZS1hYXBMZEZBQTVwUHM4U21YVVJldi15Zmdja244azVuTEhjY1BR?oc=5",
-      "title": "يو للتمويل الاستهلاكي (VALU) - التحليل الأساسي | مباشر - مباشر",
-      "date": "2026-12-24",
-      "date_basis": "rss",
-      "publisher_url": "https://www.mubasher.info",
-      "source": "مباشر",
-      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
-      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
-      "type": "سوق",
-      "tag": "رصد صحفي",
-      "fingerprint": "a400dad6e6df62d6706e30e8cb86240f8f103a30d28a0f0f5f1668de709658b9",
-      "first_seen": "2026-12-25T18:17:46+00:00",
-      "last_changed": "2026-12-25T18:17:46+00:00",
       "terms": {}
     },
     {
@@ -909,6 +893,23 @@
       "fingerprint": "f264986502474ce4124151ed5d712358469e04702c6053c69c7f9c1337b2ab64",
       "first_seen": "2026-12-23T08:34:24+00:00",
       "last_changed": "2026-12-23T08:34:24+00:00",
+      "terms": {}
+    },
+    {
+      "id": "a400dad6e6df62d6706e30e8cb86240f8f103a30d28a0f0f5f1668de709658b9",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtMm1QU0FHeHJiQ0ZQQ2RfYVowMmMzdEF1VjRkTUN2SGU2T3F6eE5TX0JiZERIeFJIMmdjbVZrQ0NzaTVNRmZYaXBnRzZoTEhuR0R4ZS1hYXBMZEZBQTVwUHM4U21YVVJldi15Zmdja244azVuTEhjY1BR?oc=5",
+      "title": "يو للتمويل الاستهلاكي (VALU) - التحليل الأساسي | مباشر - مباشر",
+      "date": "2026-12-17",
+      "date_basis": "rss",
+      "publisher_url": "https://www.mubasher.info",
+      "source": "مباشر",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "a400dad6e6df62d6706e30e8cb86240f8f103a30d28a0f0f5f1668de709658b9",
+      "first_seen": "2026-12-25T18:17:46+00:00",
+      "last_changed": "2026-12-25T18:17:46+00:00",
       "terms": {}
     },
     {
