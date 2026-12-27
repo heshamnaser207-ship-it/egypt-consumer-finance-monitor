@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T19:10:43+00:00",
+  "checked_at": "2026-12-27T19:45:41+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -23,7 +23,7 @@
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "5": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -82,9 +82,8 @@
     "14": {
       "name": "اوتو للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%88%D8%AA%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A3%D9%88%D8%AA%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "15": {
       "name": "امان للتمويل الاستهلاكي",
@@ -143,8 +142,9 @@
     "24": {
       "name": "فوري للتمويل الاستهلاكي والتخصيم (فوري للتمويل الاستهلاكي سابقا)",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%81%D9%88%D8%B1%D9%8A+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D9%8A%D9%85%22+OR+%22%D9%81%D9%88%D8%B1%D9%8A+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Fawry+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "25": {
       "name": "ام ال اف للتمويل العقاري و التاجير التمويلي و التخصيم",
@@ -366,6 +366,23 @@
       "fingerprint": "07dee1068fde6958330de222f9937c856d2ccc9d09295b8a0098c686272c11d6",
       "first_seen": "2026-12-27T14:17:14+00:00",
       "last_changed": "2026-12-27T14:17:14+00:00",
+      "terms": {}
+    },
+    {
+      "id": "0dd917ade8be459810b16f669e1313d58410d47fa54cb271610a8d4ce8d4d922",
+      "url": "https://news.google.com/rss/articles/CBMi6AZBVV95cUxQWFJJNWpkTzFDREtVWTZsQWRTbS1EVkxwTk9KNjFGN2FOTjJJRkdjempOT0RWUU14Ni1lNGpfblZZV2U1NUdwUDF5Zm1SUzVTeXFheVZnUWpYaXNqa1k0NUM2RzM0TTJwUDdaOXBUWmNmZ29wQl9yYmxwNkpwOEotVHFTYzgzN0l3aUhFVHRocldqOTU1TGFOMU5DZTJCNHdsY1NJT0Q1OTk4aG5seHYzSzg0anFtYnV2Qml0UVJyWFJXV25jNVJWaDl1RFc1T0lfYzA2djRIazYtZTVHejdWV1RQY0FCNy0xU2ZFWDNOMk5LTnhrS0pCd0hFQTNIcDJZZGxiSFVpU1o4TFR0TzdRWXNITFF3MlJFYzNoTXJzaGM4QjU3dHhqYUZ6VDMxcXByYXZRRHFud2hlUm45bGtJekRCT1RoVFo0RFlvRVB2RGNTX1pBWmdxZGVHck5qd1pRbXY0R1lXR2hTNk1yb1RZUnNkTzZCRkxaNW1hdzdOS18tXzRGNGNLY25WeDNmT05OV011bnBGZEdGSmpORUM0ellnZUhrOWp5WlBOT0tzTlprWEs1ZkcxVkl3azlPNHJXNUYyX2lBMS1USThiRmxXTXV2a2dVeFZpSzJjRzVnMTFkdHEzbE5KV19fcXFsenJlM2FDNEEzUzRnTGhudGEwcE84MFpHckkyQi15SmtqU21SQk9sOTRTVWdELUtQVkVlTXNySkdCSjloQVlhV3VsNUl4ZWF6YUVkRGRnTlQ4RjFWUW8zQjJKcDlubkhEWWcyRHItTzZrSWs3bng1VE5ENV81VzdtMzlTSE1pUjVRTGtycHBNajk1cWx1QnNXZXhlVmIwbmpkM0pzWTRKRDhtSmY0UW9UNk9Cby1FYUlfU2VCcUQwQi16bmpvRzd3Rk1kZl9ITW12UkVqQWdoSFRPZS1vaDhfc3d3TXFlMEw5amlGdXZLa0VOd21JTnVVM1F2dkE5bDBtT1VPS1pWbWlLcm5qMXJUc25ZSmg1cW1yYmF3SkZ3NjdMaXUtWjcza0JIeEpzVnJaUlNqX0RLQ0NSVUFFYmZ5YW9nbkVrWF9vZ1N0YzlCWk05LWcxN0w0MmcyUGdFY25uOUx4RVUtZmR3c3Rmel9yMHhySmdCWllSd0Jadk1jV0VBOQ?oc=5",
+      "title": "«أمان للتمويل الاستهلاكي» تحصل على ترخيص الرقابة المالية لمزاولة النشاط باستخدام التكنولوجيا المالية | أموال الغد - اخبارك نت",
+      "date": "2026-12-27",
+      "date_basis": "rss",
+      "publisher_url": "https://www.akhbarak.net",
+      "source": "اخبارك نت",
+      "company": "امان للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "0dd917ade8be459810b16f669e1313d58410d47fa54cb271610a8d4ce8d4d922",
+      "first_seen": "2026-12-27T19:45:41+00:00",
+      "last_changed": "2026-12-27T19:45:41+00:00",
       "terms": {}
     },
     {
