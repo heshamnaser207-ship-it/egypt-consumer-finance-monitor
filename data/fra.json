@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T20:18:42+00:00",
+  "checked_at": "2026-12-28T21:00:09+00:00",
   "sources": {
     "news": {
       "ok": true,
@@ -12,14 +12,14 @@
       "url": "https://fra.gov.eg/تعميمات-ومنشورات/"
     },
     "legislation": {
-      "ok": false,
-      "url": "https://fra.gov.eg/تشريعات-أنشطة-التمويلي-غير-المصرفي-2/?description_search=&filtered_type=all&filtered_year=all&taxonomy_filter=%25d8%25aa%25d8%25b4%25d8%25b1%25d9%258a%25d8%25b9%25d8%25a7%25d8%25aa-%25d8%25a7%25d9%2584%25d8%25aa%25d9%2585%25d9%2588%25d9%258a%25d9%2584-%25d8%25a7%25d9%2584%25d8%25a7%25d8%25b3%25d8%25aa%25d9%2587%25d9%2584%25d8%25a7%25d9%2583%25d9%258a",
-      "error": "ConnectionError"
+      "ok": true,
+      "count": 14,
+      "url": "https://fra.gov.eg/تشريعات-أنشطة-التمويلي-غير-المصرفي-2/?description_search=&filtered_type=all&filtered_year=all&taxonomy_filter=%25d8%25aa%25d8%25b4%25d8%25b1%25d9%258a%25d8%25b9%25d8%25a7%25d8%25aa-%25d8%25a7%25d9%2584%25d8%25aa%25d9%2585%25d9%2588%25d9%258a%25d9%2584-%25d8%25a7%25d9%2584%25d8%25a7%25d8%25b3%25d8%25aa%25d9%2587%25d9%2584%25d8%25a7%25d9%2583%25d9%258a"
     },
     "licenses": {
-      "ok": false,
-      "url": "https://fra.gov.eg/قرارات-سجلات-التمويل/",
-      "error": "ConnectionError"
+      "ok": true,
+      "count": 9,
+      "url": "https://fra.gov.eg/قرارات-سجلات-التمويل/"
     }
   },
   "items": [
@@ -60,7 +60,8 @@
       "last_changed": "2026-12-27T07:13:15+00:00",
       "date": "2026-12-26",
       "date_basis": "official_listing",
-      "terms": {}
+      "terms": {},
+      "enriched_fingerprint": "8f069fbcc9525faa37c11068fecec9473ca8c81e4dd20bebab9541acb1e87c16"
     },
     {
       "url": "https://fra.gov.eg/wp-content/uploads/2026/12/4160-002.pdf",
@@ -441,7 +442,8 @@
       "last_changed": "2026-12-07T14:18:14+00:00",
       "date": "2026-09-05",
       "date_basis": "official_listing",
-      "terms": {}
+      "terms": {},
+      "enriched_fingerprint": "9ede3cd2bb4499ddd0dd37266c41ade95d5c5c19dd7b49fcd723dd6cd86f211a"
     },
     {
       "url": "https://fra.gov.eg/%d8%a7%d9%84%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d8%a6%d9%8a%d8%a9-%d9%84%d8%a3%d8%b9%d8%b6%d8%a7%d8%a1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84/",
@@ -455,7 +457,8 @@
       "last_changed": "2026-12-07T14:18:14+00:00",
       "date": "2026-02-19",
       "date_basis": "official_listing",
-      "terms": {}
+      "terms": {},
+      "enriched_fingerprint": "140dbc3cfe464a7ef32b5248bc5035a201fd8b704b052243acdf4a681cf0a522"
     },
     {
       "url": "https://fra.gov.eg/%d8%aa%d9%86%d8%a8%d9%8a%d9%87-%d8%a8%d8%ae%d8%b5%d9%88%d8%b5-%d9%85%d8%b2%d8%a7%d9%88%d9%84%d8%a9-%d9%86%d8%b4%d8%a7%d8%b7-%d8%a7%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa/",
