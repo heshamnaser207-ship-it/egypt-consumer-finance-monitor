@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T10:54:26+00:00",
+  "checked_at": "2026-12-30T11:32:21+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -810,6 +810,23 @@
       "terms": {}
     },
     {
+      "id": "14928bcd1a25bc4f7044ce457f210c2fddabb798080d31f403b612754d55ba45",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNVnF3VXJOYjRzbUZnOUhDekF3R2w5NmtKZDdJY0ZER3ItOEtfcl84RDM4QVQ2MHR1TDFLcnFTbFhyV3BRTUYwMjRfRXJWdGNCUVZwOGN6cEVPQmp6SXktYko0NlRXa2Z6clVfTWctNDhiYnI0eXhfWUlhNzhiZUc1QUxCMGFORWkwX0M3Y0ZhS0kwRlp0UTdDUk05VFFmYjVYWkV5VWJ6NU83TnppTjUwRmdrQ3hmeTlhNGQ1RzBBYkNLRjVkdVpIQlluUnRnNDBtdUdVdTh1OEZKMWM3TXdOQVUtUzY0S0UyY2FrV3RFUkdyelp1R3J3MzBqQkRzeS1tUWNfNS1XeFBFalBRM2VQWm5KbkVTWlZUclpYZm1TQjVxeHJvQ1pVOXhNYUY3OHIwVWdSdEcyMzB3enE1SUY2S2xpLThLQQ?oc=5",
+      "title": "Valu تتيح الجمعيات الرقمية من ElGameya داخل تطبيقها في مصر - Arageek",
+      "date": "2026-12-22",
+      "date_basis": "rss",
+      "publisher_url": "https://www.arageek.com",
+      "source": "Arageek",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "14928bcd1a25bc4f7044ce457f210c2fddabb798080d31f403b612754d55ba45",
+      "first_seen": "2026-12-15T10:56:41+00:00",
+      "last_changed": "2026-12-15T10:56:41+00:00",
+      "terms": {}
+    },
+    {
       "id": "9a4ceabc06255b1ac86f8a767fa541ec9a156989674629c974ff0f92986be450",
       "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOcnEzZmYwNVR1NzFhalBuZEVpNXVmMHpYeDZFRi1LdlctYmZua2RDVkcxWGxMaENoV0FSQWsxMzJ0akxSVGR4b3ZQUXhGUlF0bm4weHdIVGlmbGxFbFluSTdfdHVVUEVTQTVPVU16NmwzSFdqbGl3MnlXR2I5WnhxeWZ6WkpxUW0wZ2xKVm50RTFqbk8zLXlnZkZEeEtIZDZlUVNxa096VHRUS1J0ei1HYlFJd0I1MDF6SUotTG9iMTlObmZIRC1nVGhYR2xrcEo1X3htbVhranBKNlFNcFMxcUlvMDVKSnhQT2FMTEJkWGVpVnQ2Y053UUhyaUxTYmRIVEJjRnBrcHVoNDhJNWFsVWZsRFYxNERfWWJodTJ5SGZySEQ5c08zd21pUUFobFNkNGhCblFkNk9nNEJVTVRwOG9xZzBFTG1vSkNsWmJoYUVfYzNmNWsxLXJ4STRfRXZyT3Azd2VqZVlUMi16dnc?oc=5",
       "title": "بنك القاهرة وتيلدا يطلقان خدمة «تيلدا باي» للدفع الإلكتروني عبر هواتف أندرويد - جريدة المال",
@@ -1351,23 +1368,6 @@
       "fingerprint": "cf6ba234b5fdd8bc5909893029d04fa104935036ac20be707595c4b92a7b4a58",
       "first_seen": "2026-12-18T10:29:12+00:00",
       "last_changed": "2026-12-18T10:29:12+00:00",
-      "terms": {}
-    },
-    {
-      "id": "14928bcd1a25bc4f7044ce457f210c2fddabb798080d31f403b612754d55ba45",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNVnF3VXJOYjRzbUZnOUhDekF3R2w5NmtKZDdJY0ZER3ItOEtfcl84RDM4QVQ2MHR1TDFLcnFTbFhyV3BRTUYwMjRfRXJWdGNCUVZwOGN6cEVPQmp6SXktYko0NlRXa2Z6clVfTWctNDhiYnI0eXhfWUlhNzhiZUc1QUxCMGFORWkwX0M3Y0ZhS0kwRlp0UTdDUk05VFFmYjVYWkV5VWJ6NU83TnppTjUwRmdrQ3hmeTlhNGQ1RzBBYkNLRjVkdVpIQlluUnRnNDBtdUdVdTh1OEZKMWM3TXdOQVUtUzY0S0UyY2FrV3RFUkdyelp1R3J3MzBqQkRzeS1tUWNfNS1XeFBFalBRM2VQWm5KbkVTWlZUclpYZm1TQjVxeHJvQ1pVOXhNYUY3OHIwVWdSdEcyMzB3enE1SUY2S2xpLThLQQ?oc=5",
-      "title": "Valu تتيح الجمعيات الرقمية من ElGameya داخل تطبيقها في مصر - Arageek",
-      "date": "2026-12-15",
-      "date_basis": "rss",
-      "publisher_url": "https://www.arageek.com",
-      "source": "Arageek",
-      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
-      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
-      "type": "سوق",
-      "tag": "رصد صحفي",
-      "fingerprint": "14928bcd1a25bc4f7044ce457f210c2fddabb798080d31f403b612754d55ba45",
-      "first_seen": "2026-12-15T10:56:41+00:00",
-      "last_changed": "2026-12-15T10:56:41+00:00",
       "terms": {}
     },
     {
