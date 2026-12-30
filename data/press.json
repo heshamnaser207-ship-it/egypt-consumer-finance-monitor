@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T10:09:48+00:00",
+  "checked_at": "2026-12-30T10:54:26+00:00",
   "sources": {
     "1": {
       "name": "منزل للتمويل الاستهلاكي والتمويل العقاري (منزل فين للتمويل الاستهلاكي والتمويل العقاري سابقا )",
@@ -173,7 +173,7 @@
       "name": "حالا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AD%D8%A7%D9%84%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AD%D8%A7%D9%84%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Halan%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "30": {
       "name": "بلنك للتمويل الاستهلاكي",
@@ -203,7 +203,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "35": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -231,6 +231,23 @@
     }
   },
   "items": [
+    {
+      "id": "e1bdbe87c81baea0f2710789f2d7cf678455247bdb8dd71b88702e736abbdde5",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNbnBsc3VjZ21sNHZMd1BoZlozMDFmMlJGVWJQdnJVdmpDTU11dlVabUFnNDVidDY5c3BoNDBpcDNNeVBXay1yYkpXbV9iQVE4YzF5c3FpSjJXRDZRRzRSZVU0bFFTREZmc0hMNTZLYUMxLVh0S2Y5NjlCc3M5anMxYzMwQk1UYmxFclFVazV0Zlk0UDltMjBHay0yUnlYSC05UWg1VzVMRGpvekY3MGItNnBqWFZkU0s3STQ4bThEYmdobnhqMkNMOTFhb3VJM09nVDltVUg0R3lOY0NYZ3VhT1o1YV9iRGh5OXJuRzMxUmt5d1hFbDR6Q3lzMEtyeFVBVHRKdTZrQXRQNzJSSzY0eVJZdkhTRnF1UEhMUEdCOWRGcWRVdWE0ZzNnQ2d5VWRtczZlSGUxdmVPSWJHcGRN?oc=5",
+      "title": "من طرح MNT-Halan إلى 50 مليون دولار لـBreadfast: أبرز 10 صفقات تمويل في مصر خلال 2026 - Arageek",
+      "date": "2026-12-30",
+      "date_basis": "rss",
+      "publisher_url": "https://www.arageek.com",
+      "source": "Arageek",
+      "company": "حالا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "e1bdbe87c81baea0f2710789f2d7cf678455247bdb8dd71b88702e736abbdde5",
+      "first_seen": "2026-12-30T10:54:26+00:00",
+      "last_changed": "2026-12-30T10:54:26+00:00",
+      "terms": {}
+    },
     {
       "id": "91c745c9f08dfe6fa7b1e1219f6cfd81c2aa493ccaac566179c991541b0a7f4e",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aTXU0YnFyUVdNV3dOMnRQWEtrTzh5R01ILTRROWZDSmhPcGRVWnhjUVNOLV90b1B6RE16blhDZks0VmVjTFRZY1pmVFc5UUU5NlF5XzhHWlZaMnU0RWdfUUdJbTlOdVVHMzRTOG13RzhCd1Jo?oc=5",
