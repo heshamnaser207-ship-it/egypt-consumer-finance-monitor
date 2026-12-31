@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T12:33:37+00:00",
+  "checked_at": "2026-12-31T13:38:19+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -71,7 +71,7 @@
       "name": "جلوبال كونتكت للتمويل الاستهلاكي GLOBAL CONTACT FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+GLOBAL+CONTACT+FINANCE%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Contact+Financial%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "13": {
       "name": "بي تك للتمويل BTECH FINANCE SAE",
@@ -173,7 +173,7 @@
       "name": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+%D8%BA%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D9%87%22+OR+%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Drive+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     "30": {
       "name": "حالا للتمويل الاستهلاكي",
@@ -209,7 +209,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     "36": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -592,6 +592,23 @@
       "fingerprint": "5f8655a0ca971165cca6ea179f1a93683a98cf178dcf0d77edf4605b4285358e",
       "first_seen": "2026-12-31T12:33:37+00:00",
       "last_changed": "2026-12-31T12:33:37+00:00",
+      "terms": {}
+    },
+    {
+      "id": "206f590bb8cdfb1e0dc5f304e4d12e01fae35c8b1141e8c3ed84353f582a601d",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOeGJDaU5QN211b0dHakh3cnpReUM4M25iY2oxdXdxazMydElCVUx4SzRrZHNCV2FmRklzOUlOUDVwa0p5Q3VCd1RidGJKZ2tSVi1JZDdCTHRabmRJcGVCY185cWdiSkpKY2d0Y1FuQXozS1FrOTljaVZMZ2tmUFRwS3Q4U0duMTBudlhYSjhNdjUxU0pyZjN2RzZKSlhscHZmSXJCOXVnUy1ONzdkYkQ0TDNac19acUJSbzRPZEpiblNXakFXMVR4WTBiUTdDM2RVbDMzTjUwenN3ZHY1MzlZUUhRTFZObkxKSnJMOC0zS0FpaHM5SzVPWlBPcnFFX2V5Vl9oVmNfMml2ZkNiRDA0M1c3TzRJUkY0eVJMampIcWQ5ajZXSlRPdVNMN0kyTXJNZ0k2eGJn?oc=5",
+      "title": "«درايف للتمويل» تغلق الإصدار الثامن لسندات التوريق بقيمة 1.6 مليار جنيه - جريدة الاستثمار العربى",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://estsmararabe.com",
+      "source": "جريدة الاستثمار العربى",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "206f590bb8cdfb1e0dc5f304e4d12e01fae35c8b1141e8c3ed84353f582a601d",
+      "first_seen": "2026-12-31T13:38:19+00:00",
+      "last_changed": "2026-12-31T13:38:19+00:00",
       "terms": {}
     },
     {
