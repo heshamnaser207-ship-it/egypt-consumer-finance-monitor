@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T13:38:19+00:00",
+  "checked_at": "2026-12-31T14:32:14+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -359,7 +359,7 @@
     {
       "id": "0b6fbf7dc3ebd5e930bba3ff21c6e20301590bbebb7226bd5480e01774f53d91",
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQSXpRelhmaVlvd1NLczc1MUJvRDB0b0VGbkNGQWs5V3ZSOVFWeVBqNDNzZ2s3MXgyWTFaUTBaT0QtRG1xNnpSaDNaVi1xTE5Gd0pRTjZGWldaZk9NQXZvUW1ycE9VbGRLYzZjdGdwWUUzOEFpdVJ4dFVJU0dzckJ4ZkQxWWNYYlhEeVpZLUxueHhjQUJSNjVBWWl1SWwtWXNkWW13c2RvQ1R5c25PLUxFV2VRbFd6T0E4enJHcXd5aXZfX0x2WnE0QzFiZGl1cDhCMklQdnJDWVZadE1KZzE0S3Awa2xhVHlCR2Fnejlmd214OFRtN3pxdDNXQVNqa25mYmt3N21kMVVNdzZyWnZkMll0TGN6clVtWmNubW1VYnl0QU9NcVRlbDB4RWYxbXo4aHJNcURjSWx6QzU1OEdJcEtZWQ?oc=5",
-      "title": "«درايف للتمويل» تغلق الإصدار الثامن لسندات التوريق بقيمة 1.6 مليار جنيه - أموال الغد",
+      "title": "«درايف للتمويل» تغلق صفقة توريق بقيمة 1.6 مليار جنيه - أموال الغد",
       "date": "2026-12-31",
       "date_basis": "rss",
       "publisher_url": "https://amwalalghad.com",
@@ -609,6 +609,40 @@
       "fingerprint": "206f590bb8cdfb1e0dc5f304e4d12e01fae35c8b1141e8c3ed84353f582a601d",
       "first_seen": "2026-12-31T13:38:19+00:00",
       "last_changed": "2026-12-31T13:38:19+00:00",
+      "terms": {}
+    },
+    {
+      "id": "45ae872d18fa78b36bb55ec67bf0969392af07399e0a39d9d72e1281c2412827",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PZ0piVklJb09ySnZDTlVtblU0RUZkY0lmZEFUREY0akhoMmRaY1NlWmw3cDNQaGUzOXFEUGxYZ3pYZ24yZFZ2XzVn?oc=5",
+      "title": "درايف للتمويل تصدر سندات توريق بقيمة 1.6 مليار جنيه - صدى العرب",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.sada-elarab.com",
+      "source": "صدى العرب",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "45ae872d18fa78b36bb55ec67bf0969392af07399e0a39d9d72e1281c2412827",
+      "first_seen": "2026-12-31T14:32:14+00:00",
+      "last_changed": "2026-12-31T14:32:14+00:00",
+      "terms": {}
+    },
+    {
+      "id": "375b38ccc0a7423ac589c7b6458fd8bdc0fea1f1aba8383ced47812abcabf4af",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WN0JrMUtfdi00ZFlwbVRjYlFmWGFPNFB4TE1YZ01GUUN4N0czQzhuWHR2bzhKZjJxQVg1UF9jUjlVMTZQdWZaRUdB?oc=5",
+      "title": "«البنك التجاري الدولي -مصر CIB» يقود ترتيب إصدار سندات توريق لصالح «درايف للتمويل» بقيمة 1.6 مليار جنيه - بوابة التكنولوجيا المالية",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "375b38ccc0a7423ac589c7b6458fd8bdc0fea1f1aba8383ced47812abcabf4af",
+      "first_seen": "2026-12-31T14:32:14+00:00",
+      "last_changed": "2026-12-31T14:32:14+00:00",
       "terms": {}
     },
     {
