@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T14:32:14+00:00",
+  "checked_at": "2026-12-31T15:23:17+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -643,6 +643,40 @@
       "fingerprint": "375b38ccc0a7423ac589c7b6458fd8bdc0fea1f1aba8383ced47812abcabf4af",
       "first_seen": "2026-12-31T14:32:14+00:00",
       "last_changed": "2026-12-31T14:32:14+00:00",
+      "terms": {}
+    },
+    {
+      "id": "17fcfd8f37d017af8d4e21b854f6f92efa420e9d73c6693d4ae067ddd55c3a90",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vaWJTQ0puNlNNMGRfcTlvc1FjRlFUcFF6WGpaTkVvZWMyRk5FSkVmczJEc0hHanBWc0dkVy1sX0xuZWRLWE0tanVn?oc=5",
+      "title": "«البنك الأهلي الكويتي ـ مصر» يشارك في إصدار سندات توريق لصالح «درايف للتمويل» بقيمة 1.6 مليار جنيه - بوابة التكنولوجيا المالية",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "17fcfd8f37d017af8d4e21b854f6f92efa420e9d73c6693d4ae067ddd55c3a90",
+      "first_seen": "2026-12-31T15:23:17+00:00",
+      "last_changed": "2026-12-31T15:23:17+00:00",
+      "terms": {}
+    },
+    {
+      "id": "7f6f0d20e6c14298369452a9523135f60a8317cd37d738420ee99a75a0c532e3",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBVQUdwTDlSTXVzeGYzSDhJY0pWUTdmaVFidl9zZDA5R2UtaUtvUHM4N3REMERkMFQ4TWdiNG1qRUQwcjBKaGI3XzNn?oc=5",
+      "title": "«البنك العربي الأفريقي الدولي» يشارك في ترتيب إصدار سندات توريق لصالح «درايف للتمويل» بقيمة 1.6 مليار جنيه - بوابة التكنولوجيا المالية",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "7f6f0d20e6c14298369452a9523135f60a8317cd37d738420ee99a75a0c532e3",
+      "first_seen": "2026-12-31T15:23:17+00:00",
+      "last_changed": "2026-12-31T15:23:17+00:00",
       "terms": {}
     },
     {
