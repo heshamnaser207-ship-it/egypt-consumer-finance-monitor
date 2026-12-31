@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T08:38:07+00:00",
+  "checked_at": "2026-12-31T09:32:21+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -28,8 +28,9 @@
     "5": {
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "6": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -46,8 +47,9 @@
     "8": {
       "name": "كليفر للتمويل الاستهلاكي KLIVVR FOR CONSUMER FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%83%D9%84%D9%8A%D9%81%D8%B1+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+KLIVVR+FOR+CONSUMER+FINANCE%22+OR+%22%D9%83%D9%84%D9%8A%D9%81%D8%B1%22+OR+%22Klivvr%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "9": {
       "name": "برافو للتمويل الاستهلاكي BRAVO FINANCE",
@@ -71,7 +73,7 @@
       "name": "جلوبال كونتكت للتمويل الاستهلاكي GLOBAL CONTACT FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+GLOBAL+CONTACT+FINANCE%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA%22+OR+%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Contact+Financial%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "13": {
       "name": "بي تك للتمويل BTECH FINANCE SAE",
@@ -160,9 +162,8 @@
     "27": {
       "name": "جلوبال كورب للتمويل الاستهلاكي والعقاري(اولين)",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D8%B1%D8%A8+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+%D9%88%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D8%B1%D8%A8%22+OR+%22%D8%A3%D9%88%D9%84%D9%8A%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Ollin%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "28": {
       "name": "ابو ظبي الاسلامي للتمويل الاستهلاكي",
@@ -174,7 +175,7 @@
       "name": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+%D8%BA%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D9%87%22+OR+%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Drive+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "30": {
       "name": "حالا للتمويل الاستهلاكي",
@@ -210,7 +211,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     "36": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -406,6 +407,57 @@
       "fingerprint": "e7177aaa3ba7314c23b6fe9ee14f99c54f4025b15ee03944fb55f59f14db411a",
       "first_seen": "2026-12-31T08:38:07+00:00",
       "last_changed": "2026-12-31T08:38:07+00:00",
+      "terms": {}
+    },
+    {
+      "id": "b5a65f28da831b97c69c63d211d745393b024ce4298208f2935774036fa5217c",
+      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQa21zb01GdG9BS3hpV0pocFdTSHlVS3BadFdobmkyS2VCTXlfR25UeHNEdFhvcjV6SFBtM0hib0J5ZW9Rdzd6WXZycEJYN3dkN0RuVUc1WURuSFZFZWIwZ2EtcnRCV1VxYThiYzl1RlR5cUNCRXdDdVZkeG02QzA0bUVVZjJsMF9jZ0ttU1ItSGNMdWlVWExiWnJVTFBLamNVM1RyLU9KOHhZbkJxQlN1d09QRWp3NWlnWmo2U0ZYYkUtOXBPMklVU1dqcGxfd3BLcGJnVUlHeTdWVkd4MExPNnpsUjhnNUhqSDI2cXZ4OWdKcW1CYUpndFB3QWs4TGRGTndSeWNCX01ORWZpWEh1SW9QXzVSSDJOQzR6a09BcEZoS2tvWkxvalFCbkswejRpWFVGSC1CUmhVN21CWmpZN09Dd1RYckZnNFRHdmtzWDI1QlJkZFF0TzFYWnVwU0gtS1VjeDhpb1NwWjJaaGtRcXExTkZCbVJPdldzMHBiME1DZTJOdk1Dc2ZXRDZ0WEVjTFR1Qjh2OGZidkphZEE0OA?oc=5",
+      "title": "درايف للتمويل تصدر سندات توريق بقيمة 1.6 مليار جنيه - مباشر",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.mubasher.info",
+      "source": "مباشر",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "b5a65f28da831b97c69c63d211d745393b024ce4298208f2935774036fa5217c",
+      "first_seen": "2026-12-31T09:32:21+00:00",
+      "last_changed": "2026-12-31T09:32:21+00:00",
+      "terms": {}
+    },
+    {
+      "id": "b6f55eccc51883b60acb36e053954244c39912cbbe33fd35e0ed280f62ba384d",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4WGlFNnhBVnNSWjBRNnBpOEVPTDUtanRqa29iN29nRGFEcldyT1pSTnJRQjFfLUc1TllhMjc2UDdlU0ZEbVE?oc=5",
+      "title": "ضمن برنامج بـ25 مليار جنيه.. درايف للتمويل تصدر سندات توريق بقيمة 1.6 مليار جنيه - القاهرة 24",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.cairo24.com",
+      "source": "القاهرة 24",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "b6f55eccc51883b60acb36e053954244c39912cbbe33fd35e0ed280f62ba384d",
+      "first_seen": "2026-12-31T09:32:21+00:00",
+      "last_changed": "2026-12-31T09:32:21+00:00",
+      "terms": {}
+    },
+    {
+      "id": "1e64bade1f17f49101df6f53a848722ffbd772709d7bda0268abbb62b34f7e1e",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOLUlacnMzQ0U0SXdiRFNSZXducWVKaXBTS2p4UjJMR0F4ajlNeWRYNUdsdzdaY21BRTVoem9qU0sza29XLW56dzFiRXVTTVJ5X1ppakpYbHlXeWlvS3R1MEtVdW1fZWNMX084TlJUTEV6YlFPbFAtYV9ERWlINlpyZWRITHdMSkV4Rl9XcEU5VlVkVU43WGNSWWZjTVdaU3E2SWREOXZrVkhna01ZTkhCaUpyWkp5TXN5TDJjQ0ROQ2ZFb09BOUVsT3hLUzJ0bGxPV1E1TlJNRWdGalFGcUJzMHdCRC1YdS1oV2tWelpaM04yOTJMTDlsd1RhcVBFbm5McE1sSXdpRUt4Sk1FbjhLLV91M1JRdFNiY0ExOWdTcDJZQkdLeEU5UWZHaWpEbzNJT3hKVUM5d2F4YWI0NDBwcnhDaUlaYzZWT0pTS0Rpcw?oc=5",
+      "title": "درايف للتمويل تصدر سندات توريق بقيمة 1.6 مليار جنيه - عالم المال",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://alamalmal.net",
+      "source": "عالم المال",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "1e64bade1f17f49101df6f53a848722ffbd772709d7bda0268abbb62b34f7e1e",
+      "first_seen": "2026-12-31T09:32:21+00:00",
+      "last_changed": "2026-12-31T09:32:21+00:00",
       "terms": {}
     },
     {
