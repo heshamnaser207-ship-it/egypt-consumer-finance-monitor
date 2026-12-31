@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T16:58:41+00:00",
+  "checked_at": "2026-12-31T17:44:22+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -173,7 +173,7 @@
       "name": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+%D8%BA%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D9%87%22+OR+%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Drive+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "30": {
       "name": "حالا للتمويل الاستهلاكي",
@@ -677,6 +677,23 @@
       "fingerprint": "7f6f0d20e6c14298369452a9523135f60a8317cd37d738420ee99a75a0c532e3",
       "first_seen": "2026-12-31T15:23:17+00:00",
       "last_changed": "2026-12-31T15:23:17+00:00",
+      "terms": {}
+    },
+    {
+      "id": "465f58d666617f4ac37ed81550f62c4cfffba15a7e27fe1d183da193a680aef9",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBHOGd4LWFVekowMWpTTlVFRUpyRk1DdlRaSHVYTmExSWZ3STNKV2ZfckNHV0NOaVdESVJ1SG4yTnB5NlVraXg1QmpR?oc=5",
+      "title": "Drive Finance Closes EGP 1.6 Billion Securitization Bond Issuance Amid Strong Investor Demand - بوابة التكنولوجيا المالية",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "465f58d666617f4ac37ed81550f62c4cfffba15a7e27fe1d183da193a680aef9",
+      "first_seen": "2026-12-31T17:44:22+00:00",
+      "last_changed": "2026-12-31T17:44:22+00:00",
       "terms": {}
     },
     {
