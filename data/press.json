@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T11:51:56+00:00",
+  "checked_at": "2026-12-31T12:33:37+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -94,9 +94,8 @@
     "16": {
       "name": "امان للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A3%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Aman+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 8
     },
     "17": {
       "name": "اور للتمويل الاستهلاكي",
@@ -107,9 +106,8 @@
     "18": {
       "name": "الكان فاينانس للخدمات الماليه ALKAN FINANCE FOR FINANCIAL SERVICES",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%84%D9%83%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3+%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+ALKAN+FINANCE+FOR+FINANCIAL+SERVICES%22+OR+%22%D8%A7%D9%84%D9%83%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3%22+OR+%22Alkan+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 1
     },
     "19": {
       "name": "خزنه للتمويل الاستهلاكي ( فاروس للتمويل الاستهلاكي سابقا)",
@@ -175,7 +173,7 @@
       "name": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+%D8%BA%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D9%87%22+OR+%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Drive+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 15
+      "count": 18
     },
     "30": {
       "name": "حالا للتمويل الاستهلاكي",
@@ -543,6 +541,57 @@
       "fingerprint": "23f9016da4c7a0a0ff7618c919dfbccdc7966af02a0235ca49a3fbdd4b566146",
       "first_seen": "2026-12-31T11:51:56+00:00",
       "last_changed": "2026-12-31T11:51:56+00:00",
+      "terms": {}
+    },
+    {
+      "id": "a5266741a3cae5dfae3f121e04f4f09987d50dc0d43c5f05df46a0ed83d85c79",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBYR2Z2emFXRGh0eVNoQm43X1NRMG01VXI2d3JJcjFrLUphbjNYSEllTlFYY05jZUhPUkRTODI5a0tIS3NR?oc=5",
+      "title": "«البنك الأهلي الكويتي ـ مصر» يشارك في إصدار سندات توريق لصالح «درايف للتمويل» بقيمة 1.6 مليار جنيه - بوابة التكنولوجيا المالية",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "a5266741a3cae5dfae3f121e04f4f09987d50dc0d43c5f05df46a0ed83d85c79",
+      "first_seen": "2026-12-31T12:33:37+00:00",
+      "last_changed": "2026-12-31T12:33:37+00:00",
+      "terms": {}
+    },
+    {
+      "id": "cb1b3df25e081b83be00541dd397dc6b4fab6a98e759df4c08ccfd619a786c69",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE51M2RWNTFNemJrZEZiYzlWek82QU9vMjFpTEZFeDg4V0dYdmxHc2JPRUV4bEVuTElIUG1IU3FNVmJNckFF?oc=5",
+      "title": "«البنك التجاري الدولي -مصر CIB» يقود ترتيب إصدار سندات توريق لصالح «درايف للتمويل» بقيمة 1.6 مليار جنيه - بوابة التكنولوجيا المالية",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "cb1b3df25e081b83be00541dd397dc6b4fab6a98e759df4c08ccfd619a786c69",
+      "first_seen": "2026-12-31T12:33:37+00:00",
+      "last_changed": "2026-12-31T12:33:37+00:00",
+      "terms": {}
+    },
+    {
+      "id": "5f8655a0ca971165cca6ea179f1a93683a98cf178dcf0d77edf4605b4285358e",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5oemx2MzZPS3I1a3dLQ29fc1BuQXF3TE1ZVEE3elZIVDN2MzhtVTlyT3RhVWJ4ZjVjS29KSF9GZzVRSjRm?oc=5",
+      "title": "«البنك العربي الأفريقي الدولي» يشارك في ترتيب إصدار سندات توريق لصالح «درايف للتمويل» بقيمة 1.6 مليار جنيه - بوابة التكنولوجيا المالية",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "5f8655a0ca971165cca6ea179f1a93683a98cf178dcf0d77edf4605b4285358e",
+      "first_seen": "2026-12-31T12:33:37+00:00",
+      "last_changed": "2026-12-31T12:33:37+00:00",
       "terms": {}
     },
     {
