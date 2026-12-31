@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T07:44:02+00:00",
+  "checked_at": "2026-12-31T08:38:07+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -160,8 +160,9 @@
     "27": {
       "name": "جلوبال كورب للتمويل الاستهلاكي والعقاري(اولين)",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D8%B1%D8%A8+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+%D9%88%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D8%B1%D8%A8%22+OR+%22%D8%A3%D9%88%D9%84%D9%8A%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Ollin%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     "28": {
       "name": "ابو ظبي الاسلامي للتمويل الاستهلاكي",
@@ -173,7 +174,7 @@
       "name": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+%D8%BA%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D9%87%22+OR+%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Drive+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 4
+      "count": 10
     },
     "30": {
       "name": "حالا للتمويل الاستهلاكي",
@@ -286,6 +287,125 @@
       "fingerprint": "3847d53c83bd641309cd735b293d724a3a8dfdb757eb8075d7a49ec5e4675b28",
       "first_seen": "2026-12-31T07:44:02+00:00",
       "last_changed": "2026-12-31T07:44:02+00:00",
+      "terms": {}
+    },
+    {
+      "id": "b41e3663111fcf379b5368c136fa4963f174bc5402a8cb8179fdc84f182f7028",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBrY3NidEEwNXhVZXRRSm9DMjRPQlRObDFPVENzaUVIX3ZLakNUU0FpQ3VjdGxRNGZsRmlmZk9OWG1vRTBG?oc=5",
+      "title": "«درايف للتمويل» تغلق الإصدار الثامن لسندات التوريق بقيمة 1.6 مليار جنيه - بوابة التكنولوجيا المالية",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://fintechgate.net",
+      "source": "بوابة التكنولوجيا المالية",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "b41e3663111fcf379b5368c136fa4963f174bc5402a8cb8179fdc84f182f7028",
+      "first_seen": "2026-12-31T08:38:07+00:00",
+      "last_changed": "2026-12-31T08:38:07+00:00",
+      "terms": {}
+    },
+    {
+      "id": "f8f0287d6ea248fc299071a22338b060129bb260bca39398241e49d31a34b981",
+      "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxNVmpoMEpfVm9qTmpHVTBINXlENnhNcllpdGtSRnNESGNmY1dQcWR6ak5pVUF2VnRHejBPaDdIMFF6eFY1ekpLSUYzd1I3VUhabFFfRTQxYVpsakQtU0E0SFl6ZDJkQnhfc29GQWtpR0ZmLVFveERiWWViSWh4WW4xZlVnNW5ZTnpPTW04M2NSRnBUN1M1ZUpndFhxeElaZFAtSllnUDVqR2lrVjZ1T1d0c3UwSmNwN3p3Szg4alVaS0tSQjhSUHdTaWJOZjdfbDNLbS1SMmI3bThJd3pWVEhrUDBOYjlJb2tuZ1lVQXVkTW0xWnJXNUh3aEFSRWpxbEd1RUhkSkxJTjdNOXlVQldYLTJfT1ZrLWR6T3RoeW0zWEFkTXRkcDVKZkN0NTI5dGVqM2VTTEwteC0wTVI0cXJDMF91emNlRlBoMGhHQi1hUVktbHc1dC10ZGZyNENKeFZvRHotQllmc2NWSGNfaWlYOXZuVndqclJtaHlzSWlXOHhiVlZTOHZTYzVPekNuRHhQRnE2SEVITXh5Z3UxTXBSOE5vQTNFdTNRSHI0aHRqVDVvUzJwaTVNVmZjQmw3X1lLcUtTa1lfOE1KWE1yZnNtUno1aEZza1V6NFZ6Y0hPOWY3b0NSQVhQOEZXYlAzVzBua0RIMnd0dzVLOXduU0laRGlocklvMlptMkx1YnNwNGZMNHVNTHdkU1dIN3EtSWVQYmp4aUR2azFuRVhrYVlMS1pHbw?oc=5",
+      "title": "درايف للتمويل تغلق الإصدار الثامن لسندات التوريق بقيمة 1.6 مليار جنيه - آراب فاينانس",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.arabfinance.com",
+      "source": "آراب فاينانس",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "f8f0287d6ea248fc299071a22338b060129bb260bca39398241e49d31a34b981",
+      "first_seen": "2026-12-31T08:38:07+00:00",
+      "last_changed": "2026-12-31T08:38:07+00:00",
+      "terms": {}
+    },
+    {
+      "id": "15f800b2d688126edb6f7597bbe3d4ff14424d3a6a3e6c35fc9ad58e338c49a3",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HN3JwbW5GYm1LOEFCZFd5MXE1T3diWkluWi0wczlRU19oQU1FQUFGQ1l2UFlmcGVBcDdfZzRFSzNzRGxMVXR0bDAyLTl1WTE3ZU9vSmtMYTM1NUZjN1F2UHJsRk83S3VOT1NJenlzQVJuc0tKRE84a2V3Si1lUQ?oc=5",
+      "title": "درايف للتمويل تصدر سندات توريق بقيمة 1.6 مليار جنيه في 2026 - سي نيوز",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.cnewsarab.com",
+      "source": "سي نيوز",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "15f800b2d688126edb6f7597bbe3d4ff14424d3a6a3e6c35fc9ad58e338c49a3",
+      "first_seen": "2026-12-31T08:38:07+00:00",
+      "last_changed": "2026-12-31T08:38:07+00:00",
+      "terms": {}
+    },
+    {
+      "id": "39bf4c31792d6919ed2f165878aa6282813947562d0639faff0f894735c5de09",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBlTlVTbUxQV1lDZ0xNdVhha21JN3d1ZkJCR09aRm9WOHd2MXFIVjllX1lqd1V3dlZsOGlJ?oc=5",
+      "title": "«درايف للتمويل» تغلق الإصدار الثامن لسندات التوريق بـ1.6 مليار جنيه - إيجي إن - Howl.Link",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://t.co",
+      "source": "Howl.Link",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "39bf4c31792d6919ed2f165878aa6282813947562d0639faff0f894735c5de09",
+      "first_seen": "2026-12-31T08:38:07+00:00",
+      "last_changed": "2026-12-31T08:38:07+00:00",
+      "terms": {}
+    },
+    {
+      "id": "0b6fbf7dc3ebd5e930bba3ff21c6e20301590bbebb7226bd5480e01774f53d91",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQSXpRelhmaVlvd1NLczc1MUJvRDB0b0VGbkNGQWs5V3ZSOVFWeVBqNDNzZ2s3MXgyWTFaUTBaT0QtRG1xNnpSaDNaVi1xTE5Gd0pRTjZGWldaZk9NQXZvUW1ycE9VbGRLYzZjdGdwWUUzOEFpdVJ4dFVJU0dzckJ4ZkQxWWNYYlhEeVpZLUxueHhjQUJSNjVBWWl1SWwtWXNkWW13c2RvQ1R5c25PLUxFV2VRbFd6T0E4enJHcXd5aXZfX0x2WnE0QzFiZGl1cDhCMklQdnJDWVZadE1KZzE0S3Awa2xhVHlCR2Fnejlmd214OFRtN3pxdDNXQVNqa25mYmt3N21kMVVNdzZyWnZkMll0TGN6clVtWmNubW1VYnl0QU9NcVRlbDB4RWYxbXo4aHJNcURjSWx6QzU1OEdJcEtZWQ?oc=5",
+      "title": "«درايف للتمويل» تغلق الإصدار الثامن لسندات التوريق بقيمة 1.6 مليار جنيه - أموال الغد",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://amwalalghad.com",
+      "source": "أموال الغد",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "0b6fbf7dc3ebd5e930bba3ff21c6e20301590bbebb7226bd5480e01774f53d91",
+      "first_seen": "2026-12-31T08:38:07+00:00",
+      "last_changed": "2026-12-31T08:38:07+00:00",
+      "terms": {}
+    },
+    {
+      "id": "ce8500b1ed2eab337fda8632d48f3def0fc9ec3b1b3a2f64e77f7df3c8cb3b8e",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MWVoyWi1Ka21iVzd1NllXckROVjN1VDUwLUdYZXdVb1U5alQ1cXpwUkZ4TEJ3cVk5UWhpSS05T3BaU2hBRjlnaU4wSFN5ZDlCLVE?oc=5",
+      "title": "درايف للتمويل تصدر سندات توريق بقيمة 1.6 مليار جنيه - أصول مصر",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.osoulmisrmagazine.com",
+      "source": "أصول مصر",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "ce8500b1ed2eab337fda8632d48f3def0fc9ec3b1b3a2f64e77f7df3c8cb3b8e",
+      "first_seen": "2026-12-31T08:38:07+00:00",
+      "last_changed": "2026-12-31T08:38:07+00:00",
+      "terms": {}
+    },
+    {
+      "id": "e7177aaa3ba7314c23b6fe9ee14f99c54f4025b15ee03944fb55f59f14db411a",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBQZmpxamZwOVowWWZUMFNaOGhWUjZjTXdIVjdEYnpfWnJFZUpVUmxQN1QwbDEyS2RTVm1EUzJaZXFuZVHSAVpBVV95cUxPaFNhMFpVWERWLXRfUzZ1NmYwT3dUeW9PMXdDMTlZZWwydVN0U29kdlZLMmpzMWRqWWVxVzI2dVhTZ0dVamZwTjN3RU1UNUdUU0RaeFgzRzJ6bkE?oc=5",
+      "title": "درايف للتمويل تصدر سندات توريق بقيمة 1.6 مليار جنيه - بالبلدي",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://belbalady.net",
+      "source": "بالبلدي",
+      "company": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "e7177aaa3ba7314c23b6fe9ee14f99c54f4025b15ee03944fb55f59f14db411a",
+      "first_seen": "2026-12-31T08:38:07+00:00",
+      "last_changed": "2026-12-31T08:38:07+00:00",
       "terms": {}
     },
     {
