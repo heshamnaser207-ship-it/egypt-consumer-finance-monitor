@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T23:15:24+00:00",
+  "checked_at": "2027-01-01T23:54:51+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -29,7 +29,7 @@
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "6": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -82,9 +82,8 @@
     "14": {
       "name": "معاك للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%85%D8%B9%D8%A7%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%85%D8%B9%D8%A7%D9%83+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "15": {
       "name": "اوتو للتمويل الاستهلاكي",
@@ -108,7 +107,7 @@
       "name": "الكان فاينانس للخدمات الماليه ALKAN FINANCE FOR FINANCIAL SERVICES",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%84%D9%83%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3+%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+ALKAN+FINANCE+FOR+FINANCIAL+SERVICES%22+OR+%22%D8%A7%D9%84%D9%83%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3%22+OR+%22Alkan+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "19": {
       "name": "خزنه للتمويل الاستهلاكي ( فاروس للتمويل الاستهلاكي سابقا)",
@@ -174,7 +173,7 @@
       "name": "درايف للتمويل والخدمات الماليه غير المصرفيه (درايف للتخصيم DRIVE FINANCEسابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+%D8%BA%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D9%87%22+OR+%22%D8%AF%D8%B1%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Drive+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 16
+      "count": 0
     },
     "30": {
       "name": "حالا للتمويل الاستهلاكي",
@@ -191,9 +190,8 @@
     "32": {
       "name": "جميل للتمويل (عبد اللطيف جميل للتمويل سابقا)( الشركه العالميه المتحده للتجاره (المباشر) سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%85%D9%8A%D9%84+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Jameel+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 3
     },
     "33": {
       "name": "بريميوم انترناشيونال لخدمات التمويل (بريميوم انترناشونال لخدمات الائتمان سابقا )",
@@ -239,6 +237,23 @@
     }
   },
   "items": [
+    {
+      "id": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qWXAxbVNETlFxaFA1WTBkS05wN3VGclV5cFAzYkxEZFEwSzV6Y1pSZTFpM2hIc092dFRxSmNPZ1UyclF0ZkZWUlQ5Wk9kNENzeHFj?oc=5",
+      "title": "فاليو تتم الإصدار الثامن لسندات توريق بـ888 مليون جنيه لتعزيز خطط النمو التي تتبناها - آراب فاينانس",
+      "date": "2027-01-01",
+      "date_basis": "rss",
+      "publisher_url": "https://www.arabfinance.com",
+      "source": "آراب فاينانس",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
+      "first_seen": "2026-12-31T20:00:58+00:00",
+      "last_changed": "2026-12-31T20:00:58+00:00",
+      "terms": {}
+    },
     {
       "id": "3bab46b8f39c468104d4ef5f01749bc2f44fef95ddd9fd12304755238273fb7d",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fRl9HWWVWTUQwMTlhbjBRaXRQdmNESFJJd1JDMFI1QW5aUlJGV1FjaThUc2FsVTNKWHJWQnE1aUFOdFBSODR3?oc=5",
@@ -1886,23 +1901,6 @@
       "fingerprint": "cf6ba234b5fdd8bc5909893029d04fa104935036ac20be707595c4b92a7b4a58",
       "first_seen": "2026-12-18T10:29:12+00:00",
       "last_changed": "2026-12-18T10:29:12+00:00",
-      "terms": {}
-    },
-    {
-      "id": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qWXAxbVNETlFxaFA1WTBkS05wN3VGclV5cFAzYkxEZFEwSzV6Y1pSZTFpM2hIc092dFRxSmNPZ1UyclF0ZkZWUlQ5Wk9kNENzeHFj?oc=5",
-      "title": "فاليو تتم الإصدار الثامن لسندات توريق بـ888 مليون جنيه لتعزيز خطط النمو التي تتبناها - آراب فاينانس",
-      "date": "2026-12-16",
-      "date_basis": "rss",
-      "publisher_url": "https://www.arabfinance.com",
-      "source": "آراب فاينانس",
-      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
-      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
-      "type": "سوق",
-      "tag": "رصد صحفي",
-      "fingerprint": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
-      "first_seen": "2026-12-31T20:00:58+00:00",
-      "last_changed": "2026-12-31T20:00:58+00:00",
       "terms": {}
     },
     {
