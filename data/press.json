@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T15:31:22+00:00",
+  "checked_at": "2027-01-01T16:21:28+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -16,9 +16,8 @@
     "3": {
       "name": "كوربليس للتاجير التمويلي مصر كورب ليس",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%83%D9%88%D8%B1%D8%A8%D9%84%D9%8A%D8%B3+%D9%84%D9%84%D8%AA%D8%A7%D8%AC%D9%8A%D8%B1+%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%D9%8A+%D9%85%D8%B5%D8%B1+%D9%83%D9%88%D8%B1%D8%A8+%D9%84%D9%8A%D8%B3%22+OR+%22%D9%83%D9%88%D8%B1%D8%A8%D9%84%D9%8A%D8%B3%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "4": {
       "name": "ملاذ للتمويل الاستهلاكي",
@@ -30,7 +29,7 @@
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "6": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -95,9 +94,8 @@
     "16": {
       "name": "امان للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%A3%D9%85%D8%A7%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Aman+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 6
     },
     "17": {
       "name": "اور للتمويل الاستهلاكي",
@@ -162,9 +160,8 @@
     "27": {
       "name": "جلوبال كورب للتمويل الاستهلاكي والعقاري(اولين)",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D8%B1%D8%A8+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+%D9%88%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%22+OR+%22%D8%AC%D9%84%D9%88%D8%A8%D8%A7%D9%84+%D9%83%D9%88%D8%B1%D8%A8%22+OR+%22%D8%A3%D9%88%D9%84%D9%8A%D9%86+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Ollin%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "28": {
       "name": "ابو ظبي الاسلامي للتمويل الاستهلاكي",
@@ -205,9 +202,8 @@
     "34": {
       "name": "رواج للتمويل الاستهلاكي ( رواج لتجاره السيارات سابقا )",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%B1%D9%88%D8%A7%D8%AC+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%B1%D9%88%D8%A7%D8%AC+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Rawaj+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "35": {
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
@@ -236,9 +232,8 @@
     "39": {
       "name": "كونتكت للتمويل",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%83%D9%88%D9%86%D8%AA%D9%83%D8%AA+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Contact+Financial%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     }
   },
   "items": [
@@ -1634,6 +1629,23 @@
       "fingerprint": "7516780f1c52ac425ccd52fabec3fa010ca4efcf6f14f271ba675950581e2d4e",
       "first_seen": "2026-12-22T22:57:50+00:00",
       "last_changed": "2026-12-22T22:57:50+00:00",
+      "terms": {}
+    },
+    {
+      "id": "71e578dfb93fb1cf805a08c57ccc784c609e68ee8edb28afafd40e50338ac51b",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZFMtbnFaNlhiQjFjdnZPbFMwZk9rYWNvZHBWUURtbTJTdTMyNVB0cjdFY1pSdUxzaUJ3NFZid1F1b0FkQU9mNnFBSmhDUmlKM3FLVWpJM2lDWHZpMHV4QWtuUkt5R1YwSlhfSkVFSGNPcHZfQWlwRXNER2tBTmJTdndQUFEtVVR2dkpFdlFqdjZCZnJad3hQRENnakptZTRHaFZWSXZ4eWFvMkE4aDh5LW1EZWg0UXFwWDFlNXVIVnlIQ0pZWmljRnRrU2M1MlNEc25zbGRHMEJCWXh3ZGZMWHlpekF6N1hiQ2hrOUh4UGNveGdyWFRoNmg2WElQTmQ4dGZ3N1lNeHJrMUZIbUlOYVlNWXFYUk4yRVM3cERoek9kVk44ZVc1eTUwZ3hWbzl4dElpVFhMaU4?oc=5",
+      "title": "«تيلدا باي» خدمة جديدة تتيح الدفع الإلكتروني عبر هواتف أندرويد من بنك القاهرة وتيلدا - بوابة المصرف",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://www.almasraf.news",
+      "source": "بوابة المصرف",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "71e578dfb93fb1cf805a08c57ccc784c609e68ee8edb28afafd40e50338ac51b",
+      "first_seen": "2027-01-01T16:21:28+00:00",
+      "last_changed": "2027-01-01T16:21:28+00:00",
       "terms": {}
     },
     {
