@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T06:35:55+00:00",
+  "checked_at": "2027-01-01T07:55:47+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -58,9 +58,8 @@
     "10": {
       "name": "لايم للتمويل الاستهلاكي LIMA CONSUMER FINANCE",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%84%D8%A7%D9%8A%D9%85+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A+LIMA+CONSUMER+FINANCE%22+OR+%22%D9%84%D8%A7%D9%8A%D9%85+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84%22+OR+%22Lima+Consumer+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 0
     },
     "11": {
       "name": "باي اند جو للتمويل الاستهلاكي (باي اند جو للتوكيلات التجاريه BUY AND GO سابقا )",
@@ -108,7 +107,7 @@
       "name": "الكان فاينانس للخدمات الماليه ALKAN FINANCE FOR FINANCIAL SERVICES",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%84%D9%83%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3+%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+ALKAN+FINANCE+FOR+FINANCIAL+SERVICES%22+OR+%22%D8%A7%D9%84%D9%83%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3%22+OR+%22Alkan+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "19": {
       "name": "خزنه للتمويل الاستهلاكي ( فاروس للتمويل الاستهلاكي سابقا)",
@@ -210,7 +209,7 @@
       "name": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
       "url": "https://news.google.com/rss/search?q=%28%22%D9%8A%D9%88+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D9%81%D8%A7%D9%84%D9%8A%D9%88%22+OR+%22Valu%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "36": {
       "name": "بي ام للتمويل الاستهلاكي سهوله SAE(سي اي للتمويل الاستهلاكي سهوله سابقا)",
@@ -749,6 +748,23 @@
       "terms": {}
     },
     {
+      "id": "67d248017c478d18bbdc810c73f4cfd8bf5d69ed336bb633820465f0aaa8f050",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12Y1JNeXVxR0hiVHQyR0QtSXRSWmNKUFZpRVNrVUJYNGNvcWpWRjlxRF9TX1htVzhwRTNxa1ZJOGMzcVV3alBvLTZHVHI4M2Rqdk9PMHRtUll6cVFLTWN4aElqd2g0dXJYOExPYlBn?oc=5",
+      "title": "القيم العادلة لسهم يو للتمويل الاستهلاكي (ڤاليو) - معلومات مباشر - مباشر",
+      "date": "2026-12-29",
+      "date_basis": "rss",
+      "publisher_url": "https://www.mubasher.info",
+      "source": "مباشر",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "67d248017c478d18bbdc810c73f4cfd8bf5d69ed336bb633820465f0aaa8f050",
+      "first_seen": "2026-12-26T22:54:45+00:00",
+      "last_changed": "2026-12-26T22:54:45+00:00",
+      "terms": {}
+    },
+    {
       "id": "aac9f20f670f729a8a866401662de408b5625d1480d3cff3cef536c86923f564",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kM1hjUHRrUFVINE1WMmRaVGdjQkNLZExkcFg0RmdSY05nZXBpTmljTENLNVZRZ3JYUXl6TDkzanY4SUFDZk9GOGFCMEdScGdoeDdodkdYdmtoaHNIR2dn?oc=5",
       "title": "بنك القاهرة و«تيلدا» يتيحان الدفع بالهاتف دون بطاقة أو إنترنت - المصري اليوم",
@@ -916,23 +932,6 @@
       "fingerprint": "323da265309917a2b39730472eca02bc531eae1089ee8294437f14fc485f07b6",
       "first_seen": "2026-12-28T20:20:28+00:00",
       "last_changed": "2026-12-28T20:20:28+00:00",
-      "terms": {}
-    },
-    {
-      "id": "67d248017c478d18bbdc810c73f4cfd8bf5d69ed336bb633820465f0aaa8f050",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12Y1JNeXVxR0hiVHQyR0QtSXRSWmNKUFZpRVNrVUJYNGNvcWpWRjlxRF9TX1htVzhwRTNxa1ZJOGMzcVV3alBvLTZHVHI4M2Rqdk9PMHRtUll6cVFLTWN4aElqd2g0dXJYOExPYlBn?oc=5",
-      "title": "القيم العادلة لسهم يو للتمويل الاستهلاكي (ڤاليو) - معلومات مباشر - مباشر",
-      "date": "2026-12-27",
-      "date_basis": "rss",
-      "publisher_url": "https://www.mubasher.info",
-      "source": "مباشر",
-      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
-      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
-      "type": "سوق",
-      "tag": "رصد صحفي",
-      "fingerprint": "67d248017c478d18bbdc810c73f4cfd8bf5d69ed336bb633820465f0aaa8f050",
-      "first_seen": "2026-12-26T22:54:45+00:00",
-      "last_changed": "2026-12-26T22:54:45+00:00",
       "terms": {}
     },
     {
@@ -2737,6 +2736,23 @@
       "fingerprint": "5db0f2bb8708ec5a34752700255d656eb43e8607e073516216bd8ac58180c9ef",
       "first_seen": "2026-12-07T14:30:35+00:00",
       "last_changed": "2026-12-07T14:30:35+00:00",
+      "terms": {}
+    },
+    {
+      "id": "9d42571942822745730af1bb8c472039275c63a8df25a03e922e6987ccd7abb5",
+      "url": "https://news.google.com/rss/articles/CBMi2wdBVV95cUxPNU80QjNyclV2SXpXSXNhX2UySmFYMlEzOUxWYTN1eEptajNkU0E1T2t2ZVJ5YklQUmxKd0tFVlpvYWpuclJNOEl2YXNydlRWQXVOY3lObTFacXdYRUZsWWE4TEdLLXJmV014WmNkbWpYZktWOWxlbEt2RTM0MTJjaUxQNTZMY0F0cEVoYkRUYTN1SDhJZjh0YkxvcDRrMXFKT3BlVmdIclpyY3RpN1ZkajUtTklPME9INEpXVWZlMHRxTHQwN1FjSk50ME4yNEFDMGxxbjZyMC14NzNsbUtIYzBqNkNYYjVSU0pTYnNVSHYxM0VMU3FyWnlPMmQxNW1WamFqX3UyZHdrSlRXNldlamhJM3hXdTlrYjZNUllhQXJzSWtldWpMNWVsczZpNEdMZDdIVHdoMmVrX28tRWhCdkJmdFk4MUNvLVJGVVFhXzhQaldPOFZqVnA3b2k4c1poT19ta3VhVFhaU0RUdS1kQV9wX0pyN2ZENnlLb0pzZ294Z1htcVF4c3ZuT1ZQYlBiNDNuaGlBY3JoQ0hUSE1OUi1tRWpSM1RPdEx3WTZmSS13S0dDRzBXSzhUeWFnNzBzMmRFV19qUHFFaTN4NWJLWU1GU2ppOEJtaUI4TllFS3l1RjMwdUtxT01XUktFNG5kVTZocWVJVmgyMGxsVlpIeFF4c0hianVGQ1BWajBCWDdEZ01EYS1CU3lJOTl5TndhZWYweWdBMndlS0p3VVNicXN3cTRWcnhQVTNtS0duRWxOS1AzZHhLUU9kc3Q5cFpHbG1wZFY2V05hNnExeWFaWVFlY1lkQ3lkUHpVaGZlTVlseW5Gc19UMFMwMWtvTGN4Y3R6ckxyb01qWHlDVERqOVBhMHhIUnpTLTRjRVlmYXd5NjI2N1VzSURYdFV1VS1peEp1eGFiRzA5QnllZGVtWG5YQjVhMG15dlRfTGpGcDFaX3F1UjlLZFZjSFJkN2R4eFdfVWxIWDZfQk5wcEI5TUhWdEsxY0NkM3pUVXVYUjN4aXBnMkYtc3dHWWtOamRHZ3lPaG1nV3VHZW1aQUpGSEZsMGFXVHo0MkNRcURTZU5xMHRPbDVPMFNFRXlhR2VYWThYb1VvT1k1RlNQTUd3N3k3eS1QUm5vUHN5dVRTUlNwMk1Bb0txOHNaV0RSeFhnY3I3UURUdXNGVWR4RlJ2RjdidHQtS3Ric0tXdExISDh5dl9wYktuYXExdWxhNXpxaXdTdHVHb2FrTkF6OVZ1YzdINEhyZWV4TW42MWlVZnJaLUs0SFBXV2tjV0VWX3lEZjhvRDdabVo1UnM?oc=5",
+      "title": "العنوان : صكوك الكان فاينانس صكوك الاصدار الاول فبراير 2030 (EGKALSK01CV) بيان من الشركةاسم الشركة : صكوك الكان فاينانس صكوك الاصدار الاول فبراير - مباشر",
+      "date": "2026-08-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.mubasher.info",
+      "source": "مباشر",
+      "company": "الكان فاينانس للخدمات الماليه ALKAN FINANCE FOR FINANCIAL SERVICES",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "9d42571942822745730af1bb8c472039275c63a8df25a03e922e6987ccd7abb5",
+      "first_seen": "2027-01-01T07:55:47+00:00",
+      "last_changed": "2027-01-01T07:55:47+00:00",
       "terms": {}
     },
     {
