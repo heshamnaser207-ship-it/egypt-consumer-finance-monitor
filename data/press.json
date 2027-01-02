@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T14:05:19+00:00",
+  "checked_at": "2027-01-02T14:44:12+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -745,6 +745,23 @@
       "fingerprint": "6eb1fd2c32743e23c60aba03c7aa1d4435893062f6a5859f0417b9097a4e75a5",
       "first_seen": "2026-12-12T15:02:43+00:00",
       "last_changed": "2026-12-12T15:02:43+00:00",
+      "terms": {}
+    },
+    {
+      "id": "c3a31415ef9d09355aef50aeb27ae7c9ecc66f001cfeb0277ae44e53656569b5",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SX1RnN25vRmU0bzRuOHVJaXZUVW5fVWdmV1dHcThnT0h3My1SajlHXzRPdVNQV1FMY1o0LXpabDJ3eUFJU0hYNWhjODJ1N3Ztbl9SM2RqeEpjdHNRSFRDRzRYa1FJREdJTTE2U2tMLTBrR1V5bnlVajVn?oc=5",
+      "title": "القوائم المالية يو للتمويل الاستهلاكي (ڤاليو) - معلومات مباشر - مباشر",
+      "date": "2026-12-31",
+      "date_basis": "rss",
+      "publisher_url": "https://www.mubasher.info",
+      "source": "مباشر",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "c3a31415ef9d09355aef50aeb27ae7c9ecc66f001cfeb0277ae44e53656569b5",
+      "first_seen": "2026-12-20T15:03:12+00:00",
+      "last_changed": "2026-12-20T15:03:12+00:00",
       "terms": {}
     },
     {
@@ -1765,23 +1782,6 @@
       "fingerprint": "f6d8053e98376e77088d57e2115837b90038729010fa8c8d2b0ed2cd712e598b",
       "first_seen": "2026-12-17T19:13:30+00:00",
       "last_changed": "2026-12-17T19:13:30+00:00",
-      "terms": {}
-    },
-    {
-      "id": "c3a31415ef9d09355aef50aeb27ae7c9ecc66f001cfeb0277ae44e53656569b5",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SX1RnN25vRmU0bzRuOHVJaXZUVW5fVWdmV1dHcThnT0h3My1SajlHXzRPdVNQV1FMY1o0LXpabDJ3eUFJU0hYNWhjODJ1N3Ztbl9SM2RqeEpjdHNRSFRDRzRYa1FJREdJTTE2U2tMLTBrR1V5bnlVajVn?oc=5",
-      "title": "القوائم المالية يو للتمويل الاستهلاكي (ڤاليو) - معلومات مباشر - مباشر",
-      "date": "2026-12-17",
-      "date_basis": "rss",
-      "publisher_url": "https://www.mubasher.info",
-      "source": "مباشر",
-      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
-      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
-      "type": "سوق",
-      "tag": "رصد صحفي",
-      "fingerprint": "c3a31415ef9d09355aef50aeb27ae7c9ecc66f001cfeb0277ae44e53656569b5",
-      "first_seen": "2026-12-20T15:03:12+00:00",
-      "last_changed": "2026-12-20T15:03:12+00:00",
       "terms": {}
     },
     {
