@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T02:27:15+00:00",
+  "checked_at": "2027-01-02T03:17:23+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -237,6 +237,23 @@
     }
   },
   "items": [
+    {
+      "id": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qWXAxbVNETlFxaFA1WTBkS05wN3VGclV5cFAzYkxEZFEwSzV6Y1pSZTFpM2hIc092dFRxSmNPZ1UyclF0ZkZWUlQ5Wk9kNENzeHFj?oc=5",
+      "title": "فاليو تتم الإصدار الثامن لسندات توريق بـ888 مليون جنيه لتعزيز خطط النمو التي تتبناها - آراب فاينانس",
+      "date": "2027-01-01",
+      "date_basis": "rss",
+      "publisher_url": "https://www.arabfinance.com",
+      "source": "آراب فاينانس",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
+      "first_seen": "2026-12-31T20:00:58+00:00",
+      "last_changed": "2026-12-31T20:00:58+00:00",
+      "terms": {}
+    },
     {
       "id": "3bab46b8f39c468104d4ef5f01749bc2f44fef95ddd9fd12304755238273fb7d",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fRl9HWWVWTUQwMTlhbjBRaXRQdmNESFJJd1JDMFI1QW5aUlJGV1FjaThUc2FsVTNKWHJWQnE1aUFOdFBSODR3?oc=5",
@@ -1765,23 +1782,6 @@
       "fingerprint": "5d28b7dcb9458e1d8879d3c0e1d9c0dae09e38e512c5cb2919c6bb86e8097c6b",
       "first_seen": "2026-12-27T13:36:10+00:00",
       "last_changed": "2026-12-27T13:36:10+00:00",
-      "terms": {}
-    },
-    {
-      "id": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qWXAxbVNETlFxaFA1WTBkS05wN3VGclV5cFAzYkxEZFEwSzV6Y1pSZTFpM2hIc092dFRxSmNPZ1UyclF0ZkZWUlQ5Wk9kNENzeHFj?oc=5",
-      "title": "فاليو تتم الإصدار الثامن لسندات توريق بـ888 مليون جنيه لتعزيز خطط النمو التي تتبناها - آراب فاينانس",
-      "date": "2026-12-16",
-      "date_basis": "rss",
-      "publisher_url": "https://www.arabfinance.com",
-      "source": "آراب فاينانس",
-      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
-      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
-      "type": "سوق",
-      "tag": "رصد صحفي",
-      "fingerprint": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
-      "first_seen": "2026-12-31T20:00:58+00:00",
-      "last_changed": "2026-12-31T20:00:58+00:00",
       "terms": {}
     },
     {
