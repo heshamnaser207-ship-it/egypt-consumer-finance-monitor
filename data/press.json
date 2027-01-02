@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T03:17:23+00:00",
+  "checked_at": "2027-01-02T04:10:48+00:00",
   "sources": {
     "1": {
       "name": "لاكي للتمويل الاستهلاكي ش .م .م",
@@ -29,7 +29,7 @@
       "name": "تيلدا للتمويل الاستهلاكي",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7+%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%22+OR+%22%D8%AA%D9%8A%D9%84%D8%AF%D8%A7%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "6": {
       "name": "الجو للتمويل الاستهلاكي ( اورايون للتمويل الاستهلاكي سابقا )",
@@ -107,7 +107,7 @@
       "name": "الكان فاينانس للخدمات الماليه ALKAN FINANCE FOR FINANCIAL SERVICES",
       "url": "https://news.google.com/rss/search?q=%28%22%D8%A7%D9%84%D9%83%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3+%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D9%87+ALKAN+FINANCE+FOR+FINANCIAL+SERVICES%22+OR+%22%D8%A7%D9%84%D9%83%D8%A7%D9%86+%D9%81%D8%A7%D9%8A%D9%86%D8%A7%D9%86%D8%B3%22+OR+%22Alkan+Finance%22%29+%28%D8%AA%D9%85%D9%88%D9%8A%D9%84+OR+%D8%AA%D9%82%D8%B3%D9%8A%D8%B7+OR+%D8%B9%D8%B1%D9%88%D8%B6+OR+%D8%B4%D8%B1%D8%A7%D9%83%D8%A9+OR+finance+OR+installments+OR+offer+OR+launch+OR+acquisition%29+when%3A30d&hl=ar&gl=EG&ceid=EG%3Aar",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "19": {
       "name": "خزنه للتمويل الاستهلاكي ( فاروس للتمويل الاستهلاكي سابقا)",
@@ -237,23 +237,6 @@
     }
   },
   "items": [
-    {
-      "id": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qWXAxbVNETlFxaFA1WTBkS05wN3VGclV5cFAzYkxEZFEwSzV6Y1pSZTFpM2hIc092dFRxSmNPZ1UyclF0ZkZWUlQ5Wk9kNENzeHFj?oc=5",
-      "title": "فاليو تتم الإصدار الثامن لسندات توريق بـ888 مليون جنيه لتعزيز خطط النمو التي تتبناها - آراب فاينانس",
-      "date": "2027-01-01",
-      "date_basis": "rss",
-      "publisher_url": "https://www.arabfinance.com",
-      "source": "آراب فاينانس",
-      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
-      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
-      "type": "سوق",
-      "tag": "رصد صحفي",
-      "fingerprint": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
-      "first_seen": "2026-12-31T20:00:58+00:00",
-      "last_changed": "2026-12-31T20:00:58+00:00",
-      "terms": {}
-    },
     {
       "id": "3bab46b8f39c468104d4ef5f01749bc2f44fef95ddd9fd12304755238273fb7d",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fRl9HWWVWTUQwMTlhbjBRaXRQdmNESFJJd1JDMFI1QW5aUlJGV1FjaThUc2FsVTNKWHJWQnE1aUFOdFBSODR3?oc=5",
@@ -1666,6 +1649,23 @@
       "terms": {}
     },
     {
+      "id": "513404e319e224adab2482a9d33572150fe973c278b5c301e945e244b06fae9d",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxRHJwS3R0Z3BKdUNLc3hXeGdRU0pCSGNwM0JtNExzMld5dklTV2NMOFZWbnNiTV9lS19TOTRWTEJhUURTZWpjcFFXV180YkFqY09PWHFUNm9iVTM4Umc?oc=5",
+      "title": "»تيلدا باي». خدمة جديدة تتيح الدفع الإلكتروني عبر هواتف أندرويد من بنك القاهرة وتيلدا - أخبار الناس اليوم",
+      "date": "2026-12-21",
+      "date_basis": "rss",
+      "publisher_url": "https://www.akhbarelnaselyoum.com",
+      "source": "أخبار الناس اليوم",
+      "company": "تيلدا للتمويل الاستهلاكي",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "513404e319e224adab2482a9d33572150fe973c278b5c301e945e244b06fae9d",
+      "first_seen": "2027-01-02T04:10:48+00:00",
+      "last_changed": "2027-01-02T04:10:48+00:00",
+      "terms": {}
+    },
+    {
       "id": "98b40e084938731f6a31771c207e7e1b69b2539549e90146215583cf1940e441",
       "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOczFLWUY4R2VFeWg4VGNIOFd3aV9ld0V2ZUdYRzhJX2gwamJjd3N4LWZ1U2ZxZlljdnYwa1I5cHg1TXhlVTRpY0FOMl9BRFVGVDNKX1Y0Z2RSNEVoejQ4Z3JTejZ4VnVYNVBKa3FtdkZ1Q1VHTHlGVGpmTWVYbnBIQmppY2VlWk1jMXlqWTUtRzE4V3pZZklrX2NHNVBDQnhOZVhfU0lmSFVLQXNZVjhoYnNOd0djS3NJLUdjbTN4M25VSG1YM0NnTTROZkZINi1MaTZ0eWc3V0ZOMGJKdzBHcmdGRzNyQ3NpdlJyc0ZmMHN1NHNpZVFTc09LeC0xNUl5dnlvTEZLTGx6RDZidm9oRm5KdlZ5eUoyaWVXa3BRN1pRakUxR0tlNW00MlhIcDNTX0U5Y2RFZkYtXzg?oc=5",
       "title": "«ميريس» تثبت تصنيف شرائح سندات توريق «جلوبال كورب» عند (A+) و(A) بإجمالي 199.83 مليون جنيه - أموال الغد",
@@ -1782,6 +1782,23 @@
       "fingerprint": "5d28b7dcb9458e1d8879d3c0e1d9c0dae09e38e512c5cb2919c6bb86e8097c6b",
       "first_seen": "2026-12-27T13:36:10+00:00",
       "last_changed": "2026-12-27T13:36:10+00:00",
+      "terms": {}
+    },
+    {
+      "id": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qWXAxbVNETlFxaFA1WTBkS05wN3VGclV5cFAzYkxEZFEwSzV6Y1pSZTFpM2hIc092dFRxSmNPZ1UyclF0ZkZWUlQ5Wk9kNENzeHFj?oc=5",
+      "title": "فاليو تتم الإصدار الثامن لسندات توريق بـ888 مليون جنيه لتعزيز خطط النمو التي تتبناها - آراب فاينانس",
+      "date": "2026-12-16",
+      "date_basis": "rss",
+      "publisher_url": "https://www.arabfinance.com",
+      "source": "آراب فاينانس",
+      "company": "يو للتمويل الاستهلاكي ( فاليو للتمويل الاستهلاكي(سايقا)) VALU CONSUMER FINANCE فاليو لخدمات البيع بالتقسيط VAIU سابقا",
+      "desc": "خبر صحفي مفهرس عن الشركة؛ ليس بياناً رسمياً بالضرورة. تحقق من المصدر قبل الاعتماد عليه.",
+      "type": "سوق",
+      "tag": "رصد صحفي",
+      "fingerprint": "7c130728b5bd6a8ced398131c98f2bb13e0029ffd21bc8f6679d9b5e23cfbf6d",
+      "first_seen": "2026-12-31T20:00:58+00:00",
+      "last_changed": "2026-12-31T20:00:58+00:00",
       "terms": {}
     },
     {
